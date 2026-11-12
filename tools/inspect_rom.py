@@ -40,6 +40,18 @@ def planar_tiles(data,width_tiles=8):
                 im.putpixel(((t%width_tiles)*8+x,(t//width_tiles)*8+y),v)
     return im
 
+def portrait_image(data):
+    """48x64 portrait OAM arrangement, original 16x16 object tile stride."""
+    from PIL import Image
+    atlas=planar_tiles(data,16);out=Image.new('P',(48,64))
+    for by,row in enumerate(((0,2,4),(32,34,36),(6,8,10),(38,40,42))):
+        for bx,t in enumerate(row):
+            for dy in range(2):
+                for dx in range(2):
+                    n=t+dy*16+dx;x=n%16*8;y=n//16*8
+                    out.paste(atlas.crop((x,y,x+8,y+8)),(bx*16+dx*8,by*16+dy*8))
+    return out
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('rom');ap.add_argument('--out',required=True);args=ap.parse_args()
     b=Path(args.rom).read_bytes();out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
@@ -53,8 +65,8 @@ def main():
         addr=((bus>>16)&0x7f)*0x8000+(bus&0x7fff)
         data,used=decompress(b,addr);assert len(data)==2048,(i,len(data))
         pal=[snes_rgb(v) for v in struct.unpack('<16H',b[0x2be800+i*32:0x2be820+i*32])]
-        im=planar_tiles(data);im.putpalette([c for rgb in pal for c in rgb]);im=im.convert('RGB');im.save(out/f'portrait-{i:02x}.png')
-        x=(i%8)*144;y=(i//8)*160;sheet.paste(im.resize((128,128),Image.Resampling.NEAREST),(x,y+20));draw.text((x+4,y+4),f'Portrait {i:02X}',fill='black')
+        im=portrait_image(data);im.putpalette([c for rgb in pal for c in rgb]);im=im.convert('RGB');im.save(out/f'portrait-{i:02x}.png')
+        x=(i%8)*144;y=(i//8)*160;sheet.paste(im.resize((96,128),Image.Resampling.NEAREST),(x,y+20));draw.text((x+4,y+4),f'Portrait {i:02X}',fill='black')
         records.append({'portrait_id':i,'pointer_bus':f'{bus:06x}','pc_offset':f'{addr:06x}','compressed_bytes':used,'decoded_bytes':len(data),'palette_pc':f'{0x2be800+i*32:06x}'})
     sheet.save(out/'portraits.png');(out/'portraits.json').write_text(json.dumps(records,indent=2)+'\n')
 if __name__=='__main__':main()

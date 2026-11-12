@@ -1,0 +1,53 @@
+{
+  "input_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "output_sha256": "e1c59d1fda7ed53f39e21f49877e0b0702fc15d2d15fb20a231a80ed2a671ec5",
+  "output_bytes": 4194304,
+  "class_id": 9,
+  "characters": [
+    {
+      "name": "palla",
+      "name_id": 47,
+      "palette_index": 66
+    },
+    {
+      "name": "catria",
+      "name_id": 28,
+      "palette_index": 67
+    },
+    {
+      "name": "est",
+      "name_id": 42,
+      "palette_index": 68
+    }
+  ],
+  "hair_indices": [
+    1,
+    2,
+    3,
+    65,
+    66,
+    67
+  ],
+  "selector_hex": "4829ff00c90900d02d8a29ff00c92f00f00cc91c00f00fc92a00f012801868a942005ce8e68668a943005ce8e68668a944005ce8e68668488a29ff005cc8e686",
+  "modified_original_offsets": [
+    32732,
+    32733,
+    32734,
+    32735,
+    222897,
+    222898,
+    222899,
+    222903,
+    222904,
+    222905,
+    222915,
+    222916,
+    222917,
+    222918,
+    222919
+  ],
+  "limitations": [
+    "Prototype palette selector; hair-only mask evidence and emulator regression required",
+    "Only Pegasus Knight class 09 is changed; promoted/dismounted classes excluded"
+  ]
+}

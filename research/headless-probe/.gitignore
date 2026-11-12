@@ -1,0 +1,12 @@
+build/
+*.o
+*.state
+*.wram
+*.vram
+*.cgram
+*.sfc
+*.smc
+*.bin
+*.ppm
+*.png
+__pycache__/

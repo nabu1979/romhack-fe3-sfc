@@ -1,0 +1,78 @@
+[
+  {
+    "fixture": "palla",
+    "elapsed_frames": 180,
+    "changed_pixels": 138,
+    "bbox": [
+      381,
+      102,
+      400,
+      118
+    ],
+    "vram_equal": true,
+    "changed_cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "fixture": "catria",
+    "elapsed_frames": 180,
+    "changed_pixels": 134,
+    "bbox": [
+      381,
+      102,
+      400,
+      118
+    ],
+    "vram_equal": true,
+    "changed_cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "fixture": "est",
+    "elapsed_frames": 180,
+    "changed_pixels": 138,
+    "bbox": [
+      381,
+      102,
+      400,
+      118
+    ],
+    "vram_equal": true,
+    "changed_cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "fixture": "left-palla-female",
+    "elapsed_frames": 180,
+    "changed_pixels": 138,
+    "bbox": [
+      111,
+      102,
+      130,
+      118
+    ],
+    "vram_equal": true,
+    "changed_cgram_indices": [
+      193,
+      194,
+      195
+    ]
+  },
+  {
+    "fixture": "offclass",
+    "elapsed_frames": 180,
+    "changed_pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "changed_cgram_indices": []
+  }
+]

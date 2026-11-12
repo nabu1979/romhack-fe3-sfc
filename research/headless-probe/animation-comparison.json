@@ -1,0 +1,911 @@
+[
+  {
+    "frame": 10,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": []
+  },
+  {
+    "frame": 20,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": []
+  },
+  {
+    "frame": 30,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": []
+  },
+  {
+    "frame": 40,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": []
+  },
+  {
+    "frame": 50,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 60,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 70,
+    "pixels": 0,
+    "bbox": null,
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 80,
+    "pixels": 138,
+    "bbox": [
+      381,
+      108,
+      400,
+      124
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 90,
+    "pixels": 138,
+    "bbox": [
+      381,
+      108,
+      400,
+      124
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 100,
+    "pixels": 138,
+    "bbox": [
+      381,
+      110,
+      400,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 110,
+    "pixels": 138,
+    "bbox": [
+      381,
+      106,
+      400,
+      122
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 120,
+    "pixels": 138,
+    "bbox": [
+      381,
+      102,
+      400,
+      118
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 130,
+    "pixels": 138,
+    "bbox": [
+      381,
+      106,
+      400,
+      122
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 140,
+    "pixels": 138,
+    "bbox": [
+      381,
+      108,
+      400,
+      124
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 150,
+    "pixels": 138,
+    "bbox": [
+      381,
+      110,
+      400,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 160,
+    "pixels": 138,
+    "bbox": [
+      381,
+      110,
+      400,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 170,
+    "pixels": 138,
+    "bbox": [
+      381,
+      102,
+      400,
+      118
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 180,
+    "pixels": 138,
+    "bbox": [
+      381,
+      102,
+      400,
+      118
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 190,
+    "pixels": 138,
+    "bbox": [
+      381,
+      106,
+      400,
+      122
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 200,
+    "pixels": 138,
+    "bbox": [
+      381,
+      108,
+      400,
+      124
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 210,
+    "pixels": 138,
+    "bbox": [
+      381,
+      110,
+      400,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 220,
+    "pixels": 138,
+    "bbox": [
+      381,
+      108,
+      400,
+      124
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 230,
+    "pixels": 138,
+    "bbox": [
+      381,
+      116,
+      400,
+      132
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 240,
+    "pixels": 138,
+    "bbox": [
+      383,
+      116,
+      402,
+      132
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 250,
+    "pixels": 138,
+    "bbox": [
+      385,
+      104,
+      404,
+      120
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 260,
+    "pixels": 138,
+    "bbox": [
+      387,
+      90,
+      406,
+      106
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 270,
+    "pixels": 138,
+    "bbox": [
+      397,
+      72,
+      416,
+      88
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 280,
+    "pixels": 138,
+    "bbox": [
+      399,
+      74,
+      418,
+      90
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 290,
+    "pixels": 138,
+    "bbox": [
+      399,
+      78,
+      418,
+      94
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 300,
+    "pixels": 138,
+    "bbox": [
+      401,
+      76,
+      420,
+      92
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 310,
+    "pixels": 138,
+    "bbox": [
+      403,
+      70,
+      422,
+      86
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 320,
+    "pixels": 138,
+    "bbox": [
+      409,
+      46,
+      428,
+      62
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 330,
+    "pixels": 138,
+    "bbox": [
+      415,
+      40,
+      434,
+      56
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 340,
+    "pixels": 138,
+    "bbox": [
+      417,
+      42,
+      436,
+      58
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 350,
+    "pixels": 138,
+    "bbox": [
+      419,
+      46,
+      438,
+      62
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 360,
+    "pixels": 138,
+    "bbox": [
+      419,
+      44,
+      438,
+      60
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 370,
+    "pixels": 138,
+    "bbox": [
+      423,
+      26,
+      442,
+      42
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 380,
+    "pixels": 116,
+    "bbox": [
+      427,
+      16,
+      446,
+      30
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 390,
+    "pixels": 62,
+    "bbox": [
+      441,
+      16,
+      454,
+      26
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 400,
+    "pixels": 150,
+    "bbox": [
+      387,
+      60,
+      406,
+      76
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 410,
+    "pixels": 150,
+    "bbox": [
+      327,
+      94,
+      346,
+      110
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 420,
+    "pixels": 150,
+    "bbox": [
+      257,
+      116,
+      276,
+      132
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 430,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 440,
+    "pixels": 150,
+    "bbox": [
+      213,
+      110,
+      232,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 450,
+    "pixels": 150,
+    "bbox": [
+      213,
+      110,
+      232,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 460,
+    "pixels": 150,
+    "bbox": [
+      213,
+      110,
+      232,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 470,
+    "pixels": 150,
+    "bbox": [
+      213,
+      110,
+      232,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 480,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 490,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 500,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 510,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 520,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 530,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 540,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 550,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 560,
+    "pixels": 102,
+    "bbox": [
+      245,
+      110,
+      258,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 570,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 580,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 590,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  },
+  {
+    "frame": 600,
+    "pixels": 102,
+    "bbox": [
+      229,
+      110,
+      242,
+      126
+    ],
+    "vram_equal": true,
+    "cgram_indices": [
+      129,
+      130,
+      131
+    ]
+  }
+]

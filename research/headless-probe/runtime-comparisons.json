@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-12",
+  "original_rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "patched_rom_sha256": "e1c59d1fda7ed53f39e21f49877e0b0702fc15d2d15fb20a231a80ed2a671ec5",
+  "cases": {
+    "palla": {
+      "changed_pixels": 138,
+      "bbox": [
+        381,
+        102,
+        400,
+        118
+      ],
+      "vram_equal": true,
+      "changed_cgram_indices": [
+        129,
+        130,
+        131
+      ],
+      "pokes": "0763 2f\n",
+      "frames_after_prebattle": 180
+    },
+    "catria": {
+      "changed_pixels": 134,
+      "bbox": [
+        381,
+        102,
+        400,
+        118
+      ],
+      "vram_equal": true,
+      "changed_cgram_indices": [
+        129,
+        130,
+        131
+      ],
+      "pokes": "0763 1c\n",
+      "frames_after_prebattle": 180
+    },
+    "est": {
+      "changed_pixels": 138,
+      "bbox": [
+        381,
+        102,
+        400,
+        118
+      ],
+      "vram_equal": true,
+      "changed_cgram_indices": [
+        129,
+        130,
+        131
+      ],
+      "pokes": "0763 2a\n",
+      "frames_after_prebattle": 180
+    },
+    "offclass": {
+      "changed_pixels": 0,
+      "bbox": null,
+      "vram_equal": true,
+      "changed_cgram_indices": [],
+      "pokes": "0764 2f\n",
+      "frames_after_prebattle": 180
+    },
+    "left-palla-lance": {
+      "changed_pixels": 0,
+      "bbox": null,
+      "vram_equal": true,
+      "changed_cgram_indices": [],
+      "pokes": "0764 2f\n075e 09\n0760 16\n",
+      "frames_after_prebattle": 180
+    },
+    "left-palla-female": {
+      "changed_pixels": 138,
+      "bbox": [
+        111,
+        102,
+        130,
+        118
+      ],
+      "vram_equal": true,
+      "changed_cgram_indices": [
+        193,
+        194,
+        195
+      ],
+      "pokes": "0764 2f\n075e 09\n0760 16\n078c 01\n",
+      "frames_after_prebattle": 180
+    },
+    "caeda": {
+      "changed_pixels": 0,
+      "bbox": null,
+      "vram_equal": true,
+      "changed_cgram_indices": [],
+      "pokes": "",
+      "frames_after_prebattle": 180
+    }
+  },
+  "limits": [
+    "Test-only WRAM fixtures; retain Caeda/enemy original stats, not natural campaign traversal",
+    "Emulator only; no physical hardware",
+    "Only 60 sampled frames of right Palla animation, not every possible action",
+    "Left female case is hypothetical female enemy fixture"
+  ]
+}
