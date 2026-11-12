@@ -1,0 +1,42 @@
+[
+  {
+    "class_id": 17,
+    "frames": 18,
+    "frames_with_hits": 17,
+    "source_pixels_by_index": {
+      "9": 32,
+      "8": 76,
+      "7": 14
+    },
+    "obj_pixel_occurrences_by_index": {
+      "9": 58,
+      "8": 143,
+      "7": 24
+    },
+    "warning": "Occurrences counted before OBJ overlap compositing; candidate index use is not an approved hair mask"
+  },
+  {
+    "class_id": 49,
+    "frames": 44,
+    "frames_with_hits": 43,
+    "source_pixels_by_index": {
+      "14": 172
+    },
+    "obj_pixel_occurrences_by_index": {
+      "14": 574
+    },
+    "warning": "Occurrences counted before OBJ overlap compositing; candidate index use is not an approved hair mask"
+  },
+  {
+    "class_id": 22,
+    "frames": 12,
+    "frames_with_hits": 6,
+    "source_pixels_by_index": {
+      "10": 42
+    },
+    "obj_pixel_occurrences_by_index": {
+      "10": 84
+    },
+    "warning": "Occurrences counted before OBJ overlap compositing; candidate index use is not an approved hair mask"
+  }
+]

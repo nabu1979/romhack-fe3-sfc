@@ -1,6 +1,6 @@
 # 下馬class06 experimental builder
 
-**試作。正式対応ROMではない。** 前提は[dismounted design](dismounted-design.md)と[reviewed remap manifest](dismounted-remap-manifest.json)。既存の騎乗版builder/生成ROMを変更せず、元Rev1から別名出力する。
+**不適合を確認した研究用試作。配布・プレイ用には使用しない。** 前提は[dismounted design](dismounted-design.md)と[reviewed remap manifest](dismounted-remap-manifest.json)。既存の騎乗版builder/生成ROMを変更せず、元Rev1から別名出力する。
 
 ```sh
 python tools/build_dismounted_patch.py "$ORIGINAL_REV1_ROM" \
@@ -46,3 +46,8 @@ reserved palette1/5の動的用途、死亡・必殺・魔法剣等の演出は�
 ### 実エミュレータ初期確認
 
 同じprebattle stateからの下馬パオラfixtureで、試作F100/150/180/200は原版F99/149/179/199と対応した。各対応時刻のRGB差は92 pixels、頭髪に局在。元と同じframe番号で比較すると背景やウィンドウ展開の位相差が生じるため、これを髪以外の描画破損と混同しない。試作には**ロード時に1 frameの遅延**が観測されており、時間完全一致とは主張しない。通常・必殺・死亡・雷剣・左右・対象外の追加実行検証は継続中。これは改造名/class fixtureであり、自然加入した三姉妹の通しプレイ検証ではない。
+
+
+### 発見した不適合: 雷剣のpalette競合
+
+雷剣fixtureのF150で、原版と試作のCGRAM144–159は同じ雷用paletteへ上書きされることを確認した。下馬試作はこのrelative subpalette1へ頭部OBJを移しているため、頭髪が紫化し、髪以外の部位にも描画差が生じる。透明tileの動的検査だけではpalette bankの競合を除外できなかった。**この試作は雷剣不適合のため使用不可。** 通常・必殺・死亡fixtureの成功を全演出の安全性に拡張しない。Drive配布済みの騎乗版とは別の実装であり、下馬試作はDriveへ配布していない。魔法剣時の完全な原版fallbackまたは競合しない設計を再検討する。

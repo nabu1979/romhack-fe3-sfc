@@ -1,0 +1,65 @@
+[
+  {
+    "case": "catria",
+    "original_frame": 179,
+    "experimental_frame": 180,
+    "pixel_difference": 90,
+    "bbox": [
+      365,
+      142,
+      378,
+      154
+    ]
+  },
+  {
+    "case": "est",
+    "original_frame": 179,
+    "experimental_frame": 180,
+    "pixel_difference": 92,
+    "bbox": [
+      365,
+      142,
+      378,
+      154
+    ]
+  },
+  {
+    "case": "caeda",
+    "original_frame": 180,
+    "experimental_frame": 180,
+    "pixel_difference": 0,
+    "bbox": null
+  },
+  {
+    "case": "left-palla",
+    "original_frame": 179,
+    "experimental_frame": 180,
+    "pixel_difference": 92,
+    "bbox": [
+      133,
+      142,
+      146,
+      154
+    ]
+  },
+  {
+    "case": "palla",
+    "original_frame": 179,
+    "experimental_frame": 180,
+    "pixel_difference": 92,
+    "bbox": [
+      365,
+      142,
+      378,
+      154
+    ]
+  },
+  {
+    "case": "mounted_palla_regression",
+    "baseline": "previous mounted prototype",
+    "original_frame": 180,
+    "experimental_frame": 180,
+    "pixel_difference": 0,
+    "bbox": null
+  }
+]

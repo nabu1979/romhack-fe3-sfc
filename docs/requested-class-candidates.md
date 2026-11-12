@@ -47,3 +47,24 @@ python tools/inspect_requested_class_indices.py "$ROM"
 次は髪が明瞭な傭兵・Julian・シスターについて、各髪色indexの全frame使用箇所と非髪共有を特定する。勇者は共有が既に見つかっているので分離設計が必要。通常盗賊は髪か帽子かの識別を先に行う。どれも本人が人物×兵種を採用する前にpatchへ追加しない。
 
 注意: この静的比較は各graphics番号に対応する標準palette pointerを使用する。人物固有palette上書き、左右/向きによるpalette half、武器属性による演出色の選択結果を実行した画像ではない。Julian等の本編最終色は実行時選択経路との照合が必要。
+
+## 追加精査: 全保存frameの髪候補index使用（同日）
+
+`tools/inspect_requested_hair_usage.py` により、傭兵7/8/9・Julian14・シスター10を全保存frameの各OBJで追跡した。[集計](requested-class-index-audit.json)はsource pixelとOBJ内出現回数を区別する。重なったOBJを合成する前の件数なので、最終画面の可視pixel数とは異なる。
+
+| graphics | 全frame / 候補色あり | unique source pixel | 精査結果 |
+|---|---:|---:|---|
+| 傭兵 `$11` | 18 / 17 | 122（7:14,8:76,9:32） | **色8の非髪共有確定**。anim30/frame0のtile `$010` `(6,6),(7,6)` が腰飾り/ベルト上にある。画面相対 `(6,-2),(7,-2)`。頭髪とは明確に離れている。他姿勢でも腰に同色が見える。7/9には目視で明確な非髪共有を見つけなかったが、3色一括palette変更は不可。 |
+| Julian `$31` | 44 / 43 | 172（色14） | 大部分は露出頭髪。**anim85/frame2のみ**tile `$006` `(7,7)`、画面 `(7,-9)` に、髪から離れて首元/マント付近にある赤1pixelが見つかった。髪の端か留め具等かを原絵だけでは確定できない。このpixelを髪に含める判断は保留する。 |
+| シスター `$16` | 12 / 6 | 42（色10） | anim41/frame0,1,2,3,9,10に各14出現。すべて頭髪領域で、色10の明らかな非髪共有は全保存frameで未発見。その他frameは部品のみ/空frameで候補色なし。ただし輪郭・陰影・頭飾りを含めた髪全体のmask認定ではない。 |
+
+Julianの疑義pixelは今回の全保存frame一覧では一度のみ現れる。これを無理に髪と断定したpalette変更、または非髪と断定して単独変更する処理は行っていない。静的に専用と見える色でも、人物固有palette、左右/向き、動的効果、別ロード素材の使用まで安全とは主張しない。
+
+私的追加資料:
+- `private/requested-class-comparison-labeled.png`: 日本語兵種名・代表pose・制約付きの原絵比較。
+- 各classディレクトリの `candidate-hair-all-masks.png`, `hair-closeups.png`: 全frame候補色maskと原絵の拡大比較。
+- `candidate-hair-usage.json`: 各該当pixelのtile座標、OBJ番号、画面座標、同source pixelの再使用一覧。
+
+再現: `python tools/inspect_requested_hair_usage.py "$ROM"`（先に各classの抽出を実施）。
+
+次判断は、傭兵の共有色分離とJulian疑義pixelの実描画照合、シスターの髪全体の濃淡/輪郭範囲確認。通常盗賊は帽子と髪の識別保留を維持。今回も人物採用・ROM patch追加はなし。
