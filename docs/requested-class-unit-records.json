@@ -1,0 +1,342 @@
+[
+  {
+    "pc": "0401dc",
+    "unit": 75,
+    "class_id": 19,
+    "name_id": 56,
+    "source_name": "GALDER",
+    "portrait_id": 53,
+    "sha256": "2d8e2c1dd310ee9701fd3726ac902f6ba9c9670983e577d9c8ca801fe9d95fa5",
+    "adopted": false
+  },
+  {
+    "pc": "0402e8",
+    "unit": 15,
+    "class_id": 19,
+    "name_id": 15,
+    "source_name": "JULIAN",
+    "portrait_id": 15,
+    "sha256": "57858077d765373df9fcab2c3e59de778caed0f2d5a11b80418e7795161b059c",
+    "adopted": false
+  },
+  {
+    "pc": "0402fb",
+    "unit": 16,
+    "class_id": 22,
+    "name_id": 16,
+    "source_name": "LENA",
+    "portrait_id": 16,
+    "sha256": "36738525b1118894047be2dd5a5fd3c13b6e2eb5919c8e86da229c0af472154c",
+    "adopted": false
+  },
+  {
+    "pc": "04030e",
+    "unit": 18,
+    "class_id": 17,
+    "name_id": 18,
+    "source_name": "NAVARRE",
+    "portrait_id": 18,
+    "sha256": "88bc8490edfd2ad9248a63990ba33cee049f0bce2b99c579e7c945c72b4e977c",
+    "adopted": false
+  },
+  {
+    "pc": "04036d",
+    "unit": 96,
+    "class_id": 19,
+    "name_id": 57,
+    "source_name": "SOOTHSIRE",
+    "portrait_id": 53,
+    "sha256": "3398efb5cdd5bdcb4f6525c60ab70e5046757e797a771510a17a87fc8a7a314c",
+    "adopted": false
+  },
+  {
+    "pc": "040380",
+    "unit": 97,
+    "class_id": 19,
+    "name_id": 57,
+    "source_name": "SOOTHSIRE",
+    "portrait_id": 53,
+    "sha256": "e3a333eee1f21111d2b2a5ad2c6bb325a2a0891f6c2826186a4072a598f6d631",
+    "adopted": false
+  },
+  {
+    "pc": "040393",
+    "unit": 54,
+    "class_id": 17,
+    "name_id": 18,
+    "source_name": "NAVARRE",
+    "portrait_id": 18,
+    "sha256": "3115e1b80f55616d2c456cecc19d5fec283e9517480ee91134f23b85d2ced8b7",
+    "adopted": false
+  },
+  {
+    "pc": "040440",
+    "unit": 7,
+    "class_id": 19,
+    "name_id": 7,
+    "source_name": "RICKARD",
+    "portrait_id": 7,
+    "sha256": "f3fabd20eb6871f49bb825d75d56ffb5269025ef26ac4ea9f5f89f57541bf54b",
+    "adopted": false
+  },
+  {
+    "pc": "040631",
+    "unit": 29,
+    "class_id": 22,
+    "name_id": 29,
+    "source_name": "MARIA",
+    "portrait_id": 29,
+    "sha256": "2db16c9311ce7179ae66fcf09f17254f4220757ad1b5d1898da620f46d31796c",
+    "adopted": false
+  },
+  {
+    "pc": "0406df",
+    "unit": 43,
+    "class_id": 18,
+    "name_id": 43,
+    "source_name": "ASTRAM",
+    "portrait_id": 43,
+    "sha256": "1346af529f441040456f518fe38f66b2c70128455c063edc92cef2819fb94e49",
+    "adopted": false
+  },
+  {
+    "pc": "040765",
+    "unit": 38,
+    "class_id": 18,
+    "name_id": 38,
+    "source_name": "SAMSON",
+    "portrait_id": 38,
+    "sha256": "b5e30fd2346bc2ea9a26cb2fae2ead360ef04f672b28c7b06399a585dad4fc54",
+    "adopted": false
+  },
+  {
+    "pc": "0407ef",
+    "unit": 50,
+    "class_id": 22,
+    "name_id": 50,
+    "source_name": "ELICE",
+    "portrait_id": 50,
+    "sha256": "f073f07b1c22f9e16e3b7c923682cdb77cade3c0cc323d869541b5da215c0938",
+    "adopted": false
+  },
+  {
+    "pc": "0408d6",
+    "unit": 119,
+    "class_id": 22,
+    "name_id": 110,
+    "source_name": "MARISHA",
+    "portrait_id": 128,
+    "sha256": "55b9fc380d40881641ad87f47f6fa83a5f2be93e452b66cbfbaa0dd290c2e35f",
+    "adopted": false
+  },
+  {
+    "pc": "0408e9",
+    "unit": 95,
+    "class_id": 17,
+    "name_id": 13,
+    "source_name": "OGMA",
+    "portrait_id": 13,
+    "sha256": "a573fee275db0c416e37eeb764641517d3f356818a850d36a692c9655d7448d0",
+    "adopted": false
+  },
+  {
+    "pc": "0408fc",
+    "unit": 93,
+    "class_id": 22,
+    "name_id": 28,
+    "source_name": "CATRIA",
+    "portrait_id": 124,
+    "sha256": "917b1b6f16954ce6d36573325f383bb5cd99836854bcd2393561c1a5211c8964",
+    "adopted": false
+  },
+  {
+    "pc": "040a68",
+    "unit": 137,
+    "class_id": 17,
+    "name_id": 13,
+    "source_name": "OGMA",
+    "portrait_id": 13,
+    "sha256": "a29a4ecc6a0a404722360130eb1f5145421a947fc889e3ac5c4c9a98581ab3ce",
+    "adopted": false
+  },
+  {
+    "pc": "040a7b",
+    "unit": 115,
+    "class_id": 22,
+    "name_id": 105,
+    "source_name": "YULIYA",
+    "portrait_id": 124,
+    "sha256": "9093c2ec59fa6a17f844abadaba3373a0bc7db2e562d8b8eb8c94f2e18cf655f",
+    "adopted": false
+  },
+  {
+    "pc": "0409f5",
+    "unit": 15,
+    "class_id": 19,
+    "name_id": 15,
+    "source_name": "JULIAN",
+    "portrait_id": 15,
+    "sha256": "0c3328ae5bc12304a34e0fd9f21ace326f28c03901d704b52d4d44c06dcf56a1",
+    "adopted": false
+  },
+  {
+    "pc": "040a1b",
+    "unit": 135,
+    "class_id": 19,
+    "name_id": 15,
+    "source_name": "JULIAN",
+    "portrait_id": 15,
+    "sha256": "ad4da25b33f012f07f1af6a0bb9e340f83b0082bcc301061f5127840a314368f",
+    "adopted": false
+  },
+  {
+    "pc": "040adb",
+    "unit": 139,
+    "class_id": 19,
+    "name_id": 7,
+    "source_name": "RICKARD",
+    "portrait_id": 7,
+    "sha256": "1d4de7a7b88d31020dc080e1c70ffff563adb758fb1be5c1af97d22df4de1115",
+    "adopted": false
+  },
+  {
+    "pc": "040aef",
+    "unit": 52,
+    "class_id": 19,
+    "name_id": 7,
+    "source_name": "RICKARD",
+    "portrait_id": 7,
+    "sha256": "231b3dd99c3d7cc3a06c0946f3876b29105d8345521cf3e521756f2ba40145e7",
+    "adopted": false
+  },
+  {
+    "pc": "040b02",
+    "unit": 139,
+    "class_id": 19,
+    "name_id": 7,
+    "source_name": "RICKARD",
+    "portrait_id": 7,
+    "sha256": "1d4de7a7b88d31020dc080e1c70ffff563adb758fb1be5c1af97d22df4de1115",
+    "adopted": false
+  },
+  {
+    "pc": "040b28",
+    "unit": 121,
+    "class_id": 17,
+    "name_id": 112,
+    "source_name": "SAMUEL",
+    "portrait_id": 130,
+    "sha256": "147df79694456f4a452ec48ce6271263d3ce1d20ea6c73b737ae9ba8ebc50fa6",
+    "adopted": false
+  },
+  {
+    "pc": "040b4f",
+    "unit": 142,
+    "class_id": 17,
+    "name_id": 18,
+    "source_name": "NAVARRE",
+    "portrait_id": 18,
+    "sha256": "210953e5fe057249294aaa6db9f69beb51cd2fb3837d27d420e73b40d4a9983e",
+    "adopted": false
+  },
+  {
+    "pc": "040b9c",
+    "unit": 143,
+    "class_id": 18,
+    "name_id": 43,
+    "source_name": "ASTRAM",
+    "portrait_id": 43,
+    "sha256": "2bd62ca1256e2bd79d58f16df5deb6cba53210c79ecbe4a576669ef906eb0349",
+    "adopted": false
+  },
+  {
+    "pc": "040cac",
+    "unit": 62,
+    "class_id": 18,
+    "name_id": 43,
+    "source_name": "ASTRAM",
+    "portrait_id": 43,
+    "sha256": "8259b3f4c76cee43337fcb93d9f90272f26978d8d6c7e5542c4080158d8e5bea",
+    "adopted": false
+  },
+  {
+    "pc": "040cbf",
+    "unit": 143,
+    "class_id": 18,
+    "name_id": 43,
+    "source_name": "ASTRAM",
+    "portrait_id": 43,
+    "sha256": "8ffcae2229f1dd178379a18b348ac660d1881589c9e62286f711707efcaa65c3",
+    "adopted": false
+  },
+  {
+    "pc": "040ce6",
+    "unit": 155,
+    "class_id": 18,
+    "name_id": 38,
+    "source_name": "SAMSON",
+    "portrait_id": 38,
+    "sha256": "d0eb593eeb47326414141a2824ccc435a482aab9d879a7abfe54a27dd4932cf1",
+    "adopted": false
+  },
+  {
+    "pc": "0401f0",
+    "unit": 13,
+    "class_id": 17,
+    "name_id": 13,
+    "source_name": "OGMA",
+    "portrait_id": 13,
+    "sha256": "8237e1105a6d2421bed0eb964b4a60d3266c3ff1006da2504106b6291dd87a54",
+    "adopted": false
+  },
+  {
+    "pc": "040262",
+    "unit": 93,
+    "class_id": 19,
+    "name_id": 56,
+    "source_name": "GALDER",
+    "portrait_id": 53,
+    "sha256": "339dfdfa793fc5e6bdeb6ae8bb13bf68563e8e4dad1c437f8c0e1a1a303a165d",
+    "adopted": false
+  },
+  {
+    "pc": "0402c1",
+    "unit": 98,
+    "class_id": 19,
+    "name_id": 56,
+    "source_name": "GALDER",
+    "portrait_id": 53,
+    "sha256": "ffd3ffbf7f6725a76a113f2bccc1b799ca471405394cd11f402383739a1f4c8c",
+    "adopted": false
+  },
+  {
+    "pc": "0404a1",
+    "unit": 25,
+    "class_id": 17,
+    "name_id": 25,
+    "source_name": "CAESAR",
+    "portrait_id": 25,
+    "sha256": "0d21db53fc6b6b1ebd05625a1d866f9679a724a27055642625b14ca2d18b52f5",
+    "adopted": false
+  },
+  {
+    "pc": "0404b4",
+    "unit": 26,
+    "class_id": 17,
+    "name_id": 26,
+    "source_name": "RADD",
+    "portrait_id": 26,
+    "sha256": "a269197405d846727d2dd5d8951ba31d2505107ed9a235a2a59dd7b855296cad",
+    "adopted": false
+  },
+  {
+    "pc": "040816",
+    "unit": 50,
+    "class_id": 22,
+    "name_id": 50,
+    "source_name": "ELICE",
+    "portrait_id": 50,
+    "sha256": "596ea7c9ec2446b110bc34567682e29803ac82c1fecd217b80fb596acfb361b7",
+    "adopted": false
+  }
+]

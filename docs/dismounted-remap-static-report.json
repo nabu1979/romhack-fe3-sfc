@@ -1,0 +1,10 @@
+{
+  "frames": 27,
+  "nonhair_opaque_checks": 9180,
+  "nonhair_rgb_differences": 0,
+  "hair_opaque_checks": 1120,
+  "transparent_checks": 9826,
+  "external_palette_objects": 83,
+  "palette_halves_checked": 2,
+  "scope": "in-memory mechanism self-test, not a ROM patch or runtime validation"
+}

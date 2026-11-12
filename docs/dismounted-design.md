@@ -2,11 +2,11 @@
 
 確認日: 2026-11-12。対象は既存と同じ日本語Rev1 SHA-256 `ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18`。
 
-**読み取り解析と設計案のみ。未承認・未実装。正式パッチやROMは変更していない。** palette 1の動的用途の検証が別途必要であり、本書は利用可能と断定しない。
+**設計解析記録。現在は続行指示に基づく独立experimental builderを実装済み。** [実装と検証](dismounted-builder-experimental.md)を参照。配布済み騎乗版は変更しておらず、全条件での正式対応を意味しない。
 
 ## 目的と前提
 
-静的検証側で提示された案は、髪を含む30 OBJだけをsubpalette 0→1に切り替え、髪index 3の33 source pixelsをindex 15へ移すこと。これは本書で再計数した結果ではなく、別の静的調査から受け取った前提である。
+静的検証側で提示された案は、髪を含む30 OBJだけをsubpalette 0→1に切り替え、髪index 3の32 source pixelsをindex 15へ移すこと。これは本書で再計数した結果ではなく、別の静的調査から受け取った前提である。
 
 共有graphicsや共有OAMを直接改変しない。class `$06`のパオラ（name `$2F`）、カチュア（`$1C`）、エスト（`$2A`）だけがcloneを参照する。他人物・他class・他animationは原版へ戻す。cloneの3人物共有はpixel/index再割当が同じ場合に限り、色は人物別paletteで持つ。
 
@@ -94,7 +94,7 @@ cloneはOAM entryの必要なpalette bitsだけを変える。animation command 
 現状は次の確認が済むまで正式拡張しない。
 
 1. class06のreserved subpalette1が武器・攻撃特殊効果・被弾点滅・左右・palette前後半・各武器種で上書きされないこと。占有されるなら本案を棄却/再設計する。
-2. 許可された30 OBJ/33 pixels以外の元graphics・OAM・画素が不変であること。
+2. 許可された30 OBJ/32 pixels以外の元graphics・OAM・画素が不変であること。
 3. 両側三姉妹、片側対象外、同class別人物、別class三姉妹、上下byteに隣接値が入る場合でside/対象判別が正しいこと。
 4. clone graphicsとclone OAMが必ず同じ人物側で同時に選択され、片方だけ切り替わる状態がないこと。
 5. 元のclass06 character・非対象classが元pointerへ入り、改変前と描画差分ゼロであること。
