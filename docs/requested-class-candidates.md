@@ -89,3 +89,24 @@ Julianの疑義pixelは今回の全保存frame一覧では一度のみ現れる�
 `private/requested-0x3/` に全30frame、metadata、compact比較、`head-closeups.png` を保存。`private/requested-class-comparison-labeled.png` は「傭兵」に訂正しソシアルナイトを追加した。候補として維持するが、現段階では髪改色対象に採用せず、兜・鎧・馬を変更しない。
 
 再現: `python tools/inspect_class_frames.py "$ROM" --class-id 0x03 --out private/requested-0x3`
+
+## 追加精査: 顔画像による髪色根拠（11名・未採用）
+
+原ROMの通常顔画像を正しい48×64 OAM配置で復元し、目視で髪を識別した。最多色を髪色と判定していない。顔内の代表1点の座標・palette index・原BGR555・RGB、顔pointer、record/hashを [candidate-portrait-samples.json](candidate-portrait-samples.json) に保存した。この1点は確認根拠であり、髪全体の濃淡paletteや採用色の提案ではない。
+
+| 兵種候補 | 人物 / portrait ID | 顔で確認できた色相 | 比較に役立つ点・残る制約 |
+|---|---|---|---|
+| 傭兵 `$11` | オグマ0D / ナバール12 / シーザ19 / ラディ1A | 黄・金 / 暗い茶 / 黄土・暗い金 / 赤 | 共通の明色頭髪と顔ごとの差が明瞭。腰飾りと色8共有があるので人物別paletteだけでは成立しない。 |
+| 勇者 `$12` | アストリア2B / サムソン26 | 黄 / 青 | サムソンは共通の金色頭髪との差が明瞭。ただし盾縁との共有色を保護する必要。傭兵人物の昇格後を無断で採用しない。 |
+| 盗賊 `$13`（Julian戦闘 `$31`） | ジュリアン0F / リカード07 | 赤 / 青 | Julianは原戦闘も赤髪で大きな色相差はない。リカードの顔は青髪だが、通常盗賊の紫の頭部が帽子状であるため髪として改色しない。 |
+| シスター `$16` | レナ10 / マリア1D / エリス32 | 赤 / 赤 / 青 | レナ・マリアは原戦闘の赤髪と同系統で、差を大きく見せる例ではない。エリスは青髪が明瞭で、顔由来の差を比較する代表候補になる。ただし本人による採用前であり改修しない。 |
+
+`private/requested-candidate-portraits.png` は顔11名の一覧。`private/candidate-faces-versus-original-battle.png` は顔と対応する原戦闘graphicsの比較。双方とも原画素をnearest整数倍拡大し、改色していない。戦闘画像はclass標準paletteによる静的抽出で、各人物の実行時固有palette選択を確認したスクリーンショットではない。この差を本編で発生する色不一致の確定証拠として扱わない。
+
+顔復元・採取の再現:
+
+```sh
+python tools/inspect_candidate_portrait_samples.py "$ROM" --metadata /tmp/candidate-portrait-samples.json
+```
+
+ソシアルナイトの兜から露出髪を識別できないという保留は変わらない。顔に髪があっても、兜や馬のたてがみをその色に置き換える根拠にはしない。

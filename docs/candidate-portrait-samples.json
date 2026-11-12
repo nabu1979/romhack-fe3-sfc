@@ -1,0 +1,281 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "method": "Manually viewed portrait, sampled one hair point. Not dominant color, not full hair mask or proposed battle palette.",
+  "records": [
+    {
+      "name_ja": "オグマ",
+      "unit_id": 13,
+      "name_id": 13,
+      "portrait_id": 13,
+      "unit_class": 17,
+      "record_pc": "0401f0",
+      "record_sha256": "8237e1105a6d2421bed0eb964b4a60d3266c3ff1006da2504106b6291dd87a54",
+      "portrait_pointer_bus": "d1c8b2",
+      "compressed_bytes": 1471,
+      "decoded_sha256": "ebcfb2d6e12c6dc040b1e6def57a361ea3d2bb9c716dedf27cf0158c025eee58",
+      "observed_hue": "黄・金",
+      "hair_sample_xy": [
+        25,
+        10
+      ],
+      "palette_index": 11,
+      "bgr555": "0f1f",
+      "rgb": [
+        255,
+        197,
+        24
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "ナバール",
+      "unit_id": 18,
+      "name_id": 18,
+      "portrait_id": 18,
+      "unit_class": 17,
+      "record_pc": "04030e",
+      "record_sha256": "88bc8490edfd2ad9248a63990ba33cee049f0bce2b99c579e7c945c72b4e977c",
+      "portrait_pointer_bus": "d1e524",
+      "compressed_bytes": 1307,
+      "decoded_sha256": "d9c5b619f60ac68e2ae46e5b8ab275ac2cfe3355ffbf006439068a02e5eb5f1a",
+      "observed_hue": "暗い茶",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 7,
+      "bgr555": "08cc",
+      "rgb": [
+        98,
+        49,
+        16
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "シーザ",
+      "unit_id": 25,
+      "name_id": 25,
+      "portrait_id": 25,
+      "unit_class": 17,
+      "record_pc": "0404a1",
+      "record_sha256": "0d21db53fc6b6b1ebd05625a1d866f9679a724a27055642625b14ca2d18b52f5",
+      "portrait_pointer_bus": "d28b07",
+      "compressed_bytes": 1289,
+      "decoded_sha256": "a44a780fbb288a00073ff8e2a01573ec3832f60227848c918cf8be465a0f17f2",
+      "observed_hue": "黄土・暗い金",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 11,
+      "bgr555": "0df4",
+      "rgb": [
+        164,
+        123,
+        24
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "ラディ",
+      "unit_id": 26,
+      "name_id": 26,
+      "portrait_id": 26,
+      "unit_class": 17,
+      "record_pc": "0404b4",
+      "record_sha256": "a269197405d846727d2dd5d8951ba31d2505107ed9a235a2a59dd7b855296cad",
+      "portrait_pointer_bus": "d29010",
+      "compressed_bytes": 1299,
+      "decoded_sha256": "431504094ed8a89619f48eb69c9775509c998b52356f01eece1a980e0086f180",
+      "observed_hue": "赤",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 13,
+      "bgr555": "0879",
+      "rgb": [
+        205,
+        24,
+        16
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "アストリア",
+      "unit_id": 43,
+      "name_id": 43,
+      "portrait_id": 43,
+      "unit_class": 18,
+      "record_pc": "0406df",
+      "record_sha256": "1346af529f441040456f518fe38f66b2c70128455c063edc92cef2819fb94e49",
+      "portrait_pointer_bus": "d2e997",
+      "compressed_bytes": 1331,
+      "decoded_sha256": "d4beff16614ae23c230c9b9ac5d6f1e88de300bfb9a970f285d2cc0e73c2a681",
+      "observed_hue": "黄",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 11,
+      "bgr555": "039f",
+      "rgb": [
+        255,
+        230,
+        0
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "サムソン",
+      "unit_id": 38,
+      "name_id": 38,
+      "portrait_id": 38,
+      "unit_class": 18,
+      "record_pc": "040765",
+      "record_sha256": "b5e30fd2346bc2ea9a26cb2fae2ead360ef04f672b28c7b06399a585dad4fc54",
+      "portrait_pointer_bus": "d2cf30",
+      "compressed_bytes": 1399,
+      "decoded_sha256": "8b1e772f9b2bfb20c1f943f43a96b517b18f0fe5c69773359e896874fe6796af",
+      "observed_hue": "青",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 9,
+      "bgr555": "6da6",
+      "rgb": [
+        49,
+        106,
+        222
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "ジュリアン",
+      "unit_id": 15,
+      "name_id": 15,
+      "portrait_id": 15,
+      "unit_class": 19,
+      "record_pc": "0402e8",
+      "record_sha256": "57858077d765373df9fcab2c3e59de778caed0f2d5a11b80418e7795161b059c",
+      "portrait_pointer_bus": "d1d435",
+      "compressed_bytes": 1366,
+      "decoded_sha256": "6d3e3b5140c9359373e2241906b70d3072ae676f69d5e3b998f79ce58291530d",
+      "observed_hue": "赤",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 10,
+      "bgr555": "001f",
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "リカード",
+      "unit_id": 7,
+      "name_id": 7,
+      "portrait_id": 7,
+      "unit_class": 19,
+      "record_pc": "040440",
+      "record_sha256": "f3fabd20eb6871f49bb825d75d56ffb5269025ef26ac4ea9f5f89f57541bf54b",
+      "portrait_pointer_bus": "d1a6e1",
+      "compressed_bytes": 1445,
+      "decoded_sha256": "b57519e87e5ce9d983d38f0097a2d60394f6bc1906cce174cf615fe4564f45fe",
+      "observed_hue": "青",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 11,
+      "bgr555": "6da6",
+      "rgb": [
+        49,
+        106,
+        222
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "レナ",
+      "unit_id": 16,
+      "name_id": 16,
+      "portrait_id": 16,
+      "unit_class": 22,
+      "record_pc": "0402fb",
+      "record_sha256": "36738525b1118894047be2dd5a5fd3c13b6e2eb5919c8e86da229c0af472154c",
+      "portrait_pointer_bus": "d1d98b",
+      "compressed_bytes": 1574,
+      "decoded_sha256": "e035816ddeb8ecd48a9bf1c23e33c7f3e2890aac25d3812a480bbea6e07c4f71",
+      "observed_hue": "赤",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 13,
+      "bgr555": "0033",
+      "rgb": [
+        156,
+        8,
+        0
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "マリア",
+      "unit_id": 29,
+      "name_id": 29,
+      "portrait_id": 29,
+      "unit_class": 22,
+      "record_pc": "040631",
+      "record_sha256": "2db16c9311ce7179ae66fcf09f17254f4220757ad1b5d1898da620f46d31796c",
+      "portrait_pointer_bus": "d29fa8",
+      "compressed_bytes": 1499,
+      "decoded_sha256": "07b46feb624c9fb14e197cae446b42183bcdc31b943395a5daf063dbda6396e7",
+      "observed_hue": "赤",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 10,
+      "bgr555": "0033",
+      "rgb": [
+        156,
+        8,
+        0
+      ],
+      "adopted": false
+    },
+    {
+      "name_ja": "エリス",
+      "unit_id": 50,
+      "name_id": 50,
+      "portrait_id": 50,
+      "unit_class": 22,
+      "record_pc": "0407ef",
+      "record_sha256": "f073f07b1c22f9e16e3b7c923682cdb77cade3c0cc323d869541b5da215c0938",
+      "portrait_pointer_bus": "d38e1d",
+      "compressed_bytes": 1311,
+      "decoded_sha256": "0656dac258ea4cf359954a2039f26b559bf8bd24a1cedda95a1cd9efc5846eea",
+      "observed_hue": "青",
+      "hair_sample_xy": [
+        20,
+        8
+      ],
+      "palette_index": 10,
+      "bgr555": "6da6",
+      "rgb": [
+        49,
+        106,
+        222
+      ],
+      "adopted": false
+    }
+  ]
+}
