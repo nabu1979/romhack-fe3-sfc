@@ -11,6 +11,7 @@ SFC『ファイアーエムブレム 紋章の謎』の原作のゲーム内容�
 - [三姉妹ペガサスナイト試作・検証](docs/pegasus-prototype.md)
 - [昇格・下馬の追加調査](docs/class-extension-research.md)
 - [下馬版の独立試作](docs/dismounted-builder-experimental.md)
+- [第1章から試せるTEST専用版](docs/start-test-roms.md)
 - [三姉妹以外の未採用候補](docs/additional-candidates.md)
 - [追加指定兵種の候補調査](docs/requested-class-candidates.md)
 

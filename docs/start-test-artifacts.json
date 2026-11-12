@@ -1,0 +1,30 @@
+{
+  "purpose": "TEST ONLY; Chapter1 Caeda name/portrait substitution, not campaign saves",
+  "base_guarded_v2_sha256": "18cdb1256739a57fd8213932402a2e0857d20660a67dc0636db91df23fd12dbd",
+  "artifacts": [
+    {
+      "rom": "TEST-ONLY-Chapter1-catria-guarded-v2.sfc",
+      "rom_sha256": "5ca50310f56f38b4f5b3dbb2f1fae83960aa0af8fd3b66c8a033a5b92af1075c",
+      "rom_bytes": 4194304,
+      "ips": "TEST-ONLY-Chapter1-catria-guarded-v2.ips",
+      "ips_sha256": "857ff114dfbb1044d65f996237c619d92e7a6d679cc303ee8876d930d68d6b24",
+      "ips_bytes": 10404
+    },
+    {
+      "rom": "TEST-ONLY-Chapter1-est-guarded-v2.sfc",
+      "rom_sha256": "cb4593a26f1f083abfe8cbca150d833784b308a7d2bf8c71f9325a77a5e027f1",
+      "rom_bytes": 4194304,
+      "ips": "TEST-ONLY-Chapter1-est-guarded-v2.ips",
+      "ips_sha256": "8723b8e6252ff1da6883f8e138485535cd308276c77ce2b5f2632701715a7c11",
+      "ips_bytes": 10404
+    },
+    {
+      "rom": "TEST-ONLY-Chapter1-palla-guarded-v2.sfc",
+      "rom_sha256": "df1b6a2c0b877b71948c91f161cbea0f419aefd1daf96998bd151181812bc3f8",
+      "rom_bytes": 4194304,
+      "ips": "TEST-ONLY-Chapter1-palla-guarded-v2.ips",
+      "ips_sha256": "36ada6dc551c35cb42ca51294c8b0e1d7b3051d9cd6dbe4af90409d30cc62d01",
+      "ips_bytes": 10404
+    }
+  ]
+}

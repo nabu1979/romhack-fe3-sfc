@@ -1,0 +1,66 @@
+{
+  "save-confirm.srm": {
+    "bytes": 8192,
+    "sha256": "4b3b8a9695e4b9f610b078eb273eab2200793d8a4672a1912dda29559ccf12cf"
+  },
+  "test-palla-save.srm": {
+    "bytes": 8192,
+    "sha256": "4b3b8a9695e4b9f610b078eb273eab2200793d8a4672a1912dda29559ccf12cf"
+  },
+  "prebattle.state": {
+    "bytes": 295804,
+    "sha256": "1cc406cdc8c4633fa852022daa8e212cb026cdbac75e1562f0195d6f9cc6c638"
+  },
+  "natural_palla": {
+    "name": 47,
+    "dismounted_class": 6,
+    "weapon": 0,
+    "mounted_battle_verified": true,
+    "dismount_via_game_menu_verified": true
+  },
+  "sram_status": "export_import_works_but_test_persona_not_preserved",
+  "catria_est_natural_runtime": "not_run",
+  "test_roms": {
+    "TEST-ONLY-Chapter1-est-guarded-v2.sfc": "cb4593a26f1f083abfe8cbca150d833784b308a7d2bf8c71f9325a77a5e027f1",
+    "TEST-ONLY-Chapter1-catria-guarded-v2.sfc": "5ca50310f56f38b4f5b3dbb2f1fae83960aa0af8fd3b66c8a033a5b92af1075c",
+    "TEST-ONLY-Chapter1-palla-guarded-v2.sfc": "df1b6a2c0b877b71948c91f161cbea0f419aefd1daf96998bd151181812bc3f8"
+  },
+  "private_evidence": {
+    "test-palla-map.png": {
+      "sha256": "7f87ae75f4db0b4fce1c0331943a99d917514b664733f08ecf56b5ebeedea1a1",
+      "not_committed": true
+    },
+    "test-palla-select.png": {
+      "sha256": "b35c4b53bdbd8c7a3f1d4c06ec215742dd56e6bd36a48797e708f09d54573e02",
+      "not_committed": true
+    },
+    "test-palla-battle.png": {
+      "sha256": "9427f61a0663cc6a5a8db1edb23d87a13a2b637b3adaf1d5e299667b050123c1",
+      "not_committed": true
+    },
+    "test-palla-dismount-now.png": {
+      "sha256": "c977b84947c8f461b016607a41c893f4e55d52e963ce277002f0df6add0f812f",
+      "not_committed": true
+    },
+    "test-palla-dismounted-battle.png": {
+      "sha256": "aa0831b9654597f0741f29037b85f0affe612d4cdcbf1b612b5193ae4fa20d1b",
+      "not_committed": true
+    },
+    "test-palla-save.png": {
+      "sha256": "a3cf2a97e75043da4edd42f879db3b433a3a59ebd800cb912bca5103558b8cfb",
+      "not_committed": true
+    },
+    "test-palla-resume-list.png": {
+      "sha256": "e0b7fcb7b32fc8f7bfa1357237f1362cf2e427bdc257aee18948d1f25f45d052",
+      "not_committed": true
+    },
+    "test-palla-resume-target.png": {
+      "sha256": "c5c969a7d8436bbcc2ff527f94db1649b42dedcf68b909da258089198e5987dc",
+      "not_committed": true
+    },
+    "test-palla-validation-contact.png": {
+      "sha256": "4d311883a61132f4e3a0698aee40929650d57c498a68f14c829a243e65dfe0d5",
+      "not_committed": true
+    }
+  }
+}
