@@ -1,0 +1,98 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "frames": 52,
+  "gfx_bytes": 7680,
+  "source_effect_tile_palettes": {
+    "139": [
+      1,
+      2
+    ],
+    "140": [
+      1,
+      2
+    ],
+    "141": [
+      1,
+      2
+    ],
+    "142": [
+      1,
+      2
+    ],
+    "143": [
+      1,
+      2
+    ],
+    "155": [
+      1,
+      2
+    ],
+    "156": [
+      1,
+      2
+    ],
+    "171": [
+      1,
+      2
+    ],
+    "172": [
+      1,
+      2
+    ],
+    "187": [
+      1,
+      2
+    ],
+    "188": [
+      1,
+      2
+    ]
+  },
+  "effect_clone_tiles": {
+    "139": 59,
+    "140": 66,
+    "141": 94,
+    "142": 101,
+    "143": 111,
+    "155": 118,
+    "156": 119,
+    "171": 120,
+    "172": 127,
+    "187": 169,
+    "188": 170
+  },
+  "unused_destinations_confirmed_all_saved_frames": true,
+  "ordinary_sword_weapon_bytes": {
+    "0": 512,
+    "1": 512,
+    "2": 512,
+    "3": 512,
+    "4": 512,
+    "5": 512,
+    "6": 512,
+    "7": 512,
+    "8": 512,
+    "10": 512,
+    "11": 512,
+    "12": 512,
+    "13": 512,
+    "14": 512
+  },
+  "weapon_overlay_tile_interval": [
+    240,
+    255
+  ],
+  "fade": {
+    "pc": "035B34",
+    "sha256": "99ff2441d798db2e3340aa88f14d3a8ddd266aef75f6a93f5fb522aef029252b",
+    "colours": 48,
+    "stages": 32,
+    "black_words_all_equal": true,
+    "transform": "componentwise saturating +stage; independent of colour index"
+  },
+  "limitations": [
+    "Stored-frame inventory is not a whole-battle dynamic trace",
+    "Magic/special weapon and opponent-effect exclusions must be applied to the whole battle",
+    "OBJ allocation, VRAM writes and runtime effect sequences require emulator verification"
+  ]
+}

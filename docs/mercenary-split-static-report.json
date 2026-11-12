@@ -1,0 +1,244 @@
+[
+  {
+    "name": "ogma",
+    "status": "EXPERIMENTAL_STATIC_ONLY",
+    "frames": 18,
+    "nonhair_composited_rgb_checks": 7302,
+    "differences": 0,
+    "frame_objs": [
+      {
+        "animation": 30,
+        "frame": 0,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 1,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 2,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 3,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 4,
+        "original_objs": 7,
+        "split_objs": 10
+      },
+      {
+        "animation": 30,
+        "frame": 5,
+        "original_objs": 9,
+        "split_objs": 9
+      },
+      {
+        "animation": 30,
+        "frame": 6,
+        "original_objs": 11,
+        "split_objs": 11
+      },
+      {
+        "animation": 30,
+        "frame": 7,
+        "original_objs": 12,
+        "split_objs": 12
+      },
+      {
+        "animation": 30,
+        "frame": 8,
+        "original_objs": 8,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 9,
+        "original_objs": 8,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 10,
+        "original_objs": 14,
+        "split_objs": 14
+      },
+      {
+        "animation": 30,
+        "frame": 11,
+        "original_objs": 7,
+        "split_objs": 7
+      },
+      {
+        "animation": 30,
+        "frame": 12,
+        "original_objs": 9,
+        "split_objs": 9
+      },
+      {
+        "animation": 30,
+        "frame": 13,
+        "original_objs": 9,
+        "split_objs": 9
+      },
+      {
+        "animation": 30,
+        "frame": 14,
+        "original_objs": 7,
+        "split_objs": 7
+      },
+      {
+        "animation": 30,
+        "frame": 15,
+        "original_objs": 5,
+        "split_objs": 5
+      },
+      {
+        "animation": 31,
+        "frame": 0,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 31,
+        "frame": 1,
+        "original_objs": 8,
+        "split_objs": 8
+      }
+    ],
+    "limitations": [
+      "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+      "Magic gate and pointer hooks not integrated"
+    ]
+  },
+  {
+    "name": "navarre",
+    "status": "EXPERIMENTAL_STATIC_ONLY",
+    "frames": 18,
+    "nonhair_composited_rgb_checks": 7302,
+    "differences": 0,
+    "frame_objs": [
+      {
+        "animation": 30,
+        "frame": 0,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 1,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 2,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 3,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 4,
+        "original_objs": 7,
+        "split_objs": 10
+      },
+      {
+        "animation": 30,
+        "frame": 5,
+        "original_objs": 9,
+        "split_objs": 9
+      },
+      {
+        "animation": 30,
+        "frame": 6,
+        "original_objs": 11,
+        "split_objs": 11
+      },
+      {
+        "animation": 30,
+        "frame": 7,
+        "original_objs": 12,
+        "split_objs": 12
+      },
+      {
+        "animation": 30,
+        "frame": 8,
+        "original_objs": 8,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 9,
+        "original_objs": 8,
+        "split_objs": 8
+      },
+      {
+        "animation": 30,
+        "frame": 10,
+        "original_objs": 14,
+        "split_objs": 14
+      },
+      {
+        "animation": 30,
+        "frame": 11,
+        "original_objs": 7,
+        "split_objs": 7
+      },
+      {
+        "animation": 30,
+        "frame": 12,
+        "original_objs": 9,
+        "split_objs": 9
+      },
+      {
+        "animation": 30,
+        "frame": 13,
+        "original_objs": 9,
+        "split_objs": 9
+      },
+      {
+        "animation": 30,
+        "frame": 14,
+        "original_objs": 7,
+        "split_objs": 7
+      },
+      {
+        "animation": 30,
+        "frame": 15,
+        "original_objs": 5,
+        "split_objs": 5
+      },
+      {
+        "animation": 31,
+        "frame": 0,
+        "original_objs": 5,
+        "split_objs": 8
+      },
+      {
+        "animation": 31,
+        "frame": 1,
+        "original_objs": 8,
+        "split_objs": 8
+      }
+    ],
+    "limitations": [
+      "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+      "Magic gate and pointer hooks not integrated"
+    ]
+  }
+]

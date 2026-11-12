@@ -1,0 +1,121 @@
+{
+  "before_sha256": "9da05841e94c1966ec868df47efb85ab1990b1e6130cf7eec18f14492898f3b6",
+  "after_sha256": "b9e7fda5ddf7ae30fc2591de5bfb172193d1e92e1cd4b0276ccb38db8a30ce4a",
+  "unchanged_regions": [
+    {
+      "name": "mounted_palette_and_code",
+      "pc_start": "300200",
+      "pc_end_exclusive": "300500",
+      "unchanged": true,
+      "sha256": "871bbd900207ae471caa7dc49e7af2b93aedace60fb296756a157aeeb5a6a17a"
+    },
+    {
+      "name": "dismounted_code",
+      "pc_start": "304000",
+      "pc_end_exclusive": "304600",
+      "unchanged": true,
+      "sha256": "72cb53cc4ccbe0418ab900fd1b284b0fb1ce792597d6b11e8b5bd85ce39e152b"
+    },
+    {
+      "name": "dismounted_palettes",
+      "pc_start": "305000",
+      "pc_end_exclusive": "305300",
+      "unchanged": true,
+      "sha256": "81b2298d4ff675df6ff41ed316d7cfa8edb14b27f852da8bc10f4360459364f9"
+    },
+    {
+      "name": "dismounted_gfx_anim",
+      "pc_start": "310000",
+      "pc_end_exclusive": "319000",
+      "unchanged": true,
+      "sha256": "48b0490d5f1f91c17b191944b5fc9d6db0be5ea5c131b870ab25aaeb3808db8e"
+    },
+    {
+      "name": "elice_sister",
+      "pc_start": "320000",
+      "pc_end_exclusive": "321100",
+      "unchanged": true,
+      "sha256": "fd17119a89b141a67f3a0047ae3a14b93c1fcdbd246512d12c15b49871483bdb"
+    },
+    {
+      "name": "mercenary_code",
+      "pc_start": "330000",
+      "pc_end_exclusive": "333000",
+      "unchanged": true,
+      "sha256": "8fdba31781fc5844cf9043fbea955b204d86d4b1763c8b0305943579dd1e7392"
+    },
+    {
+      "name": "mercenary_compressed_gfx",
+      "pc_start": "338000",
+      "pc_end_exclusive": "340000",
+      "unchanged": true,
+      "sha256": "0c74ac9b58805b013af7c40f3efa7046385aa4aeddeeab0a62b0532a3bcac648"
+    },
+    {
+      "name": "mercenary_compressed_anim",
+      "pc_start": "340000",
+      "pc_end_exclusive": "344000",
+      "unchanged": true,
+      "sha256": "d722f0ef1d0e714ac9f28fba9cf4e84c70e26fefb3618231dd7f451779377629"
+    },
+    {
+      "name": "mercenary_palettes",
+      "pc_start": "344000",
+      "pc_end_exclusive": "344400",
+      "unchanged": true,
+      "sha256": "7a6729263a288b8df8218cbd4063ebc7f43339c8f5067c9c5ffcc67cd8830a3c"
+    },
+    {
+      "name": "hero_code",
+      "pc_start": "350000",
+      "pc_end_exclusive": "353000",
+      "unchanged": true,
+      "sha256": "3bac356fccc10bf970e182a5ef443bd4921446bf87378af9ec574f8a4e09094e"
+    },
+    {
+      "name": "hero_compressed_gfx",
+      "pc_start": "358000",
+      "pc_end_exclusive": "360000",
+      "unchanged": true,
+      "sha256": "f542212c9289d0a97834d521c90c8ae1bf4cef56929623a1cd1a7091df4e26d1"
+    },
+    {
+      "name": "hero_compressed_anim",
+      "pc_start": "360000",
+      "pc_end_exclusive": "364000",
+      "unchanged": true,
+      "sha256": "df1d108f4b642ea17a01b6b884e00c0877521fbf24a67180e250196f610d7f73"
+    },
+    {
+      "name": "hero_palettes",
+      "pc_start": "364000",
+      "pc_end_exclusive": "364300",
+      "unchanged": true,
+      "sha256": "227953a32008ba51334875baa5a3251c1a8e381df9b064d78281f495c10d7752"
+    },
+    {
+      "name": "elice_bishop",
+      "pc_start": "370000",
+      "pc_end_exclusive": "371100",
+      "unchanged": true,
+      "sha256": "2615a16014b365a26d0b38522dc884df57ffd88d1901520003104a0790bbd644"
+    },
+    {
+      "name": "palette_table_entries_0_80",
+      "pc_start": "300100",
+      "pc_end_exclusive": "3001f3",
+      "unchanged": true,
+      "sha256": "f879729ae8acc2f3b92c4f9023ff39c55515dfa56ccb64c56eafb84e4eddd1f7"
+    }
+  ],
+  "changed_byte_count": 3072,
+  "changed_scope": "Archer wrapper code, hunter clone GFX, archer palette entries/data, initial selector/GFX hook jump targets, checksum only",
+  "qualification": "Prior character assets and implementation bytes are unchanged. Their runtime evidence carries over at component level, but new wrapper dispatch and global interaction still require all-version regression; this is not proof all-version execution passed.",
+  "palette_table": {
+    "start": "300100",
+    "entry_count": 85,
+    "end_exclusive": "3001ff",
+    "next_region": "300200",
+    "non_overlap": true
+  }
+}

@@ -56,7 +56,13 @@
           "lightness": 0.41935483870967744,
           "saturation": 1.0
         }
-      ]
+      ],
+      "hero_colours": {
+        "8": 667,
+        "9": 534,
+        "72": 9947,
+        "73": 10970
+      }
     },
     "navarre": {
       "portrait_sample_bgr555": 2252,
@@ -111,6 +117,182 @@
           "new": 346,
           "lightness": 0.41935483870967744,
           "saturation": 1.0
+        }
+      ],
+      "hero_colours": {
+        "8": 379,
+        "9": 310,
+        "72": 9755,
+        "73": 10778
+      }
+    },
+    "caesar": {
+      "name_id_hex": "19",
+      "class_id_hex": "11",
+      "portrait_sample_bgr555": 3572,
+      "portrait_sample_xy": [
+        20,
+        8
+      ],
+      "hue": 0.11764705882352942,
+      "colours": {
+        "7": 32767,
+        "8": 14109,
+        "9": 6709,
+        "71": 28639,
+        "72": 735,
+        "73": 602
+      },
+      "evidence": [
+        {
+          "word": 7,
+          "original": 32767,
+          "new": 32767,
+          "lightness": 1.0,
+          "saturation": 0.0
+        },
+        {
+          "word": 8,
+          "original": 14266,
+          "new": 14109,
+          "lightness": 0.6774193548387096,
+          "saturation": 0.8000000000000002
+        },
+        {
+          "word": 9,
+          "original": 6834,
+          "new": 6709,
+          "lightness": 0.4354838709677419,
+          "saturation": 0.5555555555555556
+        },
+        {
+          "word": 71,
+          "original": 28543,
+          "new": 28639,
+          "lightness": 0.935483870967742,
+          "saturation": 1.0
+        },
+        {
+          "word": 72,
+          "original": 447,
+          "new": 735,
+          "lightness": 0.5,
+          "saturation": 1.0
+        },
+        {
+          "word": 73,
+          "original": 282,
+          "new": 602,
+          "lightness": 0.41935483870967744,
+          "saturation": 1.0
+        }
+      ]
+    },
+    "radd": {
+      "name_id_hex": "1A",
+      "class_id_hex": "11",
+      "portrait_sample_bgr555": 2169,
+      "portrait_sample_xy": [
+        20,
+        8
+      ],
+      "hue": 0.007246376811594217,
+      "colours": {
+        "7": 32767,
+        "8": 13789,
+        "9": 6389,
+        "71": 28543,
+        "72": 63,
+        "73": 58
+      },
+      "evidence": [
+        {
+          "word": 7,
+          "original": 32767,
+          "new": 32767,
+          "lightness": 1.0,
+          "saturation": 0.0
+        },
+        {
+          "word": 8,
+          "original": 14266,
+          "new": 13789,
+          "lightness": 0.6774193548387096,
+          "saturation": 0.8000000000000002
+        },
+        {
+          "word": 9,
+          "original": 6834,
+          "new": 6389,
+          "lightness": 0.4354838709677419,
+          "saturation": 0.5555555555555556
+        },
+        {
+          "word": 71,
+          "original": 28543,
+          "new": 28543,
+          "lightness": 0.935483870967742,
+          "saturation": 1.0
+        },
+        {
+          "word": 72,
+          "original": 447,
+          "new": 63,
+          "lightness": 0.5,
+          "saturation": 1.0
+        },
+        {
+          "word": 73,
+          "original": 282,
+          "new": 58,
+          "lightness": 0.41935483870967744,
+          "saturation": 1.0
+        }
+      ]
+    },
+    "samson": {
+      "name_id_hex": "26",
+      "class_id_hex": "12",
+      "portrait_sample_bgr555": 28070,
+      "portrait_sample_xy": [
+        20,
+        8
+      ],
+      "hue": 0.6111111111111112,
+      "hero_colours": {
+        "8": 27936,
+        "9": 22752,
+        "72": 28137,
+        "73": 27114
+      },
+      "evidence": [
+        {
+          "word": 8,
+          "original": 795,
+          "new": 27936,
+          "lightness": 0.43548387096774194,
+          "saturation": 1.0
+        },
+        {
+          "word": 9,
+          "original": 630,
+          "new": 22752,
+          "lightness": 0.3548387096774194,
+          "saturation": 1.0
+        },
+        {
+          "word": 72,
+          "original": 26473,
+          "new": 28137,
+          "lightness": 0.5806451612903226,
+          "saturation": 0.6923076923076923
+        },
+        {
+          "word": 73,
+          "original": 27210,
+          "new": 27114,
+          "lightness": 0.5806451612903226,
+          "saturation": 0.6153846153846154
         }
       ]
     }
