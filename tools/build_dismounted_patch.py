@@ -16,7 +16,7 @@ class Asm:
  def word(self,op,v):self.emit(op,v&255,v>>8)
  def label(self,s):self.labels[s]=len(self.b)
  def br(self,label):self.emit(0x82,0,0);self.fix.append((len(self.b)-2,label))
- def cond(self,op,label):self.emit({0xf0:0xd0,0xd0:0xf0}[op],3);self.br(label)
+ def cond(self,op,label):self.emit({0xf0:0xd0,0xd0:0xf0,0xb0:0x90,0x90:0xb0}[op],3);self.br(label)
  def jump(self,v):self.b.extend(mounted.longjump(v))
  def done(self):
   for pos,label in self.fix:
@@ -25,10 +25,18 @@ class Asm:
    self.b[pos:pos+2]=(d&65535).to_bytes(2,'little')
   return bytes(self.b)
 
+def physical_battle_gate(a):
+ """Fail closed for either magic/dragon/unknown weapon on either side."""
+ for address in (0x075f,0x0760):
+  a.word(0xad,address);a.word(0x29,255);a.word(0xc9,0x29);a.cond(0xb0,'fallback')
+  a.word(0xc9,9);a.cond(0xf0,'fallback')
+
 def combined_selector():
  a=Asm();a.emit(0x48);a.word(0x29,255);a.word(0xc9,9);a.cond(0xf0,'mounted');a.word(0xc9,6);a.cond(0xf0,'dismounted');a.br('fallback')
  for cls,start in [('mounted',66),('dismounted',69)]:
-  a.label(cls);a.emit(0x8a);a.word(0x29,255)
+  a.label(cls)
+  if cls=='dismounted':physical_battle_gate(a)
+  a.emit(0x8a);a.word(0x29,255)
   for i,n in enumerate(mounted.NAMES):a.word(0xc9,mounted.NAMES[n]);a.cond(0xf0,f'{cls}{i}')
   a.br('fallback')
   for i,n in enumerate(mounted.NAMES):
@@ -52,7 +60,7 @@ def pointer_hook(kind,pointers):
   a.word(0xad,nm);a.word(0x29,255)
   for name in mounted.NAMES:a.word(0xc9,mounted.NAMES[name]);a.cond(0xf0,'selected')
   a.br('fallback')
- a.label('selected')
+ a.label('selected');physical_battle_gate(a)
  if kind=='anim':
   a.emit(0xa5,0x15)
   for index in [14,15]:a.word(0xc9,index);a.cond(0xf0,f'ptr{index}')
@@ -137,7 +145,7 @@ def build(rom,mounted_config,colours,mapping):
  out[0x369f8:0x36a04]=mounted.longjump(mounted.bus(BASE+0x200))+b'\xea'*8
  out[0x37425:0x37431]=mounted.longjump(mounted.bus(BASE+0x400))+b'\xea'*8
  mounted.checksum(out)
- return bytes(out),{'status':'EXPERIMENTAL_NOT_RELEASE','input_sha256':mounted.SHA256,'output_sha256':hashlib.sha256(out).hexdigest(),'mounted_output_sha256':base_report['output_sha256'],'hair_pixels':pixels,'static_rgb_verification':static,'oam_changes':animreports,'code':[{'pc':hex(o),'bytes':len(c),'hex':c.hex()} for o,c in codes],'modified_original_offsets':[i for i in range(len(rom)) if out[i]!=rom[i]],'limitations':['Reserved subpalette1 dynamic safety incomplete','Death, critical and magic-sword effects unverified','No adoption beyond owner-authorized scope implied']}
+ return bytes(out),{'status':'EXPERIMENTAL_GUARDED_V2_NOT_RELEASE','battle_gate':'class06 requires BOTH raw weapons 00..28 excluding09; otherwise original palette/gfx/anim together','input_sha256':mounted.SHA256,'output_sha256':hashlib.sha256(out).hexdigest(),'mounted_output_sha256':base_report['output_sha256'],'hair_pixels':pixels,'static_rgb_verification':static,'oam_changes':animreports,'code':[{'pc':hex(o),'bytes':len(c),'hex':c.hex()} for o,c in codes],'modified_original_offsets':[i for i in range(len(rom)) if out[i]!=rom[i]],'limitations':['Reserved subpalette1 dynamic safety incomplete','Death, critical and magic-sword effects unverified','No adoption beyond owner-authorized scope implied']}
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('rom');p.add_argument('config');p.add_argument('--mapping',required=True);p.add_argument('--out',required=True);p.add_argument('--report',required=True);p.add_argument('--ips');a=p.parse_args()

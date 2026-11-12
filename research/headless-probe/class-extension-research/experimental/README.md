@@ -33,3 +33,9 @@ The magic renderer overwrites relative object palette1. Blank tiles remaining ze
 ## Reproduce and provenance
 
 run_series.py uses the documented prebattle state and full explicit fixture files in ../events. Rebuild probe.cpp with snapshot phase-offset support. Supply original ROM, experimental ROM, IPL and private state externally. No ROM/state/firmware/screenshots are included in these source-only files. Each condition changes renderer inputs/precomputed attack flags deliberately and retains base Caeda stats; it does not validate battle calculations or natural campaign reachability. Scripts were syntax-checked; constituent commands were executed separately in this run.
+
+## Spell loader explanation
+
+Reference bank006 L86E4E8(right)/L86E5C0(left) dispatches weapon075f/0760 through L8690B9. Categories09/2d/40 select L86E68D, which loads0x60 palette bytes. Item09 is translated to4f before indexing pointer table9589f0. DMA descriptors L86E731(right)/L86E75B(left) target CGRAM90/d0 respectively, occupying relative palettes1–3. This explains observed palette1 corruption. Reference labels are for another revision and must be ROM-byte-verified before any hook; this analysis is not an implementation.
+
+Safe fallback must consistently avoid the class06 remap in palette, graphics and animation hooks for affected weapons on the correct side. Changing only palette selection would leave index15/palette1 head remaps active. A physical-weapon allowlist is safer than treating all non09 items as proven safe; other magic categories exist.

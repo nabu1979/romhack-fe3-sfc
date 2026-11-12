@@ -1,0 +1,606 @@
+{
+  "phase_shift": 0,
+  "comparisons": [
+    {
+      "frame": 10,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 20,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 30,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 40,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 50,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 60,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 70,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 80,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 90,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 100,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 110,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 120,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 130,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 140,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 150,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 160,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 170,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 180,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 190,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 200,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 210,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 220,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 230,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 240,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 250,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 260,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 270,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 280,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 290,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 300,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 310,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 320,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 330,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 340,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 350,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 360,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 370,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 380,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 390,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 400,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 410,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 420,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 430,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 440,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 450,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 460,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 470,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 480,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 490,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 500,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 510,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 520,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 530,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 540,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 550,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 560,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 570,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 580,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 590,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 600,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 610,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 620,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 630,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 640,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 650,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 660,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 670,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 680,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 690,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 700,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 710,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 720,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 730,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 740,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 750,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 760,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 770,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 780,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 790,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 800,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 810,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 820,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 830,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 840,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 850,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 860,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 870,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 880,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 890,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 900,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 910,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 920,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 930,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 940,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 950,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 960,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 970,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 980,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 990,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    },
+    {
+      "frame": 1000,
+      "pixel_differences": 0,
+      "vram_equal": true,
+      "cgram_equal": true
+    }
+  ],
+  "all_equal": true
+}

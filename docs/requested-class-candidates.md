@@ -1,13 +1,13 @@
 # 指定された追加兵種の候補調査（未採用）
 
-2026-11-12。本人の「対象候補として剣士、勇者、盗賊、シスターを加える」に基づく**候補調査のみ**。人物の採用・ROM patch対象拡張は行っていない。
+2026-11-12。本人の追加指定と訂正に基づく**候補調査のみ**。人物の採用・ROM patch対象拡張は行っていない。
 
 対象ROM SHA256: `ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18`。
 参照: [minirop/fe3](https://github.com/minirop/fe3/tree/8e2f9ad31763a1c13ddecc098fafd546cf332de4) の `src/classes.asm`, `bank008.asm`。参照ソースは別revisionであるため、抽出数値は提供Rev1から読み取った。
 
 ## 名称と範囲
 
-本作の対象class `$11` はソースで `CLASS_MERCENARY`（傭兵）。ここではユーザーの「剣士」をこの傭兵系として仮対応し、別作品の剣士classを創作しない。勇者 `$12`、盗賊 `$13`、シスター `$16`。Julian用battle graphics `$31` は通常unit class `$13` と区別して調べた。
+本人の訂正に従い、対象名称は「傭兵」とする。傭兵 `$11` はソースの `CLASS_MERCENARY`。勇者 `$12`、盗賊 `$13`、シスター `$16` に加え、ソシアルナイト `$03` を追加候補にする。下馬女性騎士 `$06` とは別classであり混同しない。Julian用battle graphics `$31` は通常unit class `$13` と区別して調べた。
 
 | 戦闘graphics | GFX pointer | selector（保存frame数） | 原絵の目視観察と制約 |
 |---|---|---|---|
@@ -68,3 +68,24 @@ Julianの疑義pixelは今回の全保存frame一覧では一度のみ現れる�
 再現: `python tools/inspect_requested_hair_usage.py "$ROM"`（先に各classの抽出を実施）。
 
 次判断は、傭兵の共有色分離とJulian疑義pixelの実描画照合、シスターの髪全体の濃淡/輪郭範囲確認。通常盗賊は帽子と髪の識別保留を維持。今回も人物採用・ROM patch追加はなし。
+
+## 追加: ソシアルナイト（本人指定）
+
+本人の呼称訂正「剣士っていなかったね。傭兵」を反映し、既存の仮対応表現を廃した。追加指定のソシアルナイトは `CLASS_CAVALIER = $03`（`src/classes.asm`）。これは騎乗graphicsであり、下馬男性 `$05`・下馬女性 `$06`・昇格後パラディン `$04` の採用を意味しない。
+
+原ROM GFX pointer `$C3BEBD`、palette pointer `$C2C8F1`。selector8に19保存frame、selector9に11保存frame、合計30を抽出。乗員部分がない馬単独・部品frameも含む。原絵と頭部拡大を比較したところ、乗員は白/青の兜を着用し、髪として確実に区別できる露出部分は見つからなかった。白/青の明暗は兜・胴鎧・脚鎧にまたがって見える。頭部を髪と仮定して色変更すると兜改色になる恐れがあるため、髪indexの割当・専用性認定はしない。馬の金色のたてがみ・尾を人物の髪と混同しない。
+
+代表的なunit record候補:
+- カイン: `$040099`、name/portrait `$03/$03`
+- アベル: `$0400AC`、`$04/$04`
+- マチス: `$0403BA`、`$2C/$2C`
+- ハーディン: `$0403CD`、`$13/$13`
+- ロシェ: `$0403F3`、`$16/$16`
+- ビラク: `$040419`、`$17/$17`
+- セシル: `$040864`、ルーク: `$040877`、ロディ: `$04088A`
+
+[機械一覧](cavalier-candidate-unit-records.json)には原ROMのpointer tableから辿れたclass03 recordのunit/name/portrait/hashを保存。敵GRUST recordも含むため、一覧全件を人物採用リストと解釈しない。各人物の顔画像との色照合・本編発生経路は未検証であり、人物固有paletteの実行時選択もここでは未検証。
+
+`private/requested-0x3/` に全30frame、metadata、compact比較、`head-closeups.png` を保存。`private/requested-class-comparison-labeled.png` は「傭兵」に訂正しソシアルナイトを追加した。候補として維持するが、現段階では髪改色対象に採用せず、兜・鎧・馬を変更しない。
+
+再現: `python tools/inspect_class_frames.py "$ROM" --class-id 0x03 --out private/requested-0x3`

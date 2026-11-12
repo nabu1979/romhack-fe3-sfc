@@ -1,0 +1,16 @@
+[
+  {
+    "case": "caeda",
+    "frame": 180,
+    "pixel_differences": 0,
+    "vram_equal": true,
+    "cgram_equal": true
+  },
+  {
+    "case": "mounted",
+    "frame": 180,
+    "pixel_differences": 0,
+    "vram_equal": true,
+    "cgram_equal": true
+  }
+]

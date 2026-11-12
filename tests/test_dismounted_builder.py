@@ -33,9 +33,9 @@ class Machine:
     self.a=self.read(addr);self.nz()
    elif op==0x85:
     addr=self.code[self.pc];self.pc+=1;self.mem[addr]=self.a&255;self.mem[addr+1]=self.a>>8
-   elif op in (0xd0,0xf0):
+   elif op in (0xd0,0xf0,0x90,0xb0):
     n=self.code[self.pc];self.pc+=1;n=n-256 if n>127 else n
-    if (op==0xf0 and self.p&2) or (op==0xd0 and not self.p&2):self.pc+=n
+    if (op==0xf0 and self.p&2) or (op==0xd0 and not self.p&2) or (op==0xb0 and self.p&1) or (op==0x90 and not self.p&1):self.pc+=n
    elif op==0x82:
     n=self.word();self.pc+=n-65536 if n>32767 else n
    elif op==0x5c:return int.from_bytes(self.code[self.pc:self.pc+3],'little')
@@ -44,6 +44,27 @@ class Machine:
 
 def putword(mem,addr,v):mem[addr]=v&255;mem[addr+1]=v>>8
 class DismountedTests(unittest.TestCase):
+ def test_all_weapon_pairs_three_hook_consistency(self):
+  palette=combined_selector();gfx=pointer_hook('gfx',{'gfx':0xe28000});anim=pointer_hook('anim',{14:0xe2d000,15:0xe2f000});accepted=0
+  for right in range(256):
+   for left in range(256):
+    mem={0x075f:right,0x0760:left};putword(mem,0x1012,0x1206);putword(mem,0x0763,0x232f);putword(mem,0x17,6);putword(mem,0x15,14);putword(mem,3,0x7afe)
+    expected=right<=0x28 and right!=9 and left<=0x28 and left!=9
+    m=Machine(palette,a=0x1206,x=0x232f,mem=mem);target=m.run();self.assertEqual(target==0x86e6e8,expected)
+    g=Machine(gfx,x=18,caller=0xe815,mem=mem);g.run();self.assertEqual((g.read(0x71)|(g.mem[0x73]<<16))==0xe28000,expected)
+    a=Machine(anim,x=42,caller=0xf31e,mem=mem);a.run();self.assertEqual((a.read(0x71)|(a.mem[0x73]<<16))==0xe2d000,expected)
+    # Mounted class09 remains functional even when the class06 gate rejects.
+    m=Machine(palette,a=0x1209,x=0x232f,mem=mem);self.assertEqual(m.run(),0x86e6e8);self.assertEqual(m.a,66)
+    accepted+=expected
+  self.assertEqual(accepted,1600)
+ def test_left_target_magic_either_side_and_unknown(self):
+  gcode=pointer_hook('gfx',{'gfx':0xe28000});acode=pointer_hook('anim',{14:0xe2d000,15:0xe2f000})
+  for right,left in [(0,0),(9,0),(0,9),(255,0),(0,255),(0x28,0x28),(0x29,0)]:
+   mem={0x075f:right,0x0760:left};putword(mem,0x1013,0x1206);putword(mem,0x0764,0x232f);putword(mem,0x17,6);putword(mem,0x15,14);putword(mem,3,0x89fe)
+   ok=right<=0x28 and right!=9 and left<=0x28 and left!=9
+   for code,caller,x,pointer in [(gcode,0xe8eb,18,0xe28000),(acode,0xf345,42,0xe2d000)]:
+    m=Machine(code,caller=caller,x=x,p=0x4d,mem=mem);m.run()
+    self.assertEqual((m.read(0x71)|(m.mem[0x73]<<16))==pointer,ok);self.assertEqual(m.stack,[caller&255,caller>>8]);self.assertEqual(m.p&0x7d,0x4d)
  def test_literal_codec(self):
   for n in [0,1,31,32,33,7680,16384]:
    data=bytes((i*17)&255 for i in range(n));self.assertEqual(decompress(literal_compress(data),0)[0],data)

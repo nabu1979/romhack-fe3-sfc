@@ -1,0 +1,172 @@
+[
+  {
+    "pc": "040099",
+    "unit": 3,
+    "class_id": 3,
+    "name_id": 3,
+    "source_name": "CAIN",
+    "portrait_id": 3,
+    "record_sha256": "0bc8d62514600b29cb4a1c4b68936dce29a2179062dea72db14728dd9ff48cde",
+    "adopted": false
+  },
+  {
+    "pc": "0400ac",
+    "unit": 4,
+    "class_id": 3,
+    "name_id": 4,
+    "source_name": "ABEL",
+    "portrait_id": 4,
+    "record_sha256": "c274e1149507546f8e3bb30d7bf99f5ef2f3d05d985b41d2ce1a1e02de30f55a",
+    "adopted": false
+  },
+  {
+    "pc": "0403ba",
+    "unit": 44,
+    "class_id": 3,
+    "name_id": 44,
+    "source_name": "MATTHIS",
+    "portrait_id": 44,
+    "record_sha256": "078d9f19220873be848cef48791712b48af88ab982eb30ad54cbe9e3a194fd5c",
+    "adopted": false
+  },
+  {
+    "pc": "0403cd",
+    "unit": 19,
+    "class_id": 3,
+    "name_id": 19,
+    "source_name": "HARDIN",
+    "portrait_id": 19,
+    "record_sha256": "3c33a8c89b662bec0951a3b2921e06ef68f476fed4cc90f1827fc9cb4db7a279",
+    "adopted": false
+  },
+  {
+    "pc": "0403f3",
+    "unit": 22,
+    "class_id": 3,
+    "name_id": 22,
+    "source_name": "ROSHEA",
+    "portrait_id": 22,
+    "record_sha256": "2feb986b1a99734ad20fbb2e75c52a9902592a99c911974c18903b0f17aab8ed",
+    "adopted": false
+  },
+  {
+    "pc": "040419",
+    "unit": 23,
+    "class_id": 3,
+    "name_id": 23,
+    "source_name": "VYLAND",
+    "portrait_id": 23,
+    "record_sha256": "4a18e15203a968ffb1e34f65f13eba0f5c6429a61d9bed16a8d8ae05bd5b1e5b",
+    "adopted": false
+  },
+  {
+    "pc": "040864",
+    "unit": 108,
+    "class_id": 3,
+    "name_id": 97,
+    "source_name": "CECIL",
+    "portrait_id": 117,
+    "record_sha256": "4ccceb9389847b5475867566f2000a7681897db1b125c555a6300501be718448",
+    "adopted": false
+  },
+  {
+    "pc": "040877",
+    "unit": 109,
+    "class_id": 3,
+    "name_id": 98,
+    "source_name": "LUKE",
+    "portrait_id": 118,
+    "record_sha256": "e23b0d3316152235a7056e2c3060ba978976a6c262721227f90fac79a7785f28",
+    "adopted": false
+  },
+  {
+    "pc": "04088a",
+    "unit": 110,
+    "class_id": 3,
+    "name_id": 99,
+    "source_name": "RODERICK",
+    "portrait_id": 119,
+    "record_sha256": "ddcf78251edb666f35c0f1ba13c3c9fb654467204f1680423cdf2550aaa7867a",
+    "adopted": false
+  },
+  {
+    "pc": "040a08",
+    "unit": 134,
+    "class_id": 3,
+    "name_id": 44,
+    "source_name": "MATTHIS",
+    "portrait_id": 44,
+    "record_sha256": "56f2e047754c75e8a95fc515f75279693e0169c2d3876c9ca630c4e16143f9b7",
+    "adopted": false
+  },
+  {
+    "pc": "040b63",
+    "unit": 145,
+    "class_id": 3,
+    "name_id": 3,
+    "source_name": "CAIN",
+    "portrait_id": 3,
+    "record_sha256": "415ddcf3cae6f4873d3c122e7795c1571925f81c3457231501fa18adb0028337",
+    "adopted": false
+  },
+  {
+    "pc": "0404da",
+    "unit": 96,
+    "class_id": 3,
+    "name_id": 54,
+    "source_name": "GRUST",
+    "portrait_id": 45,
+    "record_sha256": "7790cef2322364eee0f7feaeed5d04f533940ab1dfb117a983cd602800f2be2d",
+    "adopted": false
+  },
+  {
+    "pc": "0404ed",
+    "unit": 97,
+    "class_id": 3,
+    "name_id": 54,
+    "source_name": "GRUST",
+    "portrait_id": 45,
+    "record_sha256": "7f013f90b6cf753cba3ce43446eb5eff5056dc74bec520e5319ff628a43f0204",
+    "adopted": false
+  },
+  {
+    "pc": "040500",
+    "unit": 98,
+    "class_id": 3,
+    "name_id": 54,
+    "source_name": "GRUST",
+    "portrait_id": 45,
+    "record_sha256": "f4b321280f6640f63203c2575284734eb5bdd80f74c01cc6837c2e669cc80f57",
+    "adopted": false
+  },
+  {
+    "pc": "040513",
+    "unit": 99,
+    "class_id": 3,
+    "name_id": 54,
+    "source_name": "GRUST",
+    "portrait_id": 45,
+    "record_sha256": "4afb5070e188a3081a34446f02ad2ae6c701870278d9faf93b02667ffee2cd74",
+    "adopted": false
+  },
+  {
+    "pc": "040526",
+    "unit": 100,
+    "class_id": 3,
+    "name_id": 54,
+    "source_name": "GRUST",
+    "portrait_id": 45,
+    "record_sha256": "a4ffc83daa5e9180bc2ec73655a340060407c30e72d1b6d7b40efb55604f1b05",
+    "adopted": false
+  },
+  {
+    "pc": "040539",
+    "unit": 101,
+    "class_id": 3,
+    "name_id": 54,
+    "source_name": "GRUST",
+    "portrait_id": 45,
+    "record_sha256": "e27fc04231f63f3ad8756e1c9d994028919158191c97d1d878ea460b08b1bfef",
+    "adopted": false
+  }
+]

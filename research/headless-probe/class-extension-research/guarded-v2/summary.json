@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-12",
+  "candidate_sha256": "18cdb1256739a57fd8213932402a2e0857d20660a67dc0636db91df23fd12dbd",
+  "cases": {
+    "death-v1-retained.json": true,
+    "non_target_regression.json": true,
+    "right-thunder.json": true,
+    "left-thunder.json": true,
+    "opponent-thunder.json": true,
+    "normal-v1-retained.json": true,
+    "critical-v1-retained.json": true
+  },
+  "status": "pass_recorded_snapshots",
+  "limits": [
+    "Magic weapon battles deliberately fall back to original hair color",
+    "1000F/10F sampled, not every-frame proof",
+    "Normal/critical/death600F equality to successful v1 baseline; retains1F battle loading delay relative to original",
+    "No physical hardware or natural sister campaign traversal",
+    "Runtime equality separate from strict static nonhair-RGB verifier"
+  ]
+}
