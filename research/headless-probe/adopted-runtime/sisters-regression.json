@@ -1,0 +1,961 @@
+{
+  "v2_baseline_sha256": "18cdb1256739a57fd8213932402a2e0857d20660a67dc0636db91df23fd12dbd",
+  "integrated_sha256": "0e7268e40aeba46a69f2c61a2658269944af7243aecf1be90277d888ef6ef16b",
+  "comparison": "same regenerated state, same frames, only test WRAM changes",
+  "rows": [
+    {
+      "fixture": "palla-09",
+      "frame": null,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-06",
+      "frame": null,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "catria-09",
+      "frame": null,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "catria-06",
+      "frame": null,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "est-09",
+      "frame": null,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "est-06",
+      "frame": null,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 10,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 20,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 30,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 40,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 50,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 60,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 70,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 80,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 90,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 100,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 110,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 120,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 130,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 140,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 150,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 160,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 170,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 180,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 190,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 200,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 210,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 220,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 230,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 240,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 250,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 260,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 270,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 280,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 290,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 300,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 310,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 320,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 330,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 340,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 350,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 360,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 370,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 380,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 390,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 400,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 410,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 420,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 430,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 440,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 450,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 460,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 470,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 480,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 490,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 500,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 510,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 520,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 530,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 540,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 550,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 560,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 570,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 580,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 590,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 600,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 610,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 620,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 630,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 640,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 650,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 660,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 670,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 680,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 690,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 700,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 710,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 720,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 730,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 740,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 750,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 760,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 770,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 780,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 790,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 800,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 810,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 820,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 830,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 840,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 850,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 860,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 870,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 880,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 890,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 900,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 910,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 920,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 930,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 940,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 950,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 960,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 970,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 980,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 990,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    },
+    {
+      "fixture": "palla-magic",
+      "frame": 1000,
+      "identical": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true
+      }
+    }
+  ]
+}

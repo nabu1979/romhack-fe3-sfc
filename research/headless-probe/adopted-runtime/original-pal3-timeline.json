@@ -1,0 +1,98 @@
+{
+  "ogma-normal": [
+    {
+      "frame": 10,
+      "pal0": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 50,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 570,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034"
+    },
+    {
+      "frame": 1000,
+      "pal0": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    }
+  ],
+  "ogma-critical": [
+    {
+      "frame": 10,
+      "pal0": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 50,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 600,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034"
+    }
+  ],
+  "ogma-death": [
+    {
+      "frame": 10,
+      "pal0": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 50,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 370,
+      "pal0": "f77ef95ffc5fff5fff7fff7fff7fff7fff7fff77ff7fff5ff75ebc6fff7fff7f",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 380,
+      "pal0": "ad6d4f37b237f5373b63bf67ff7fff7fff6bff4fbc7eb636ad3572467f7f1f7f",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 390,
+      "pal0": "6344050e680ecb0ef1397c3e3f5bff7ffd43152772596c0d630c281d3872d565",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 400,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    },
+    {
+      "frame": 460,
+      "pal0": "0038a201050268028e2d1932df4eff7fba37b21a0f4d09010000c510d5657259",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034"
+    },
+    {
+      "frame": 710,
+      "pal0": "0038ff7fef3ddb3a1f02ef3def3d8410ff367b26f7159409ef3def3def3d6034",
+      "pal3": "00386214ff7f31466b2dff03f576701960341f00ee1fff5fdf0201262e5e6034",
+      "leftpal3": "00386b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6b2d6034"
+    }
+  ]
+}

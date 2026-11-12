@@ -1,0 +1,860 @@
+{
+  "proposed_colours": [
+    {
+      "word_index": 10,
+      "original": "001f",
+      "proposed": "7d40",
+      "hls_lightness": 0.5,
+      "hls_saturation": 1.0
+    },
+    {
+      "word_index": 74,
+      "original": "481f",
+      "proposed": "7d40",
+      "hls_lightness": 0.5,
+      "hls_saturation": 1.0
+    }
+  ],
+  "colour_method": "portrait sampled hue; preserve original HLS lightness/saturation separately for each half; nearest BGR555",
+  "schema": 1,
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "name_id": 50,
+  "class_id": 22,
+  "gfx_pointer_bus": "c7a704",
+  "gfx_decoded_sha256": "9ea5791a2631e32aa84d39553f7ba8c6f5c224f9862312983158cfeb033eb574",
+  "oam_pointer_bus": "c1cadd",
+  "oam_decoded_sha256": "dac963204e2c8d7250f5ea1c7d3f761aaf79b8766528b124a4676ca5940f7246",
+  "palette_pointer_bus": "c2e7f1",
+  "palette_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+  "allowed_palette_word_indices": [
+    10,
+    74
+  ],
+  "original_words": [
+    "001f",
+    "481f"
+  ],
+  "portrait_blue_bgr555": "6da6",
+  "portrait_sample": {
+    "portrait_id": 50,
+    "x": 20,
+    "y": 8,
+    "palette_index": 10
+  },
+  "hair_body_source_pixels": [
+    {
+      "tile": 0,
+      "x": 6,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 0,
+      "x": 6,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 0,
+      "x": 7,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 0,
+      "x": 7,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 1,
+      "x": 0,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 1,
+      "x": 1,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 1,
+      "x": 1,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 1,
+      "x": 2,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 1,
+      "x": 3,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 3,
+      "x": 6,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 3,
+      "x": 6,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 3,
+      "x": 7,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 3,
+      "x": 7,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 4,
+      "x": 0,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 4,
+      "x": 1,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 4,
+      "x": 1,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 4,
+      "x": 2,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 4,
+      "x": 3,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 5,
+      "x": 6,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 5,
+      "x": 6,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 5,
+      "x": 7,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 5,
+      "x": 7,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 6,
+      "x": 0,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 6,
+      "x": 1,
+      "y": 5,
+      "index": 10
+    },
+    {
+      "tile": 6,
+      "x": 1,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 6,
+      "x": 2,
+      "y": 6,
+      "index": 10
+    },
+    {
+      "tile": 6,
+      "x": 3,
+      "y": 7,
+      "index": 10
+    },
+    {
+      "tile": 16,
+      "x": 6,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 16,
+      "x": 7,
+      "y": 1,
+      "index": 10
+    },
+    {
+      "tile": 17,
+      "x": 2,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 17,
+      "x": 2,
+      "y": 1,
+      "index": 10
+    },
+    {
+      "tile": 17,
+      "x": 3,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 19,
+      "x": 6,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 19,
+      "x": 7,
+      "y": 1,
+      "index": 10
+    },
+    {
+      "tile": 20,
+      "x": 2,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 20,
+      "x": 2,
+      "y": 1,
+      "index": 10
+    },
+    {
+      "tile": 20,
+      "x": 3,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 21,
+      "x": 6,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 21,
+      "x": 6,
+      "y": 1,
+      "index": 10
+    },
+    {
+      "tile": 21,
+      "x": 7,
+      "y": 1,
+      "index": 10
+    },
+    {
+      "tile": 22,
+      "x": 2,
+      "y": 0,
+      "index": 10
+    },
+    {
+      "tile": 22,
+      "x": 3,
+      "y": 0,
+      "index": 10
+    }
+  ],
+  "frame_occurrences": [
+    {
+      "frame": 0,
+      "hits": [
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 0,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 2,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 3,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 6,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 3,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 7,
+          "y": 1
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "hits": [
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 0,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 2,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 3,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 6,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 3,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 7,
+          "y": 1
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "hits": [
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 0,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 2,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 3,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 6,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 3,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 7,
+          "y": 1
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "hits": [
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 0,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 5
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 7,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 2,
+          "y": 6
+        },
+        {
+          "object_index": 2,
+          "tile": 0,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 1,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 1,
+          "x": 3,
+          "y": 7
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 6,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 3,
+          "y": 0
+        },
+        {
+          "object_index": 2,
+          "tile": 16,
+          "x": 7,
+          "y": 1
+        },
+        {
+          "object_index": 2,
+          "tile": 17,
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "hits": []
+    },
+    {
+      "frame": 5,
+      "hits": []
+    },
+    {
+      "frame": 6,
+      "hits": []
+    },
+    {
+      "frame": 7,
+      "hits": []
+    },
+    {
+      "frame": 8,
+      "hits": []
+    },
+    {
+      "frame": 9,
+      "hits": [
+        {
+          "object_index": 1,
+          "tile": 3,
+          "x": 7,
+          "y": 5
+        },
+        {
+          "object_index": 1,
+          "tile": 4,
+          "x": 0,
+          "y": 5
+        },
+        {
+          "object_index": 1,
+          "tile": 4,
+          "x": 1,
+          "y": 5
+        },
+        {
+          "object_index": 1,
+          "tile": 3,
+          "x": 6,
+          "y": 6
+        },
+        {
+          "object_index": 1,
+          "tile": 3,
+          "x": 7,
+          "y": 6
+        },
+        {
+          "object_index": 1,
+          "tile": 4,
+          "x": 2,
+          "y": 6
+        },
+        {
+          "object_index": 1,
+          "tile": 3,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "object_index": 1,
+          "tile": 4,
+          "x": 1,
+          "y": 7
+        },
+        {
+          "object_index": 1,
+          "tile": 4,
+          "x": 3,
+          "y": 7
+        },
+        {
+          "object_index": 1,
+          "tile": 19,
+          "x": 6,
+          "y": 0
+        },
+        {
+          "object_index": 1,
+          "tile": 20,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "object_index": 1,
+          "tile": 20,
+          "x": 3,
+          "y": 0
+        },
+        {
+          "object_index": 1,
+          "tile": 19,
+          "x": 7,
+          "y": 1
+        },
+        {
+          "object_index": 1,
+          "tile": 20,
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "hits": [
+        {
+          "object_index": 1,
+          "tile": 5,
+          "x": 7,
+          "y": 5
+        },
+        {
+          "object_index": 1,
+          "tile": 6,
+          "x": 0,
+          "y": 5
+        },
+        {
+          "object_index": 1,
+          "tile": 6,
+          "x": 1,
+          "y": 5
+        },
+        {
+          "object_index": 1,
+          "tile": 5,
+          "x": 6,
+          "y": 6
+        },
+        {
+          "object_index": 1,
+          "tile": 5,
+          "x": 7,
+          "y": 6
+        },
+        {
+          "object_index": 1,
+          "tile": 6,
+          "x": 2,
+          "y": 6
+        },
+        {
+          "object_index": 1,
+          "tile": 5,
+          "x": 6,
+          "y": 7
+        },
+        {
+          "object_index": 1,
+          "tile": 6,
+          "x": 1,
+          "y": 7
+        },
+        {
+          "object_index": 1,
+          "tile": 6,
+          "x": 3,
+          "y": 7
+        },
+        {
+          "object_index": 1,
+          "tile": 21,
+          "x": 6,
+          "y": 0
+        },
+        {
+          "object_index": 1,
+          "tile": 22,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "object_index": 1,
+          "tile": 22,
+          "x": 3,
+          "y": 0
+        },
+        {
+          "object_index": 1,
+          "tile": 21,
+          "x": 6,
+          "y": 1
+        },
+        {
+          "object_index": 1,
+          "tile": 21,
+          "x": 7,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "hits": []
+    }
+  ],
+  "nonhair_opaque_obj_occurrences": 1162,
+  "scope": "Conservative red hair body only. All other indices including ambiguous dark outline and head ornament preserved. Not a complete semantic hair mask."
+}

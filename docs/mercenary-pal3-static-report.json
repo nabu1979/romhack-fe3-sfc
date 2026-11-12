@@ -1,0 +1,11 @@
+{
+  "frames": 18,
+  "half_count": 2,
+  "nonhair_rgb_checks": 7732,
+  "nonhair_rgb_differences": 0,
+  "hair_checks": 392,
+  "external_pixels_structurally_unchanged": 2560,
+  "remapped_source_pixels": 61,
+  "head_obj_occurrences": 25,
+  "status": "STATIC_ONLY_RUNTIME_REQUIRED"
+}

@@ -1,0 +1,118 @@
+{
+  "status": "NOT_ENABLED_RUNTIME_PALETTE_SAFETY_UNRESOLVED",
+  "method": "Portrait hue, original half-specific HLS lightness and saturation, nearest BGR555",
+  "characters": {
+    "ogma": {
+      "portrait_sample_bgr555": 3871,
+      "hue": 0.125,
+      "colours": {
+        "7": 32767,
+        "8": 14141,
+        "9": 6709,
+        "71": 28639,
+        "72": 767,
+        "73": 666
+      },
+      "evidence": [
+        {
+          "word": 7,
+          "original": 32767,
+          "new": 32767,
+          "lightness": 1.0,
+          "saturation": 0.0
+        },
+        {
+          "word": 8,
+          "original": 14266,
+          "new": 14141,
+          "lightness": 0.6774193548387096,
+          "saturation": 0.8000000000000002
+        },
+        {
+          "word": 9,
+          "original": 6834,
+          "new": 6709,
+          "lightness": 0.4354838709677419,
+          "saturation": 0.5555555555555556
+        },
+        {
+          "word": 71,
+          "original": 28543,
+          "new": 28639,
+          "lightness": 0.935483870967742,
+          "saturation": 1.0
+        },
+        {
+          "word": 72,
+          "original": 447,
+          "new": 767,
+          "lightness": 0.5,
+          "saturation": 1.0
+        },
+        {
+          "word": 73,
+          "original": 282,
+          "new": 666,
+          "lightness": 0.41935483870967744,
+          "saturation": 1.0
+        }
+      ]
+    },
+    "navarre": {
+      "portrait_sample_bgr555": 2252,
+      "hue": 0.06666666666666667,
+      "colours": {
+        "7": 32767,
+        "8": 13949,
+        "9": 6549,
+        "71": 28607,
+        "72": 415,
+        "73": 346
+      },
+      "evidence": [
+        {
+          "word": 7,
+          "original": 32767,
+          "new": 32767,
+          "lightness": 1.0,
+          "saturation": 0.0
+        },
+        {
+          "word": 8,
+          "original": 14266,
+          "new": 13949,
+          "lightness": 0.6774193548387096,
+          "saturation": 0.8000000000000002
+        },
+        {
+          "word": 9,
+          "original": 6834,
+          "new": 6549,
+          "lightness": 0.4354838709677419,
+          "saturation": 0.5555555555555556
+        },
+        {
+          "word": 71,
+          "original": 28543,
+          "new": 28607,
+          "lightness": 0.935483870967742,
+          "saturation": 1.0
+        },
+        {
+          "word": 72,
+          "original": 447,
+          "new": 415,
+          "lightness": 0.5,
+          "saturation": 1.0
+        },
+        {
+          "word": 73,
+          "original": 282,
+          "new": 346,
+          "lightness": 0.41935483870967744,
+          "saturation": 1.0
+        }
+      ]
+    }
+  }
+}

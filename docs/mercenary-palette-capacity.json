@@ -1,0 +1,783 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "class_id": 17,
+  "hair_source_counts": {
+    "9": 32,
+    "8": 61,
+    "7": 14
+  },
+  "excluded_waist_source_pixels": 15,
+  "selected_head_objects": [
+    {
+      "animation": 30,
+      "frame": 0,
+      "object_index": 4,
+      "tile": 0,
+      "size": 16,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 1,
+      "object_index": 1,
+      "tile": 2,
+      "size": 16,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 2,
+      "object_index": 0,
+      "tile": 4,
+      "size": 16,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 3,
+      "object_index": 0,
+      "tile": 6,
+      "size": 16,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 4,
+      "object_index": 6,
+      "tile": 8,
+      "size": 16,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 5,
+      "object_index": 6,
+      "tile": 11,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 5,
+      "object_index": 7,
+      "tile": 10,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 6,
+      "object_index": 9,
+      "tile": 11,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 6,
+      "object_index": 10,
+      "tile": 10,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 7,
+      "object_index": 7,
+      "tile": 11,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 7,
+      "object_index": 8,
+      "tile": 10,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 8,
+      "object_index": 7,
+      "tile": 65,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 9,
+      "object_index": 7,
+      "tile": 65,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 7,
+      "tile": 68,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 8,
+      "tile": 67,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 11,
+      "object_index": 3,
+      "tile": 70,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 11,
+      "object_index": 5,
+      "tile": 71,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 12,
+      "object_index": 4,
+      "tile": 68,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 12,
+      "object_index": 5,
+      "tile": 67,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 13,
+      "object_index": 4,
+      "tile": 68,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 13,
+      "object_index": 5,
+      "tile": 67,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 14,
+      "object_index": 3,
+      "tile": 71,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 30,
+      "frame": 14,
+      "object_index": 4,
+      "tile": 70,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 31,
+      "frame": 0,
+      "object_index": 4,
+      "tile": 0,
+      "size": 16,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        13
+      ],
+      "outside_tiles": []
+    },
+    {
+      "animation": 31,
+      "frame": 1,
+      "object_index": 7,
+      "tile": 65,
+      "size": 8,
+      "nonhair_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ],
+      "outside_tiles": []
+    }
+  ],
+  "selected_nonhair_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "candidate_free_indices_with_head_obj_only": [
+    12
+  ],
+  "palette_object_occurrences": {
+    "2": 59,
+    "0": 79,
+    "1": 1
+  },
+  "existing_palette1_objects": [
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "opaque_pixels": [
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 1,
+          "index": 2
+        },
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 2,
+          "index": 3
+        },
+        {
+          "tile": 175,
+          "x": 6,
+          "y": 3,
+          "index": 2
+        },
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 3,
+          "index": 3
+        },
+        {
+          "tile": 175,
+          "x": 6,
+          "y": 4,
+          "index": 2
+        },
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 4,
+          "index": 3
+        },
+        {
+          "tile": 175,
+          "x": 6,
+          "y": 5,
+          "index": 2
+        },
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 5,
+          "index": 3
+        },
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 6,
+          "index": 3
+        },
+        {
+          "tile": 175,
+          "x": 7,
+          "y": 7,
+          "index": 2
+        }
+      ],
+      "outside_tiles": []
+    }
+  ],
+  "existing_palette3_objects": [],
+  "palette1_clone_nonhair_colour_conflicts": [
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 1,
+      "index": 2,
+      "palette_half": 0,
+      "original_bgr555": 28192,
+      "copied_palette0_bgr555": 517
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 1,
+      "index": 2,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 13685
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 2,
+      "index": 3,
+      "palette_half": 0,
+      "original_bgr555": 32480,
+      "copied_palette0_bgr555": 616
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 2,
+      "index": 3,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 16856
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 6,
+      "y": 3,
+      "index": 2,
+      "palette_half": 0,
+      "original_bgr555": 28192,
+      "copied_palette0_bgr555": 517
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 6,
+      "y": 3,
+      "index": 2,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 13685
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 3,
+      "index": 3,
+      "palette_half": 0,
+      "original_bgr555": 32480,
+      "copied_palette0_bgr555": 616
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 3,
+      "index": 3,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 16856
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 6,
+      "y": 4,
+      "index": 2,
+      "palette_half": 0,
+      "original_bgr555": 28192,
+      "copied_palette0_bgr555": 517
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 6,
+      "y": 4,
+      "index": 2,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 13685
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 4,
+      "index": 3,
+      "palette_half": 0,
+      "original_bgr555": 32480,
+      "copied_palette0_bgr555": 616
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 4,
+      "index": 3,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 16856
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 6,
+      "y": 5,
+      "index": 2,
+      "palette_half": 0,
+      "original_bgr555": 28192,
+      "copied_palette0_bgr555": 517
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 6,
+      "y": 5,
+      "index": 2,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 13685
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 5,
+      "index": 3,
+      "palette_half": 0,
+      "original_bgr555": 32480,
+      "copied_palette0_bgr555": 616
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 5,
+      "index": 3,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 16856
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 6,
+      "index": 3,
+      "palette_half": 0,
+      "original_bgr555": 32480,
+      "copied_palette0_bgr555": 616
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 6,
+      "index": 3,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 16856
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 7,
+      "index": 2,
+      "palette_half": 0,
+      "original_bgr555": 28192,
+      "copied_palette0_bgr555": 517
+    },
+    {
+      "animation": 30,
+      "frame": 10,
+      "object_index": 0,
+      "tile": 175,
+      "size": 8,
+      "x": 7,
+      "y": 7,
+      "index": 2,
+      "palette_half": 64,
+      "original_bgr555": 0,
+      "copied_palette0_bgr555": 13685
+    }
+  ],
+  "palette1_conclusion": "Rejected: original palette1 has opaque effect pixels; copying palette0 changes them even with magic battle gate.",
+  "palette3_status": "Only a possible next investigation. Zero stored OAM palette3 objects is NOT proof no runtime use; weapon DMA and critical/magic effects need verification.",
+  "out_of_atlas_note": "Animation30/frame10 has palette0 tile316 outside this atlas. Its content is unresolved; no zero-difference claim for that external effect."
+}

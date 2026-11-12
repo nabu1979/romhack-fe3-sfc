@@ -1,0 +1,9 @@
+{
+  "frames": 12,
+  "half_count": 2,
+  "hair_body_source_pixels": 42,
+  "hair_obj_occurrences": 84,
+  "nonhair_rgb_differences": 0,
+  "nonhair_obj_checks": 2324,
+  "scope": "palette byte invariant with original graphics/OAM; not emulator execution"
+}
