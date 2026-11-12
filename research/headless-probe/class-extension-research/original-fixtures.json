@@ -1,0 +1,33 @@
+{
+  "original_rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "cases": [
+    {
+      "case": "palla-dismounted",
+      "frames": 180,
+      "pokes": "0763 2f\n075d 06\n078b 01\n075f 00\n",
+      "observed_name": 47,
+      "observed_selector_class": 6,
+      "first32_object_colors_match_class_rom_palette": true,
+      "cgram_sha256": "4b8a44ceec5a28287841f5609c5a4778bd4a47608dbad9e468b5770e02a987db",
+      "vram_sha256": "1e9844d2c7ccbe4c10446fabfdad03a3330f4f5a4996251ec2b2eff77d4916dd",
+      "sprite_description": "blue-haired female dismounted swordswoman"
+    },
+    {
+      "case": "palla-dragon",
+      "frames": 180,
+      "pokes": "0763 2f\n075d 0a\n078b 01\n075f 0f\n",
+      "observed_name": 47,
+      "observed_selector_class": 10,
+      "first32_object_colors_match_class_rom_palette": true,
+      "cgram_sha256": "9936c3d5703bbc5c82a4faecf5ae0b240057ae650b2ee7445f4a140eb920e397",
+      "vram_sha256": "8e60bb53df0492eb1375bf989485885016c66ad4b135d1a81042268fa8f82d7c",
+      "sprite_description": "red headgear female dragon rider and green dragon"
+    }
+  ],
+  "limits": [
+    "Original ROM only; no patched comparison",
+    "Palla representative only",
+    "Retain original Caeda stats and precomputed combat result; name/class/weapon/gender are test fixtures",
+    "Class06 additional stable-menu capture at150 frames; 180-frame popup is normal animation"
+  ]
+}

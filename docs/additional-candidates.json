@@ -1,0 +1,181 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "source_reference": "https://github.com/minirop/fe3/tree/8e2f9ad31763a1c13ddecc098fafd546cf332de4",
+  "evidence": "All 19 bytes of these source records were compared with supplied Rev1 during investigation. Tool rechecks identity fields and table reachability.",
+  "limitations": [
+    "Only these eight records inspected; not exhaustive",
+    "Unit ID, name ID and portrait ID are independently read despite equality in these records",
+    "Chapter/event execution and battle hair exposure not established from table reachability alone",
+    "No adoption or ROM change"
+  ],
+  "candidates": [
+    {
+      "id": "gordin",
+      "name_ja": "ゴードン",
+      "class_id": 13,
+      "unit_id": 6,
+      "name_id": 6,
+      "portrait_id": 6,
+      "record_pc": "0400bf",
+      "record_length": 19,
+      "record_sha256": "a6184bd95b0f74a4f25615c45b311646a9bb04bc700792dcd30e490bd59e3832",
+      "references": [
+        {
+          "pointer_table_index": 1,
+          "block_start_pc": "040060"
+        }
+      ],
+      "portrait_pointer_bus": "d1a176",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "ogma",
+      "name_ja": "オグマ",
+      "class_id": 17,
+      "unit_id": 13,
+      "name_id": 13,
+      "portrait_id": 13,
+      "record_pc": "0401f0",
+      "record_length": 19,
+      "record_sha256": "8237e1105a6d2421bed0eb964b4a60d3266c3ff1006da2504106b6291dd87a54",
+      "references": [
+        {
+          "pointer_table_index": 45,
+          "block_start_pc": "0401f0"
+        }
+      ],
+      "portrait_pointer_bus": "d1c8b2",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "barst",
+      "name_ja": "バーツ",
+      "class_id": 1,
+      "unit_id": 11,
+      "name_id": 11,
+      "portrait_id": 11,
+      "record_pc": "040229",
+      "record_length": 19,
+      "record_sha256": "d1ac744d6122719be3834c982b27053eb5ebac373137d75eb3336a16d371119a",
+      "references": [
+        {
+          "pointer_table_index": 45,
+          "block_start_pc": "0401f0"
+        }
+      ],
+      "portrait_pointer_bus": "d1bd5c",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "julian",
+      "name_ja": "ジュリアン",
+      "class_id": 19,
+      "unit_id": 15,
+      "name_id": 15,
+      "portrait_id": 15,
+      "record_pc": "0402e8",
+      "record_length": 19,
+      "record_sha256": "57858077d765373df9fcab2c3e59de778caed0f2d5a11b80418e7795161b059c",
+      "references": [
+        {
+          "pointer_table_index": 2,
+          "block_start_pc": "0402e8"
+        }
+      ],
+      "portrait_pointer_bus": "d1d435",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "navarre",
+      "name_ja": "ナバール",
+      "class_id": 17,
+      "unit_id": 18,
+      "name_id": 18,
+      "portrait_id": 18,
+      "record_pc": "04030e",
+      "record_length": 19,
+      "record_sha256": "88bc8490edfd2ad9248a63990ba33cee049f0bce2b99c579e7c945c72b4e977c",
+      "references": [
+        {
+          "pointer_table_index": 2,
+          "block_start_pc": "0402e8"
+        }
+      ],
+      "portrait_pointer_bus": "d1e524",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "merric",
+      "name_ja": "マリク",
+      "class_id": 25,
+      "unit_id": 17,
+      "name_id": 17,
+      "portrait_id": 17,
+      "record_pc": "0403a7",
+      "record_length": 19,
+      "record_sha256": "3e4ace81cc02fec4ff87f1674a2280ebb5e97bfab43ab89c77bf5a23c7677d6e",
+      "references": [
+        {
+          "pointer_table_index": 3,
+          "block_start_pc": "0403a7"
+        }
+      ],
+      "portrait_pointer_bus": "d1dfb1",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "linde",
+      "name_ja": "リンダ",
+      "class_id": 23,
+      "unit_id": 31,
+      "name_id": 31,
+      "portrait_id": 31,
+      "record_pc": "040658",
+      "record_length": 19,
+      "record_sha256": "9cb995c7a92e692a9128c6b686c00c37ffded055670cf8b5ed851adfc2f53dc4",
+      "references": [
+        {
+          "pointer_table_index": 7,
+          "block_start_pc": "040658"
+        }
+      ],
+      "portrait_pointer_bus": "d2ab4f",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    },
+    {
+      "id": "jeorge",
+      "name_ja": "ジョルジュ",
+      "class_id": 12,
+      "unit_id": 32,
+      "name_id": 32,
+      "portrait_id": 32,
+      "record_pc": "04066b",
+      "record_length": 19,
+      "record_sha256": "7904fc6cbd1b3483467561d0a713da2ac8e827ed29dee2b8f666dbef66cd173b",
+      "references": [
+        {
+          "pointer_table_index": 7,
+          "block_start_pc": "040658"
+        }
+      ],
+      "portrait_pointer_bus": "d2b095",
+      "adopted": false,
+      "battle_hair_exposure_verified": false,
+      "hair_only_index_verified": false
+    }
+  ]
+}

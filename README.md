@@ -9,6 +9,8 @@ SFC『ファイアーエムブレム 紋章の謎』の原作のゲーム内容�
 - [要件仕様](docs/requirements.md)
 - [Rev1解析記録](docs/rev1-analysis.md)
 - [三姉妹ペガサスナイト試作・検証](docs/pegasus-prototype.md)
+- [昇格・下馬の追加調査](docs/class-extension-research.md)
+- [三姉妹以外の未採用候補](docs/additional-candidates.md)
 
 **現在の状態:** パオラ・カチュア・エストを必須対象に確定。ペガサスナイト限定の髪色試作を実装し、静的34フレームの髪マスクと実エミュの三姉妹比較を確認。髪以外の描画を維持。昇格後・下馬時・第2部や全行動条件の実動確認は未完了で、全対応版ではない。
 

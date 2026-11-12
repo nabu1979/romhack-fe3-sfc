@@ -1,0 +1,70 @@
+{
+  "06": {
+    "gfx_bus": "c3f9b8",
+    "gfx_pc": "21f9b8",
+    "gfx_compressed_bytes": 2861,
+    "gfx_decoded_bytes": 7680,
+    "palette_bus": "c2cbf1",
+    "stored_frames": 27,
+    "animations": [
+      {
+        "selector_index": 14,
+        "selector_pair": [
+          6,
+          0
+        ],
+        "pointer_bus": "c0b5f3",
+        "frames": 22
+      },
+      {
+        "selector_index": 15,
+        "selector_pair": [
+          6,
+          9
+        ],
+        "pointer_bus": "c0b937",
+        "frames": 5
+      }
+    ],
+    "limitations": [
+      "Stored frames, no animation execution",
+      "Palette>=2 excluded",
+      "Out-of-atlas pixels not guessed",
+      "Palette0 indices1..3 not automatically hair"
+    ]
+  },
+  "0a": {
+    "gfx_bus": "c4f7d9",
+    "gfx_pc": "2277d9",
+    "gfx_compressed_bytes": 8207,
+    "gfx_decoded_bytes": 16384,
+    "palette_bus": "c2d1f1",
+    "stored_frames": 35,
+    "animations": [
+      {
+        "selector_index": 22,
+        "selector_pair": [
+          10,
+          15
+        ],
+        "pointer_bus": "c0e840",
+        "frames": 15
+      },
+      {
+        "selector_index": 23,
+        "selector_pair": [
+          10,
+          19
+        ],
+        "pointer_bus": "c0efcc",
+        "frames": 20
+      }
+    ],
+    "limitations": [
+      "Stored frames, no animation execution",
+      "Palette>=2 excluded",
+      "Out-of-atlas pixels not guessed",
+      "Palette0 indices1..3 not automatically hair"
+    ]
+  }
+}
