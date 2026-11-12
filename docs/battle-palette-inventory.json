@@ -1,0 +1,549 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "original_character_overrides": [
+    59,
+    60,
+    64,
+    68,
+    70,
+    74,
+    113,
+    127,
+    128,
+    58,
+    62,
+    75,
+    103,
+    76
+  ],
+  "palettes": [
+    {
+      "index": 0,
+      "pointer_bus": "c2c5f1",
+      "offset": "2145f1",
+      "bytes": 256,
+      "sha256": "49a66e8ffd531c4c6ccde7b18fff3097bcc01eba2535d58b23cce9c1c8a146ee",
+      "character_id": null
+    },
+    {
+      "index": 1,
+      "pointer_bus": "c2c6f1",
+      "offset": "2146f1",
+      "bytes": 256,
+      "sha256": "00dbcef09a208a79c44b7e3a201e7c70f7b3c8ee8135be614531bf81c5f8cb15",
+      "character_id": null
+    },
+    {
+      "index": 2,
+      "pointer_bus": "c2c7f1",
+      "offset": "2147f1",
+      "bytes": 256,
+      "sha256": "07de6e4410f1d1ed974fc1552832be43c22f52a3e689d418b6e1f1d9c3acc8be",
+      "character_id": null
+    },
+    {
+      "index": 3,
+      "pointer_bus": "c2c8f1",
+      "offset": "2148f1",
+      "bytes": 256,
+      "sha256": "de4dce4196a56a1cc1c2156dc4b35942029bf3720ab327443c81bf41fcd942a1",
+      "character_id": null
+    },
+    {
+      "index": 4,
+      "pointer_bus": "c2c9f1",
+      "offset": "2149f1",
+      "bytes": 256,
+      "sha256": "05190d53878cc2a653227fa02d28fb8087cb8998850f28278d83cfe83421602e",
+      "character_id": null
+    },
+    {
+      "index": 5,
+      "pointer_bus": "c2caf1",
+      "offset": "214af1",
+      "bytes": 256,
+      "sha256": "0e2d7b7079bf4177d8cea311e36a7802926e9b114a3f305bc3a05b093814fde4",
+      "character_id": null
+    },
+    {
+      "index": 6,
+      "pointer_bus": "c2cbf1",
+      "offset": "214bf1",
+      "bytes": 256,
+      "sha256": "3c3b6da19242aec5fcc852530f3caa6c591daf23b4b42095d9e0c68b9059c738",
+      "character_id": null
+    },
+    {
+      "index": 7,
+      "pointer_bus": "c2cdf1",
+      "offset": "214df1",
+      "bytes": 256,
+      "sha256": "6e037a693e77e7af7d52ab11a183a36ca2ab7b34086cf3af99feaf46768b411a",
+      "character_id": null
+    },
+    {
+      "index": 8,
+      "pointer_bus": "c2cef1",
+      "offset": "214ef1",
+      "bytes": 256,
+      "sha256": "a267b518c5a861ff3bbfed9d013b7a5ccebb444ba9fa965e21e420e43abf03a4",
+      "character_id": null
+    },
+    {
+      "index": 9,
+      "pointer_bus": "c2cff1",
+      "offset": "214ff1",
+      "bytes": 256,
+      "sha256": "65ed78a1c8067d69258545372c0578ca0a64103f5b41515bb0b229a38715f6e2",
+      "character_id": null
+    },
+    {
+      "index": 10,
+      "pointer_bus": "c2d1f1",
+      "offset": "2151f1",
+      "bytes": 256,
+      "sha256": "c7bfd11ad83e8dfa28aab7bc1157820c3f5f93ee4204fcf29f54de5e1be9cf0f",
+      "character_id": null
+    },
+    {
+      "index": 11,
+      "pointer_bus": "c2d3f1",
+      "offset": "2153f1",
+      "bytes": 256,
+      "sha256": "a4f225dee3ebdb632b01fa44bdf8df41f211254491cf3ba45ada29d141806fae",
+      "character_id": null
+    },
+    {
+      "index": 12,
+      "pointer_bus": "c2d4f1",
+      "offset": "2154f1",
+      "bytes": 256,
+      "sha256": "91beb61a4c2cda295ee89bc4d39cdc370c8743de69e6fcc6d33bc4dfd20a740f",
+      "character_id": null
+    },
+    {
+      "index": 13,
+      "pointer_bus": "c2d5f1",
+      "offset": "2155f1",
+      "bytes": 256,
+      "sha256": "4f6181d2c04961c74eddc7a7e3a8a745297ec5ec7cca865b3c7cdb89b03016bf",
+      "character_id": null
+    },
+    {
+      "index": 14,
+      "pointer_bus": "c2d6f1",
+      "offset": "2156f1",
+      "bytes": 256,
+      "sha256": "350530ae6f8ad605cd40e93331f1a8e8c843d08f521c05d142892eaa2f363c16",
+      "character_id": null
+    },
+    {
+      "index": 15,
+      "pointer_bus": "c2d7f1",
+      "offset": "2157f1",
+      "bytes": 256,
+      "sha256": "467892dbf1805596e44b86d2172337818374b1df2dc63c717265cf6dd72af561",
+      "character_id": null
+    },
+    {
+      "index": 16,
+      "pointer_bus": "c2d8f1",
+      "offset": "2158f1",
+      "bytes": 256,
+      "sha256": "8c5425e054a83e4311a3a0a9d1cba36a631db837880b83ae1725430b8fff387f",
+      "character_id": null
+    },
+    {
+      "index": 17,
+      "pointer_bus": "c2dff1",
+      "offset": "215ff1",
+      "bytes": 256,
+      "sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+      "character_id": null
+    },
+    {
+      "index": 18,
+      "pointer_bus": "c2e0f1",
+      "offset": "2160f1",
+      "bytes": 256,
+      "sha256": "91ba5599f1867b726827470f8693caccccd28b30fa5a9fc3836f2df2ce9409d0",
+      "character_id": null
+    },
+    {
+      "index": 19,
+      "pointer_bus": "c2e2f1",
+      "offset": "2162f1",
+      "bytes": 256,
+      "sha256": "994b10e487cfb3db29d5efedc2ff466bfdb8759c2ab8afa2a14710eb73c96668",
+      "character_id": null
+    },
+    {
+      "index": 20,
+      "pointer_bus": "c2e3f1",
+      "offset": "2163f1",
+      "bytes": 256,
+      "sha256": "9b89ccbe63686001a5f2d7ec6f8e7a9a2c35c4e28effaa2466749742cd6cdb16",
+      "character_id": null
+    },
+    {
+      "index": 21,
+      "pointer_bus": "c2e4f1",
+      "offset": "2164f1",
+      "bytes": 256,
+      "sha256": "00380fcdda323e86a7bb98b9925b147cf0000c094f2e2705434efe884d40461d",
+      "character_id": null
+    },
+    {
+      "index": 22,
+      "pointer_bus": "c2e7f1",
+      "offset": "2167f1",
+      "bytes": 256,
+      "sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+      "character_id": null
+    },
+    {
+      "index": 23,
+      "pointer_bus": "c2e6f1",
+      "offset": "2166f1",
+      "bytes": 256,
+      "sha256": "5814adb24f922b16cb512860543e5ddba7ffa297a6dc7765f501c6fddfef66c9",
+      "character_id": null
+    },
+    {
+      "index": 24,
+      "pointer_bus": "c2e5f1",
+      "offset": "2165f1",
+      "bytes": 256,
+      "sha256": "a93faf2b613525d818fade1a7b33a12228544deadf0d91e321525384e8761d35",
+      "character_id": null
+    },
+    {
+      "index": 25,
+      "pointer_bus": "c2e8f1",
+      "offset": "2168f1",
+      "bytes": 256,
+      "sha256": "ea806e695f7d0ac8f3778d65be5368204498fcb12204a333e9b6ab7f8af52ec4",
+      "character_id": null
+    },
+    {
+      "index": 26,
+      "pointer_bus": "c2e9f1",
+      "offset": "2169f1",
+      "bytes": 256,
+      "sha256": "c59416dc88f5f66ff4a98860d8b5ce01d77c18d4e0ac69d9b3fc379798880cf6",
+      "character_id": null
+    },
+    {
+      "index": 27,
+      "pointer_bus": "c2eaf1",
+      "offset": "216af1",
+      "bytes": 256,
+      "sha256": "3002cb5ea26a331129cfb66d40e96371045c353de0ef59964e807014376c695c",
+      "character_id": null
+    },
+    {
+      "index": 28,
+      "pointer_bus": "c2ebf1",
+      "offset": "216bf1",
+      "bytes": 256,
+      "sha256": "481bc54cf54dbb5815c122ce1817e73940c592a5db86342049735fd839b375e1",
+      "character_id": null
+    },
+    {
+      "index": 29,
+      "pointer_bus": "c2c6f1",
+      "offset": "2146f1",
+      "bytes": 256,
+      "sha256": "00dbcef09a208a79c44b7e3a201e7c70f7b3c8ee8135be614531bf81c5f8cb15",
+      "character_id": null
+    },
+    {
+      "index": 30,
+      "pointer_bus": "c2ecf1",
+      "offset": "216cf1",
+      "bytes": 256,
+      "sha256": "e70b2f28d06c17c8079fe8e4b44eec5d1d35f379c7c26a11beada87b3eb19e70",
+      "character_id": null
+    },
+    {
+      "index": 31,
+      "pointer_bus": "c2edf1",
+      "offset": "216df1",
+      "bytes": 256,
+      "sha256": "2bb72304d18e591e7e34e03558aa8ece3f9456e0fce3ed5d44dbcf2a1c1d9397",
+      "character_id": null
+    },
+    {
+      "index": 32,
+      "pointer_bus": "c2eef1",
+      "offset": "216ef1",
+      "bytes": 256,
+      "sha256": "3c777a57219c5a18691c1cfc1915b337b1c6f6bb8043cd09409d8f91108b30e6",
+      "character_id": null
+    },
+    {
+      "index": 33,
+      "pointer_bus": "c2c8f1",
+      "offset": "2148f1",
+      "bytes": 256,
+      "sha256": "de4dce4196a56a1cc1c2156dc4b35942029bf3720ab327443c81bf41fcd942a1",
+      "character_id": null
+    },
+    {
+      "index": 34,
+      "pointer_bus": "c2eff1",
+      "offset": "216ff1",
+      "bytes": 256,
+      "sha256": "bd59acf342d64167dd92ed2e6fcbaf10544b8b0958ac11f6f72f682b40632404",
+      "character_id": null
+    },
+    {
+      "index": 35,
+      "pointer_bus": "c2f0f1",
+      "offset": "2170f1",
+      "bytes": 256,
+      "sha256": "59c0234e5484efa62e1a76eff976c851cf56730c2ac69e5973e70759e609e465",
+      "character_id": null
+    },
+    {
+      "index": 36,
+      "pointer_bus": "c2f1f1",
+      "offset": "2171f1",
+      "bytes": 256,
+      "sha256": "cac7d32908df876296c5da7a2f4bd4a78103c1ff9147c2fc459ec2aa4c73c46c",
+      "character_id": null
+    },
+    {
+      "index": 37,
+      "pointer_bus": "c2f2f1",
+      "offset": "2172f1",
+      "bytes": 256,
+      "sha256": "e2364eed6057ecddce9e536eb5e09bba4a2e95beebcba5eb9f23912a4b9e0ec4",
+      "character_id": null
+    },
+    {
+      "index": 38,
+      "pointer_bus": "c2d9f1",
+      "offset": "2159f1",
+      "bytes": 256,
+      "sha256": "bb8b2b9eadcdf9ed996cd6b00116fb3ae96bf5273bbc1837e35581be342cb8e2",
+      "character_id": null
+    },
+    {
+      "index": 39,
+      "pointer_bus": "c2d8f1",
+      "offset": "2158f1",
+      "bytes": 256,
+      "sha256": "8c5425e054a83e4311a3a0a9d1cba36a631db837880b83ae1725430b8fff387f",
+      "character_id": null
+    },
+    {
+      "index": 40,
+      "pointer_bus": "c2daf1",
+      "offset": "215af1",
+      "bytes": 256,
+      "sha256": "64f3428efc9ccecc4b5fcf235bcef613b2af96c7eb1c0b5760d0c36a6dde85e9",
+      "character_id": null
+    },
+    {
+      "index": 41,
+      "pointer_bus": "c2dbf1",
+      "offset": "215bf1",
+      "bytes": 256,
+      "sha256": "a1f711b094ac96cfe19e190678e167aa720172a05f69595e280d912b09432be7",
+      "character_id": null
+    },
+    {
+      "index": 42,
+      "pointer_bus": "c2d8f1",
+      "offset": "2158f1",
+      "bytes": 256,
+      "sha256": "8c5425e054a83e4311a3a0a9d1cba36a631db837880b83ae1725430b8fff387f",
+      "character_id": null
+    },
+    {
+      "index": 43,
+      "pointer_bus": "c2def1",
+      "offset": "215ef1",
+      "bytes": 256,
+      "sha256": "5b5881049e5a9275e54237276472a5a96f7333269068a36d0011fae0e3a32653",
+      "character_id": null
+    },
+    {
+      "index": 44,
+      "pointer_bus": "c2ddf1",
+      "offset": "215df1",
+      "bytes": 256,
+      "sha256": "625278a4902f98a5d7f05d1be0dbcde3f50c6e21caaa95321507c90690991a5a",
+      "character_id": null
+    },
+    {
+      "index": 45,
+      "pointer_bus": "c2ccf1",
+      "offset": "214cf1",
+      "bytes": 256,
+      "sha256": "d1727a8b98a60c1c8b9b147abcec3a92c67f228e325f19dbb5419dc7b45a8ece",
+      "character_id": null
+    },
+    {
+      "index": 46,
+      "pointer_bus": "c2d0f1",
+      "offset": "2150f1",
+      "bytes": 256,
+      "sha256": "2e7842c24584f0df80861c460ad318c5cfe443cac62c1784887f7c4aef38a6f3",
+      "character_id": null
+    },
+    {
+      "index": 47,
+      "pointer_bus": "c2d2f1",
+      "offset": "2152f1",
+      "bytes": 256,
+      "sha256": "91aecf1469c06cff165dcf03e45bb1b07948249e91bf2f6e3e2e2aa892d39281",
+      "character_id": null
+    },
+    {
+      "index": 48,
+      "pointer_bus": "c2dcf1",
+      "offset": "215cf1",
+      "bytes": 256,
+      "sha256": "12626df3c71175ae07947b54e301e84c59f14afa183aee7b525430e5c24f6134",
+      "character_id": null
+    },
+    {
+      "index": 49,
+      "pointer_bus": "c2e1f1",
+      "offset": "2161f1",
+      "bytes": 256,
+      "sha256": "f853c10ba325ce32c9e9743a2ab6cbc7aa5487573623191aac10334eebbb0026",
+      "character_id": null
+    },
+    {
+      "index": 50,
+      "pointer_bus": "c2e6f1",
+      "offset": "2166f1",
+      "bytes": 256,
+      "sha256": "5814adb24f922b16cb512860543e5ddba7ffa297a6dc7765f501c6fddfef66c9",
+      "character_id": null
+    },
+    {
+      "index": 51,
+      "pointer_bus": "c2e4f1",
+      "offset": "2164f1",
+      "bytes": 256,
+      "sha256": "00380fcdda323e86a7bb98b9925b147cf0000c094f2e2705434efe884d40461d",
+      "character_id": null
+    },
+    {
+      "index": 52,
+      "pointer_bus": "ca88fa",
+      "offset": "2508fa",
+      "bytes": 256,
+      "sha256": "17044f05b544b0aed7a2fd607bd5b198af72e4c3fca66f459cb10e514709fde0",
+      "character_id": 59
+    },
+    {
+      "index": 53,
+      "pointer_bus": "ca89fa",
+      "offset": "2509fa",
+      "bytes": 256,
+      "sha256": "7aed664a8172946595f4a70cd9acf2a6ba7d762d35f2e036f249eaf953b4560c",
+      "character_id": 60
+    },
+    {
+      "index": 54,
+      "pointer_bus": "ca8afa",
+      "offset": "250afa",
+      "bytes": 256,
+      "sha256": "f103b30a22c1ec10407445e08ce6b5375b82ffb22c3e17470b4efb93579c0c88",
+      "character_id": 64
+    },
+    {
+      "index": 55,
+      "pointer_bus": "ca8bfa",
+      "offset": "250bfa",
+      "bytes": 256,
+      "sha256": "0e91ceb9770ca3d9cfe60c791b906771a179ede02c883bc28c0fe8be42ae3503",
+      "character_id": 68
+    },
+    {
+      "index": 56,
+      "pointer_bus": "ca8cfa",
+      "offset": "250cfa",
+      "bytes": 256,
+      "sha256": "c68dfd3001b7d42cf6a5402393a70097ae50a61002dad0a969f44b799f4da369",
+      "character_id": 70
+    },
+    {
+      "index": 57,
+      "pointer_bus": "ca8dfa",
+      "offset": "250dfa",
+      "bytes": 256,
+      "sha256": "a158492a21bcbc792b394e118640e1049c3bf7300ba960e169adf9a4b5b16892",
+      "character_id": 74
+    },
+    {
+      "index": 58,
+      "pointer_bus": "ca8efa",
+      "offset": "250efa",
+      "bytes": 256,
+      "sha256": "2ec34a57a24da4bde47816901309ed031eeea85b61ab7bc1be67e97228101c47",
+      "character_id": 113
+    },
+    {
+      "index": 59,
+      "pointer_bus": "ca8ffa",
+      "offset": "250ffa",
+      "bytes": 256,
+      "sha256": "459885c0bd43463bd27a51ad797ce985c648a1c503957249ece68b31cca83d02",
+      "character_id": 127
+    },
+    {
+      "index": 60,
+      "pointer_bus": "ca90fa",
+      "offset": "2510fa",
+      "bytes": 256,
+      "sha256": "89915ee4daec151331159585fd37bb9a4199e80e9bbe2627e49dbb993fc65659",
+      "character_id": 128
+    },
+    {
+      "index": 61,
+      "pointer_bus": "ca91fa",
+      "offset": "2511fa",
+      "bytes": 256,
+      "sha256": "17044f05b544b0aed7a2fd607bd5b198af72e4c3fca66f459cb10e514709fde0",
+      "character_id": 58
+    },
+    {
+      "index": 62,
+      "pointer_bus": "ca92fa",
+      "offset": "2512fa",
+      "bytes": 256,
+      "sha256": "a7fa96964c51fd3cac26d4b88e725b49deb21acb0ac72ff26aeaa283724b965b",
+      "character_id": 62
+    },
+    {
+      "index": 63,
+      "pointer_bus": "ca93fa",
+      "offset": "2513fa",
+      "bytes": 256,
+      "sha256": "d622dae47a901868c90928c53c66f34d985dab4fb835594694d20f8641027eff",
+      "character_id": 75
+    },
+    {
+      "index": 64,
+      "pointer_bus": "ca94fa",
+      "offset": "2514fa",
+      "bytes": 256,
+      "sha256": "3e5685b34945b62ad37e50d7c7c778a59d0a488cd6ff30ce85f74caffb7befb2",
+      "character_id": 103
+    },
+    {
+      "index": 65,
+      "pointer_bus": "ca95fa",
+      "offset": "2515fa",
+      "bytes": 256,
+      "sha256": "e5ea9f676da07a591e3a2ef9bac4a67e1634bb98c7f9f7aefabab5feb9db2645",
+      "character_id": 76
+    }
+  ]
+}

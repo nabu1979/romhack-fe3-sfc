@@ -1,0 +1,17 @@
+{
+  "source_name": "Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+  "size": 3145728,
+  "sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "sha1": "b0b03831d9104e3c5df551d50ebc275a1692149e",
+  "crc32": "a427b7e6",
+  "copier_header": false,
+  "internal_title": "SHVC FIREEMBLEM      ",
+  "map_mode": 48,
+  "cartridge_type": 2,
+  "rom_size_exp": 12,
+  "sram_size_exp": 3,
+  "region": 0,
+  "revision": 1,
+  "checksum": 41922,
+  "complement": 23613
+}

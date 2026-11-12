@@ -1,0 +1,9 @@
+private/
+*.sfc
+*.smc
+*.zip
+*.state
+*.wram
+*.vram
+*.cgram
+__pycache__/
