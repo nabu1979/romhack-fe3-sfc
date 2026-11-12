@@ -1,0 +1,523 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "snapshot_frame": 180,
+  "basis": "same original prebattle state, test-only WRAM substitution; no natural recruitment or computed stats validation",
+  "palette_scope": "only actor-relative palette0,16 colors; weapon/effect subpalettes excluded",
+  "rows": [
+    {
+      "name": "オグマ",
+      "name_id": 13,
+      "input_class": 17,
+      "runtime_palette_class": 17,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-0d",
+      "matching_original_palette0": [
+        {
+          "palette_index": 17,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "01a2",
+        "0205",
+        "0268",
+        "2d8e",
+        "3219",
+        "4edf",
+        "7fff",
+        "37ba",
+        "1ab2",
+        "4d0f",
+        "0109",
+        "0000",
+        "10c5",
+        "65d5",
+        "5972"
+      ],
+      "cgram_sha256": "d56d9e426483a0538e5af3d9cfac14fbae4f60e825f9a319840588f287ee8a28",
+      "png_sha256": "86c7e6afe40621f7146026892c512503def41304f6e574b599fb5b4f25c52a2c"
+    },
+    {
+      "name": "ナバール",
+      "name_id": 18,
+      "input_class": 17,
+      "runtime_palette_class": 17,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-12",
+      "matching_original_palette0": [
+        {
+          "palette_index": 17,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "01a2",
+        "0205",
+        "0268",
+        "2d8e",
+        "3219",
+        "4edf",
+        "7fff",
+        "37ba",
+        "1ab2",
+        "4d0f",
+        "0109",
+        "0000",
+        "10c5",
+        "65d5",
+        "5972"
+      ],
+      "cgram_sha256": "d56d9e426483a0538e5af3d9cfac14fbae4f60e825f9a319840588f287ee8a28",
+      "png_sha256": "070d7ad5b18fba8ed662ffd831d1ddc7c24ce1c66d557d30d1bccb314a77e22e"
+    },
+    {
+      "name": "シーザ",
+      "name_id": 25,
+      "input_class": 17,
+      "runtime_palette_class": 17,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-19",
+      "matching_original_palette0": [
+        {
+          "palette_index": 17,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "01a2",
+        "0205",
+        "0268",
+        "2d8e",
+        "3219",
+        "4edf",
+        "7fff",
+        "37ba",
+        "1ab2",
+        "4d0f",
+        "0109",
+        "0000",
+        "10c5",
+        "65d5",
+        "5972"
+      ],
+      "cgram_sha256": "d56d9e426483a0538e5af3d9cfac14fbae4f60e825f9a319840588f287ee8a28",
+      "png_sha256": "b9c748d7a272c533611c62fda5f8b0f43d914971407ec0f8a18401289d1fd50c"
+    },
+    {
+      "name": "ラディ",
+      "name_id": 26,
+      "input_class": 17,
+      "runtime_palette_class": 17,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-1a",
+      "matching_original_palette0": [
+        {
+          "palette_index": 17,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "01a2",
+        "0205",
+        "0268",
+        "2d8e",
+        "3219",
+        "4edf",
+        "7fff",
+        "37ba",
+        "1ab2",
+        "4d0f",
+        "0109",
+        "0000",
+        "10c5",
+        "65d5",
+        "5972"
+      ],
+      "cgram_sha256": "d56d9e426483a0538e5af3d9cfac14fbae4f60e825f9a319840588f287ee8a28",
+      "png_sha256": "3a9400b356483044467e7be0151e5a3f24b442aebe8b00df9a3a4cb76b7c3df1"
+    },
+    {
+      "name": "アストリア",
+      "name_id": 43,
+      "input_class": 18,
+      "runtime_palette_class": 18,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-2b",
+      "matching_original_palette0": [
+        {
+          "palette_index": 18,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        11,
+        15
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "64e7",
+        "7d85",
+        "7de8",
+        "2d8e",
+        "3219",
+        "4edf",
+        "7fff",
+        "031b",
+        "0276",
+        "0c7c",
+        "4cc3",
+        "0000",
+        "2d07",
+        "0000",
+        "039f"
+      ],
+      "cgram_sha256": "097ce6a3dc7045cc16d95ddc8a481892c1a2fdc79a71784e1dc40bae06f78cbc",
+      "png_sha256": "3ed6db4e60d423f665b49f93e667c58519b5be505a77330faf3a0c3699d47e2a"
+    },
+    {
+      "name": "サムソン",
+      "name_id": 38,
+      "input_class": 18,
+      "runtime_palette_class": 18,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-26",
+      "matching_original_palette0": [
+        {
+          "palette_index": 18,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        11,
+        15
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "64e7",
+        "7d85",
+        "7de8",
+        "2d8e",
+        "3219",
+        "4edf",
+        "7fff",
+        "031b",
+        "0276",
+        "0c7c",
+        "4cc3",
+        "0000",
+        "2d07",
+        "0000",
+        "039f"
+      ],
+      "cgram_sha256": "097ce6a3dc7045cc16d95ddc8a481892c1a2fdc79a71784e1dc40bae06f78cbc",
+      "png_sha256": "f0be50fb2fa0732e8efb45c8e2d422b2611e889cb2bb6856570bbeffde73e95b"
+    },
+    {
+      "name": "ジュリアン",
+      "name_id": 15,
+      "input_class": 19,
+      "runtime_palette_class": 49,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-0f",
+      "matching_original_palette0": [
+        {
+          "palette_index": 49,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        8,
+        9,
+        14
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "190e",
+        "2572",
+        "35f6",
+        "216e",
+        "3219",
+        "4edf",
+        "6f79",
+        "3fdc",
+        "3379",
+        "1273",
+        "14cc",
+        "0000",
+        "24e6",
+        "211f",
+        "1692"
+      ],
+      "cgram_sha256": "0928365a760a75969396f416d66fb6d7cdc32227501b277d25d85783188400d7",
+      "png_sha256": "ab4ff88a0ada6a2f60c5e58ee59ebb25cd5a8bcbc707eac244caa2ed200816fb"
+    },
+    {
+      "name": "リカード",
+      "name_id": 7,
+      "input_class": 19,
+      "runtime_palette_class": 19,
+      "side": "right",
+      "weapon": 0,
+      "prefix": "name-07",
+      "matching_original_palette0": [
+        {
+          "palette_index": 19,
+          "half": 0
+        }
+      ],
+      "standard_firsthalf_differing_indices": [],
+      "standard_secondhalf_differing_indices": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        13
+      ],
+      "cgram_bgr555": [
+        "3800",
+        "0cb4",
+        "2176",
+        "39fd",
+        "216e",
+        "3219",
+        "4edf",
+        "6f79",
+        "3fdc",
+        "3379",
+        "1273",
+        "14cc",
+        "0000",
+        "1cc5",
+        "7d99",
+        "1692"
+      ],
+      "cgram_sha256": "2bd0142a564ce7f82143748abe53a549c4b1fb6cba552f490bb70d227edb3bc1",
+      "png_sha256": "94d0f9db0ea9ddc84988fd31051b05d95b8e9740cd408bab977c997471ae037b"
+    },
+    {
+      "name": "レナ",
+      "name_id": 16,
+      "input_class": 22,
+      "runtime_palette_class": 22,
+      "side": "left",
+      "weapon": 64,
+      "prefix": "name-10-left-staff",
+      "matching_original_palette0": [
+        {
+          "palette_index": 22,
+          "half": 1
+        },
+        {
+          "palette_index": 27,
+          "half": 1
+        }
+      ],
+      "standard_firsthalf_differing_indices": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "standard_secondhalf_differing_indices": [],
+      "cgram_bgr555": [
+        "3800",
+        "24f9",
+        "35bd",
+        "3e1b",
+        "31f3",
+        "3219",
+        "4edf",
+        "7ffc",
+        "52bd",
+        "533d",
+        "481f",
+        "5508",
+        "0000",
+        "2d07",
+        "2d8e",
+        "217f"
+      ],
+      "cgram_sha256": "0358d004614a533216bfbd2f3618bd806ede7b8b2cc1f5e0437a79623e5b2628",
+      "png_sha256": "8cafc5dc37b7a2d40b7ea94987368af10f57962cf9a4c4615546b2b01d1ab062"
+    },
+    {
+      "name": "マリア",
+      "name_id": 29,
+      "input_class": 22,
+      "runtime_palette_class": 22,
+      "side": "left",
+      "weapon": 64,
+      "prefix": "name-1d-left-staff",
+      "matching_original_palette0": [
+        {
+          "palette_index": 22,
+          "half": 1
+        },
+        {
+          "palette_index": 27,
+          "half": 1
+        }
+      ],
+      "standard_firsthalf_differing_indices": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "standard_secondhalf_differing_indices": [],
+      "cgram_bgr555": [
+        "3800",
+        "24f9",
+        "35bd",
+        "3e1b",
+        "31f3",
+        "3219",
+        "4edf",
+        "7ffc",
+        "52bd",
+        "533d",
+        "481f",
+        "5508",
+        "0000",
+        "2d07",
+        "2d8e",
+        "217f"
+      ],
+      "cgram_sha256": "0358d004614a533216bfbd2f3618bd806ede7b8b2cc1f5e0437a79623e5b2628",
+      "png_sha256": "3d25ea7241a9975fe37688265312bd5b5db03669d442241d14654edfdea4c892"
+    },
+    {
+      "name": "エリス",
+      "name_id": 50,
+      "input_class": 22,
+      "runtime_palette_class": 22,
+      "side": "left",
+      "weapon": 64,
+      "prefix": "name-32-left-staff",
+      "matching_original_palette0": [
+        {
+          "palette_index": 22,
+          "half": 1
+        },
+        {
+          "palette_index": 27,
+          "half": 1
+        }
+      ],
+      "standard_firsthalf_differing_indices": [
+        1,
+        2,
+        3,
+        8,
+        9,
+        10
+      ],
+      "standard_secondhalf_differing_indices": [],
+      "cgram_bgr555": [
+        "3800",
+        "24f9",
+        "35bd",
+        "3e1b",
+        "31f3",
+        "3219",
+        "4edf",
+        "7ffc",
+        "52bd",
+        "533d",
+        "481f",
+        "5508",
+        "0000",
+        "2d07",
+        "2d8e",
+        "217f"
+      ],
+      "cgram_sha256": "0358d004614a533216bfbd2f3618bd806ede7b8b2cc1f5e0437a79623e5b2628",
+      "png_sha256": "671664660e78d8efd174fadda79a107d42cc8ed163bfa5773ae8bdb210f73c91"
+    }
+  ]
+}

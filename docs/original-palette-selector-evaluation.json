@@ -1,0 +1,583 @@
+{
+  "status": "read-only original-ROM function evaluation; no runtime fixture generated",
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "function_bus_start": "86e6c3",
+  "function_bus_end_exclusive": "86e6e9",
+  "function_hex": "488a29ff008515a20000bfa4889529ff00c9ff00f00ec515f003e880ed688a18693400486860",
+  "function_sha256": "7534a5c1df54425eb1437bb0640bd241d8871ae1574bf610eaddda3502b3d0fc",
+  "exception_ids": [
+    59,
+    60,
+    64,
+    68,
+    70,
+    74,
+    113,
+    127,
+    128,
+    58,
+    62,
+    75,
+    103,
+    76
+  ],
+  "candidates": [
+    {
+      "name": "ogma",
+      "name_id": 13,
+      "cases": [
+        {
+          "input_a": 17,
+          "input_x": 13,
+          "returned_a": 17,
+          "returned_x": 14,
+          "palette_index": 17,
+          "palette_pointer_bus": "c2dff1",
+          "palette_pc": "215ff1",
+          "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "navarre",
+      "name_id": 18,
+      "cases": [
+        {
+          "input_a": 17,
+          "input_x": 18,
+          "returned_a": 17,
+          "returned_x": 14,
+          "palette_index": 17,
+          "palette_pointer_bus": "c2dff1",
+          "palette_pc": "215ff1",
+          "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "caesar",
+      "name_id": 25,
+      "cases": [
+        {
+          "input_a": 17,
+          "input_x": 25,
+          "returned_a": 17,
+          "returned_x": 14,
+          "palette_index": 17,
+          "palette_pointer_bus": "c2dff1",
+          "palette_pc": "215ff1",
+          "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "radd",
+      "name_id": 26,
+      "cases": [
+        {
+          "input_a": 17,
+          "input_x": 26,
+          "returned_a": 17,
+          "returned_x": 14,
+          "palette_index": 17,
+          "palette_pointer_bus": "c2dff1",
+          "palette_pc": "215ff1",
+          "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "astram",
+      "name_id": 43,
+      "cases": [
+        {
+          "input_a": 18,
+          "input_x": 43,
+          "returned_a": 18,
+          "returned_x": 14,
+          "palette_index": 18,
+          "palette_pointer_bus": "c2e0f1",
+          "palette_pc": "2160f1",
+          "palette256_sha256": "91ba5599f1867b726827470f8693caccccd28b30fa5a9fc3836f2df2ce9409d0",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "samson",
+      "name_id": 38,
+      "cases": [
+        {
+          "input_a": 18,
+          "input_x": 38,
+          "returned_a": 18,
+          "returned_x": 14,
+          "palette_index": 18,
+          "palette_pointer_bus": "c2e0f1",
+          "palette_pc": "2160f1",
+          "palette256_sha256": "91ba5599f1867b726827470f8693caccccd28b30fa5a9fc3836f2df2ce9409d0",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "julian",
+      "name_id": 15,
+      "cases": [
+        {
+          "input_a": 19,
+          "input_x": 15,
+          "returned_a": 19,
+          "returned_x": 14,
+          "palette_index": 19,
+          "palette_pointer_bus": "c2e2f1",
+          "palette_pc": "2162f1",
+          "palette256_sha256": "994b10e487cfb3db29d5efedc2ff466bfdb8759c2ab8afa2a14710eb73c96668",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        },
+        {
+          "input_a": 49,
+          "input_x": 15,
+          "returned_a": 49,
+          "returned_x": 14,
+          "palette_index": 49,
+          "palette_pointer_bus": "c2e1f1",
+          "palette_pc": "2161f1",
+          "palette256_sha256": "f853c10ba325ce32c9e9743a2ab6cbc7aa5487573623191aac10334eebbb0026",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "rickard",
+      "name_id": 7,
+      "cases": [
+        {
+          "input_a": 19,
+          "input_x": 7,
+          "returned_a": 19,
+          "returned_x": 14,
+          "palette_index": 19,
+          "palette_pointer_bus": "c2e2f1",
+          "palette_pc": "2162f1",
+          "palette256_sha256": "994b10e487cfb3db29d5efedc2ff466bfdb8759c2ab8afa2a14710eb73c96668",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        },
+        {
+          "input_a": 49,
+          "input_x": 7,
+          "returned_a": 49,
+          "returned_x": 14,
+          "palette_index": 49,
+          "palette_pointer_bus": "c2e1f1",
+          "palette_pc": "2161f1",
+          "palette256_sha256": "f853c10ba325ce32c9e9743a2ab6cbc7aa5487573623191aac10334eebbb0026",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "lena",
+      "name_id": 16,
+      "cases": [
+        {
+          "input_a": 22,
+          "input_x": 16,
+          "returned_a": 22,
+          "returned_x": 14,
+          "palette_index": 22,
+          "palette_pointer_bus": "c2e7f1",
+          "palette_pc": "2167f1",
+          "palette256_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "maria",
+      "name_id": 29,
+      "cases": [
+        {
+          "input_a": 22,
+          "input_x": 29,
+          "returned_a": 22,
+          "returned_x": 14,
+          "palette_index": 22,
+          "palette_pointer_bus": "c2e7f1",
+          "palette_pc": "2167f1",
+          "palette256_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    },
+    {
+      "name": "elice",
+      "name_id": 50,
+      "cases": [
+        {
+          "input_a": 22,
+          "input_x": 50,
+          "returned_a": 22,
+          "returned_x": 14,
+          "palette_index": 22,
+          "palette_pointer_bus": "c2e7f1",
+          "palette_pc": "2167f1",
+          "palette256_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+          "steps": 123,
+          "exception_match_branch_taken": false
+        }
+      ]
+    }
+  ],
+  "positive_exception_controls": [
+    {
+      "input_a": 17,
+      "input_x": 59,
+      "returned_a": 52,
+      "returned_x": 0,
+      "palette_index": 52,
+      "palette_pointer_bus": "ca88fa",
+      "palette_pc": "2508fa",
+      "palette256_sha256": "17044f05b544b0aed7a2fd607bd5b198af72e4c3fca66f459cb10e514709fde0",
+      "steps": 18,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 60,
+      "returned_a": 53,
+      "returned_x": 1,
+      "palette_index": 53,
+      "palette_pointer_bus": "ca89fa",
+      "palette_pc": "2509fa",
+      "palette256_sha256": "7aed664a8172946595f4a70cd9acf2a6ba7d762d35f2e036f249eaf953b4560c",
+      "steps": 26,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 64,
+      "returned_a": 54,
+      "returned_x": 2,
+      "palette_index": 54,
+      "palette_pointer_bus": "ca8afa",
+      "palette_pc": "250afa",
+      "palette256_sha256": "f103b30a22c1ec10407445e08ce6b5375b82ffb22c3e17470b4efb93579c0c88",
+      "steps": 34,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 68,
+      "returned_a": 55,
+      "returned_x": 3,
+      "palette_index": 55,
+      "palette_pointer_bus": "ca8bfa",
+      "palette_pc": "250bfa",
+      "palette256_sha256": "0e91ceb9770ca3d9cfe60c791b906771a179ede02c883bc28c0fe8be42ae3503",
+      "steps": 42,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 70,
+      "returned_a": 56,
+      "returned_x": 4,
+      "palette_index": 56,
+      "palette_pointer_bus": "ca8cfa",
+      "palette_pc": "250cfa",
+      "palette256_sha256": "c68dfd3001b7d42cf6a5402393a70097ae50a61002dad0a969f44b799f4da369",
+      "steps": 50,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 74,
+      "returned_a": 57,
+      "returned_x": 5,
+      "palette_index": 57,
+      "palette_pointer_bus": "ca8dfa",
+      "palette_pc": "250dfa",
+      "palette256_sha256": "a158492a21bcbc792b394e118640e1049c3bf7300ba960e169adf9a4b5b16892",
+      "steps": 58,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 113,
+      "returned_a": 58,
+      "returned_x": 6,
+      "palette_index": 58,
+      "palette_pointer_bus": "ca8efa",
+      "palette_pc": "250efa",
+      "palette256_sha256": "2ec34a57a24da4bde47816901309ed031eeea85b61ab7bc1be67e97228101c47",
+      "steps": 66,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 127,
+      "returned_a": 59,
+      "returned_x": 7,
+      "palette_index": 59,
+      "palette_pointer_bus": "ca8ffa",
+      "palette_pc": "250ffa",
+      "palette256_sha256": "459885c0bd43463bd27a51ad797ce985c648a1c503957249ece68b31cca83d02",
+      "steps": 74,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 128,
+      "returned_a": 60,
+      "returned_x": 8,
+      "palette_index": 60,
+      "palette_pointer_bus": "ca90fa",
+      "palette_pc": "2510fa",
+      "palette256_sha256": "89915ee4daec151331159585fd37bb9a4199e80e9bbe2627e49dbb993fc65659",
+      "steps": 82,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 58,
+      "returned_a": 61,
+      "returned_x": 9,
+      "palette_index": 61,
+      "palette_pointer_bus": "ca91fa",
+      "palette_pc": "2511fa",
+      "palette256_sha256": "17044f05b544b0aed7a2fd607bd5b198af72e4c3fca66f459cb10e514709fde0",
+      "steps": 90,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 62,
+      "returned_a": 62,
+      "returned_x": 10,
+      "palette_index": 62,
+      "palette_pointer_bus": "ca92fa",
+      "palette_pc": "2512fa",
+      "palette256_sha256": "a7fa96964c51fd3cac26d4b88e725b49deb21acb0ac72ff26aeaa283724b965b",
+      "steps": 98,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 75,
+      "returned_a": 63,
+      "returned_x": 11,
+      "palette_index": 63,
+      "palette_pointer_bus": "ca93fa",
+      "palette_pc": "2513fa",
+      "palette256_sha256": "d622dae47a901868c90928c53c66f34d985dab4fb835594694d20f8641027eff",
+      "steps": 106,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 103,
+      "returned_a": 64,
+      "returned_x": 12,
+      "palette_index": 64,
+      "palette_pointer_bus": "ca94fa",
+      "palette_pc": "2514fa",
+      "palette256_sha256": "3e5685b34945b62ad37e50d7c7c778a59d0a488cd6ff30ce85f74caffb7befb2",
+      "steps": 114,
+      "exception_match_branch_taken": true
+    },
+    {
+      "input_a": 17,
+      "input_x": 76,
+      "returned_a": 65,
+      "returned_x": 13,
+      "palette_index": 65,
+      "palette_pointer_bus": "ca95fa",
+      "palette_pc": "2515fa",
+      "palette256_sha256": "e5ea9f676da07a591e3a2ef9bac4a67e1634bb98c7f9f7aefabab5feb9db2645",
+      "steps": 122,
+      "exception_match_branch_taken": true
+    }
+  ],
+  "all_low_byte_pairs_checked": 65536,
+  "high_byte_cases": [
+    {
+      "input_a": 43793,
+      "input_x": 52493,
+      "returned_a": 43793,
+      "returned_x": 14,
+      "palette_index": 17,
+      "palette_pointer_bus": "c2dff1",
+      "palette_pc": "215ff1",
+      "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43793,
+      "input_x": 52498,
+      "returned_a": 43793,
+      "returned_x": 14,
+      "palette_index": 17,
+      "palette_pointer_bus": "c2dff1",
+      "palette_pc": "215ff1",
+      "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43793,
+      "input_x": 52505,
+      "returned_a": 43793,
+      "returned_x": 14,
+      "palette_index": 17,
+      "palette_pointer_bus": "c2dff1",
+      "palette_pc": "215ff1",
+      "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43793,
+      "input_x": 52506,
+      "returned_a": 43793,
+      "returned_x": 14,
+      "palette_index": 17,
+      "palette_pointer_bus": "c2dff1",
+      "palette_pc": "215ff1",
+      "palette256_sha256": "255e3abc92d248b89bd598ea0e413c90d5a26620e73d25a83a7d82caf4b02c66",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43794,
+      "input_x": 52523,
+      "returned_a": 43794,
+      "returned_x": 14,
+      "palette_index": 18,
+      "palette_pointer_bus": "c2e0f1",
+      "palette_pc": "2160f1",
+      "palette256_sha256": "91ba5599f1867b726827470f8693caccccd28b30fa5a9fc3836f2df2ce9409d0",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43794,
+      "input_x": 52518,
+      "returned_a": 43794,
+      "returned_x": 14,
+      "palette_index": 18,
+      "palette_pointer_bus": "c2e0f1",
+      "palette_pc": "2160f1",
+      "palette256_sha256": "91ba5599f1867b726827470f8693caccccd28b30fa5a9fc3836f2df2ce9409d0",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43795,
+      "input_x": 52495,
+      "returned_a": 43795,
+      "returned_x": 14,
+      "palette_index": 19,
+      "palette_pointer_bus": "c2e2f1",
+      "palette_pc": "2162f1",
+      "palette256_sha256": "994b10e487cfb3db29d5efedc2ff466bfdb8759c2ab8afa2a14710eb73c96668",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43825,
+      "input_x": 52495,
+      "returned_a": 43825,
+      "returned_x": 14,
+      "palette_index": 49,
+      "palette_pointer_bus": "c2e1f1",
+      "palette_pc": "2161f1",
+      "palette256_sha256": "f853c10ba325ce32c9e9743a2ab6cbc7aa5487573623191aac10334eebbb0026",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43795,
+      "input_x": 52487,
+      "returned_a": 43795,
+      "returned_x": 14,
+      "palette_index": 19,
+      "palette_pointer_bus": "c2e2f1",
+      "palette_pc": "2162f1",
+      "palette256_sha256": "994b10e487cfb3db29d5efedc2ff466bfdb8759c2ab8afa2a14710eb73c96668",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43825,
+      "input_x": 52487,
+      "returned_a": 43825,
+      "returned_x": 14,
+      "palette_index": 49,
+      "palette_pointer_bus": "c2e1f1",
+      "palette_pc": "2161f1",
+      "palette256_sha256": "f853c10ba325ce32c9e9743a2ab6cbc7aa5487573623191aac10334eebbb0026",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43798,
+      "input_x": 52496,
+      "returned_a": 43798,
+      "returned_x": 14,
+      "palette_index": 22,
+      "palette_pointer_bus": "c2e7f1",
+      "palette_pc": "2167f1",
+      "palette256_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43798,
+      "input_x": 52509,
+      "returned_a": 43798,
+      "returned_x": 14,
+      "palette_index": 22,
+      "palette_pointer_bus": "c2e7f1",
+      "palette_pc": "2167f1",
+      "palette256_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    },
+    {
+      "input_a": 43798,
+      "input_x": 52530,
+      "returned_a": 43798,
+      "returned_x": 14,
+      "palette_index": 22,
+      "palette_pointer_bus": "c2e7f1",
+      "palette_pc": "2167f1",
+      "palette256_sha256": "3ba6460e6e3639bb836ee74499e089a39cdf3d56f2b8cda7cb87d141051480f0",
+      "steps": 123,
+      "exception_match_branch_taken": false
+    }
+  ],
+  "limitations": [
+    "Input class must already be the effective battle-graphics class. This helper does not transform thief13 into special31.",
+    "Julian/Rickard class13 and class31 were evaluated separately; live caller class requires trace evidence.",
+    "Emulates only this helper with 16-bit A/X and ordinary binary ADC. No DMA, palette half selection, battle rendering or event route is executed.",
+    "Portrait IDs are not input to this routine and are not inferred from name IDs."
+  ]
+}

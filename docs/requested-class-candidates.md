@@ -110,3 +110,14 @@ python tools/inspect_candidate_portrait_samples.py "$ROM" --metadata /tmp/candid
 ```
 
 ソシアルナイトの兜から露出髪を識別できないという保留は変わらない。顔に髪があっても、兜や馬のたてがみをその色に置き換える根拠にはしない。
+
+## 原ROMの人物固有palette経路を追跡
+
+[選択命令の追加解析](candidate-palette-selection.md)で11名に名前固有palette overrideがないことを確認した。Julianはclass13/name0Fをbattle31へ切り替える例外、それ以外は指定classの標準paletteを選ぶ。ただし戦闘flagsによりoffset0/128の色が切り替わる。以前の静的画像はoffset0のみであり、全状態の実戦色とは扱わない。追加ROMやpatchは作成していない。
+
+
+## 更新: 原版fixtureでの実行確認
+
+[palette選択解析の実行結果節](candidate-palette-selection.md#原rom-runtime-fixtureによる条件限定の確認)へ、原版180frame fixtureの確認を統合した。右側の傭兵4・勇者2・盗賊2は実class標準前半、左側被攻撃側class16/杖40/gender1のシスター3名は標準後半と、人物palette0の16色が完全一致。Julian13→31の自動変換も確認できた。エリスはこの条件で赤系の戦闘髪となり、顔の青髪との差がある。
+
+先述の「実行時未確認」はこのfixture範囲では解消した。自然加入からの通しプレイ、正規の戦闘結果計算、全演出・他の武器や向きは依然未検証。以前の標準前半静的画像は履歴として保持し、今回のシスター後半実行色と取り違えない。採用判断および非髪共有maskの課題は残り、ROM改修は追加していない。
