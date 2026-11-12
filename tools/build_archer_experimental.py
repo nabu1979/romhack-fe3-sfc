@@ -8,7 +8,7 @@ import build_dismounted_patch as d
 from inspect_archer_hair import derive
 from inspect_pegasus_frames import pc,readptr
 from inspect_rom import decompress
-from compress_fe3 import compress
+from reencode_original_tokens import reencode
 CODE=0x380000;GFX=0x388000;PAL=0x390000
 TARGETS=((0x0c,0x0b,81),(0x20,0x0c,82),(0x14,0x0e,83),(0x14,0x0b,84))
 def selector():
@@ -36,7 +36,7 @@ def build(rom,mc,dc,mapping,colours):
    for p in v['hair_pixels']:
     if p['index']==15:d.set_pixel(ng,p['tile'],p['x'],p['y'],4)
    assert sum(d.get_pixel(g,t,x,y)!=d.get_pixel(ng,t,x,y) for t in range(len(g)//32) for y in range(8) for x in range(8))==32
-   packed=compress(ng);assert len(packed)<0x8000;out[GFX:GFX+len(packed)]=packed
+   packed,token_report=reencode(rom,pc(readptr(rom,0xa88b3,cl)),bytes(ng));v['original_token_reencoding']=token_report;assert len(packed)<0x8000;out[GFX:GFX+len(packed)]=packed
   off=PAL+i*256;out[off:off+256]=pal;tp=m.TABLE_PC+index*3;out[tp:tp+3]=m.bus(off).to_bytes(3,'little');reports.append(v)
  for off,code in [(CODE,selector()),(CODE+0x1000,gfxselector())]:assert len(code)<0x1000;out[off:off+len(code)]=code
  out[0x366c3:0x366c8]=m.longjump(m.bus(CODE))+b'\xea';out[0x369f8:0x36a04]=m.longjump(m.bus(CODE+0x1000))+b'\xea'*8;m.checksum(out)

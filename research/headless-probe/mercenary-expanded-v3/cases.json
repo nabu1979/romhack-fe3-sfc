@@ -1,0 +1,240 @@
+{
+  "ogma-11-right-normal": {
+    "pokes": "0763 0d\n075d 11\n078b 00\n075f 00\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 17,
+    "expected": "hair"
+  },
+  "ogma-11-right-critical": {
+    "pokes": "0763 0d\n075d 11\n078b 00\n075f 00\n07b7 06\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 17,
+    "expected": "hair"
+  },
+  "ogma-11-right-death": {
+    "pokes": "0763 0d\n075d 11\n078b 00\n075f 00\n07b9 1c\n07ba f0\n07a2 f0\n07a3 f7\n078f 01\n0790 00\n0798 00\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 17,
+    "expected": "hair"
+  },
+  "ogma-11-left-normal": {
+    "pokes": "0764 0d\n075e 11\n078c 00\n0760 00\n",
+    "frames": 1000,
+    "side": "left",
+    "class": 17,
+    "expected": "hair"
+  },
+  "ogma-11-left-critical": {
+    "pokes": "0764 0d\n075e 11\n078c 00\n0760 00\n07b9 16\n",
+    "frames": 1000,
+    "side": "left",
+    "class": 17,
+    "expected": "hair"
+  },
+  "ogma-11-left-death": {
+    "pokes": "0764 0d\n075e 11\n078c 00\n0760 00\n07b7 0c\n07b8 f0\n0791 01\n0792 00\n",
+    "frames": 1000,
+    "side": "left",
+    "class": 17,
+    "expected": "hair"
+  },
+  "ogma-12-right-normal": {
+    "pokes": "0763 0d\n075d 12\n078b 00\n075f 00\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 18,
+    "expected": "hair"
+  },
+  "ogma-12-right-critical": {
+    "pokes": "0763 0d\n075d 12\n078b 00\n075f 00\n07b7 06\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 18,
+    "expected": "hair"
+  },
+  "ogma-12-right-death": {
+    "pokes": "0763 0d\n075d 12\n078b 00\n075f 00\n07b9 1c\n07ba f0\n07a2 f0\n07a3 f7\n078f 01\n0790 00\n0798 00\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 18,
+    "expected": "hair"
+  },
+  "ogma-12-left-normal": {
+    "pokes": "0764 0d\n075e 12\n078c 00\n0760 00\n",
+    "frames": 1000,
+    "side": "left",
+    "class": 18,
+    "expected": "hair"
+  },
+  "ogma-12-left-critical": {
+    "pokes": "0764 0d\n075e 12\n078c 00\n0760 00\n07b9 16\n",
+    "frames": 1000,
+    "side": "left",
+    "class": 18,
+    "expected": "hair"
+  },
+  "ogma-12-left-death": {
+    "pokes": "0764 0d\n075e 12\n078c 00\n0760 00\n07b7 0c\n07b8 f0\n0791 01\n0792 00\n",
+    "frames": 1000,
+    "side": "left",
+    "class": 18,
+    "expected": "hair"
+  },
+  "ogma-11-right-magic": {
+    "pokes": "0763 0d\n075d 11\n078b 00\n075f 00\n075f 09\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 17,
+    "expected": "identical"
+  },
+  "ogma-11-left-magic": {
+    "pokes": "0763 0d\n075d 11\n078b 00\n075f 00\n0760 09\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 17,
+    "expected": "identical"
+  },
+  "ogma-12-right-magic": {
+    "pokes": "0763 0d\n075d 12\n078b 00\n075f 00\n075f 09\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 18,
+    "expected": "identical"
+  },
+  "ogma-12-left-magic": {
+    "pokes": "0763 0d\n075d 12\n078b 00\n075f 00\n0760 09\n",
+    "frames": 1000,
+    "side": "right",
+    "class": 18,
+    "expected": "identical"
+  },
+  "scope-caesar-right": {
+    "pokes": "0763 19\n075d 11\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 17,
+    "expected": "hair"
+  },
+  "scope-caesar-left": {
+    "pokes": "0764 19\n075e 11\n078c 00\n0760 00\n",
+    "frames": 180,
+    "side": "left",
+    "class": 17,
+    "expected": "hair"
+  },
+  "scope-radd-right": {
+    "pokes": "0763 1a\n075d 11\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 17,
+    "expected": "hair"
+  },
+  "scope-radd-left": {
+    "pokes": "0764 1a\n075e 11\n078c 00\n0760 00\n",
+    "frames": 180,
+    "side": "left",
+    "class": 17,
+    "expected": "hair"
+  },
+  "scope-samson-right": {
+    "pokes": "0763 26\n075d 12\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 18,
+    "expected": "hair"
+  },
+  "scope-samson-left": {
+    "pokes": "0764 26\n075e 12\n078c 00\n0760 00\n",
+    "frames": 180,
+    "side": "left",
+    "class": 18,
+    "expected": "hair"
+  },
+  "scope-caesar-promoted-right": {
+    "pokes": "0763 19\n075d 12\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 18,
+    "expected": "identical"
+  },
+  "scope-radd-promoted-right": {
+    "pokes": "0763 1a\n075d 12\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 18,
+    "expected": "identical"
+  },
+  "scope-palla-right": {
+    "pokes": "0763 2f\n075d 09\n078b 01\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 9,
+    "expected": "identical"
+  },
+  "scope-catria-right": {
+    "pokes": "0763 1c\n075d 06\n078b 01\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 6,
+    "expected": "identical"
+  },
+  "scope-est-right": {
+    "pokes": "0763 2a\n075d 06\n078b 01\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 6,
+    "expected": "identical"
+  },
+  "scope-elice-right": {
+    "pokes": "0763 32\n075d 16\n078b 01\n075f 40\n",
+    "frames": 180,
+    "side": "right",
+    "class": 22,
+    "expected": "identical"
+  },
+  "scope-caeda-right": {
+    "pokes": "0763 01\n075d 11\n078b 01\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 17,
+    "expected": "identical"
+  },
+  "navarre-scope-11-right": {
+    "pokes": "0763 12\n075d 11\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 17,
+    "expected": "hair"
+  },
+  "navarre-scope-11-left": {
+    "pokes": "0764 12\n075e 11\n078c 00\n0760 00\n",
+    "frames": 180,
+    "side": "left",
+    "class": 17,
+    "expected": "hair"
+  },
+  "navarre-scope-12-right": {
+    "pokes": "0763 12\n075d 12\n078b 00\n075f 00\n",
+    "frames": 180,
+    "side": "right",
+    "class": 18,
+    "expected": "hair"
+  },
+  "navarre-scope-12-left": {
+    "pokes": "0764 12\n075e 12\n078c 00\n0760 00\n",
+    "frames": 180,
+    "side": "left",
+    "class": 18,
+    "expected": "hair"
+  },
+  "both-heroes": {
+    "pokes": "0763 0d\n075d 12\n078b 00\n075f 00\n0764 12\n075e 12\n078c 00\n0760 00\n",
+    "frames": 1000,
+    "side": "both",
+    "class": 18,
+    "expected": "hair"
+  }
+}

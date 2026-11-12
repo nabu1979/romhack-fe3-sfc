@@ -1,0 +1,255 @@
+{
+  "catria-09-right": {
+    "pokes": [
+      [
+        1891,
+        28
+      ],
+      [
+        1885,
+        9
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        15
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "manifest": "manifest.bml"
+  },
+  "catria-09-left": {
+    "pokes": [
+      [
+        1892,
+        28
+      ],
+      [
+        1886,
+        9
+      ],
+      [
+        1932,
+        1
+      ],
+      [
+        1888,
+        15
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "manifest": "manifest.bml"
+  },
+  "catria-06-right": {
+    "pokes": [
+      [
+        1891,
+        28
+      ],
+      [
+        1885,
+        6
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        0
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "manifest": "manifest.bml"
+  },
+  "catria-06-left": {
+    "pokes": [
+      [
+        1892,
+        28
+      ],
+      [
+        1886,
+        6
+      ],
+      [
+        1932,
+        1
+      ],
+      [
+        1888,
+        0
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "manifest": "manifest.bml"
+  },
+  "catria-06-right-physical-1000": {
+    "pokes": [
+      [
+        1891,
+        28
+      ],
+      [
+        1885,
+        6
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        0
+      ]
+    ],
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "manifest": "manifest.bml"
+  },
+  "catria-06-right-thunder-1000": {
+    "pokes": [
+      [
+        1891,
+        28
+      ],
+      [
+        1885,
+        6
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        9
+      ]
+    ],
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "manifest": "manifest.bml"
+  },
+  "regression-palla": {
+    "pokes": [
+      [
+        1891,
+        47
+      ],
+      [
+        1885,
+        9
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        15
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/all-adopted-compressed-development.sfc",
+    "manifest": "manifest4.bml"
+  },
+  "regression-est": {
+    "pokes": [
+      [
+        1891,
+        42
+      ],
+      [
+        1885,
+        6
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        0
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/all-adopted-compressed-development.sfc",
+    "manifest": "manifest4.bml"
+  },
+  "regression-ogma": {
+    "pokes": [
+      [
+        1891,
+        13
+      ],
+      [
+        1885,
+        17
+      ],
+      [
+        1931,
+        0
+      ],
+      [
+        1887,
+        0
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/all-adopted-compressed-development.sfc",
+    "manifest": "manifest4.bml"
+  },
+  "regression-navarre": {
+    "pokes": [
+      [
+        1891,
+        18
+      ],
+      [
+        1885,
+        18
+      ],
+      [
+        1931,
+        0
+      ],
+      [
+        1887,
+        0
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/all-adopted-compressed-development.sfc",
+    "manifest": "manifest4.bml"
+  },
+  "regression-elice": {
+    "pokes": [
+      [
+        1891,
+        50
+      ],
+      [
+        1885,
+        22
+      ],
+      [
+        1931,
+        1
+      ],
+      [
+        1887,
+        64
+      ]
+    ],
+    "frames": 180,
+    "base": "fe3-work/private/all-adopted-compressed-development.sfc",
+    "manifest": "manifest4.bml"
+  }
+}

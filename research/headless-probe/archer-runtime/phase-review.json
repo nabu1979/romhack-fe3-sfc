@@ -1,0 +1,137 @@
+{
+  "scope": "One bounded checkpoint only; not a global phase-corrected pass",
+  "rows": [
+    {
+      "original_frame": 180,
+      "patched_frame": 175,
+      "rgb_diff": 23932,
+      "bbox": [
+        0,
+        36,
+        512,
+        340
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 176,
+      "rgb_diff": 22158,
+      "bbox": [
+        0,
+        36,
+        512,
+        340
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 177,
+      "rgb_diff": 18848,
+      "bbox": [
+        0,
+        36,
+        512,
+        340
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 178,
+      "rgb_diff": 16490,
+      "bbox": [
+        0,
+        36,
+        512,
+        340
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 179,
+      "rgb_diff": 12410,
+      "bbox": [
+        0,
+        36,
+        512,
+        340
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 180,
+      "rgb_diff": 8280,
+      "bbox": [
+        0,
+        36,
+        512,
+        340
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 181,
+      "rgb_diff": 74,
+      "bbox": [
+        361,
+        146,
+        374,
+        154
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 182,
+      "rgb_diff": 6418,
+      "bbox": [
+        4,
+        82,
+        512,
+        342
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 183,
+      "rgb_diff": 12730,
+      "bbox": [
+        0,
+        36,
+        512,
+        344
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 184,
+      "rgb_diff": 15456,
+      "bbox": [
+        0,
+        36,
+        512,
+        346
+      ],
+      "oam_equal": true
+    },
+    {
+      "original_frame": 180,
+      "patched_frame": 185,
+      "rgb_diff": 19710,
+      "bbox": [
+        0,
+        36,
+        512,
+        348
+      ],
+      "oam_equal": true
+    }
+  ]
+}

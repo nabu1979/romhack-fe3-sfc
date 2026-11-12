@@ -1,0 +1,6 @@
+{
+  "rom_sha256": "6ffdec49703b528fa1d9c7c2caf7ceec55db939620e0142860add5cd9fdc4dbb",
+  "ips_sha256": "d339a8fe6397918af6da51c206bf105fe256b72e9c04314c9ede329d07b5cd9e",
+  "ips_bytes": 30893,
+  "roundtrip_equal": true
+}

@@ -1,0 +1,135 @@
+{
+  "ogma-11-left-normal": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-11-left-critical": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-11-left-death": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-12-right-normal": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-12-right-critical": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-12-right-death": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ],
+      [
+        850,
+        21868
+      ],
+      [
+        930,
+        19900
+      ]
+    ]
+  },
+  "ogma-12-left-normal": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-12-left-critical": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "ogma-12-left-death": {
+    "count": 100,
+    "max": 209368,
+    "large": [
+      [
+        10,
+        209368
+      ]
+    ]
+  },
+  "scope-caesar-left": {
+    "count": 1,
+    "max": 60,
+    "large": []
+  },
+  "scope-radd-left": {
+    "count": 1,
+    "max": 52,
+    "large": []
+  },
+  "scope-samson-right": {
+    "count": 1,
+    "max": 60,
+    "large": []
+  },
+  "scope-samson-left": {
+    "count": 1,
+    "max": 60,
+    "large": []
+  },
+  "navarre-scope-11-left": {
+    "count": 1,
+    "max": 56,
+    "large": []
+  },
+  "navarre-scope-12-right": {
+    "count": 1,
+    "max": 60,
+    "large": []
+  },
+  "navarre-scope-12-left": {
+    "count": 1,
+    "max": 60,
+    "large": []
+  }
+}

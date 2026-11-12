@@ -1,0 +1,36 @@
+{
+  "base_sha256": "a635953bf411633eb6ba157d30b878b5e154f1010ae6a11d1bb99aa55fc0bac1",
+  "sha256": "87d6b3a0da2be8efe948d88491cc49b2ec923758943f8a38914d0084286d4463",
+  "name_id": 97,
+  "portrait_id": 117,
+  "class_id": 6,
+  "palette_index": 85,
+  "palette_pc": "0x3b5000",
+  "colours": {
+    "17": 27834,
+    "18": 32094,
+    "31": 32254,
+    "81": 17584,
+    "82": 21812,
+    "95": 26040
+  },
+  "portrait_sample": {
+    "x": 20,
+    "y": 8,
+    "index": 8,
+    "bgr555": 25880
+  },
+  "colour_method": "portrait hue; original battle HLS lightness/saturation per shade",
+  "static": {
+    "frames": 27,
+    "nonhair_opaque_checks": 9180,
+    "nonhair_rgb_differences": 0,
+    "hair_opaque_checks": 1120,
+    "transparent_checks": 9826,
+    "external_palette_objects": 83,
+    "palette_halves_checked": 2
+  },
+  "changed_bytes": 979,
+  "preservation": "Original asset bytes and v5 code preserved; all non-Cecil06 calls delegate to v5 Catria-exclusion layer",
+  "runtime": "Pending; physical-only fail-closed gate applies to both weapons"
+}

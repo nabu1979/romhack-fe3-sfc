@@ -1,0 +1,119 @@
+{
+  "rom_sha256": "6ffdec49703b528fa1d9c7c2caf7ceec55db939620e0142860add5cd9fdc4dbb",
+  "emulator": "bsnes libretro headless probe-fixture",
+  "manifest": "manifest4.bml 4MiB for modified; manifest.bml 3MiB original",
+  "frames": 180,
+  "mode": "memory-injected prebattle fixture, not naturally progressed campaign",
+  "cases": [
+    {
+      "case": "male-04-0",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 3
+    },
+    {
+      "case": "male-04-1",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 4
+    },
+    {
+      "case": "male-16-0",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 4
+    },
+    {
+      "case": "male-16-1",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 4
+    },
+    {
+      "case": "male-62-0",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 4
+    },
+    {
+      "case": "male-62-1",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 4
+    },
+    {
+      "case": "male-63-0",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 3
+    },
+    {
+      "case": "male-63-1",
+      "drawing_class": 5,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 4
+    },
+    {
+      "case": "guard-04-05-04",
+      "drawing_class": 45,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-04-04-ff",
+      "drawing_class": 4,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-2f-06-0a",
+      "drawing_class": 6,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-2a-06-0a",
+      "drawing_class": 6,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-61-06-04",
+      "drawing_class": 6,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-1c-06-09",
+      "drawing_class": 6,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-2f-06-09",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 8272,
+      "cgram_differing_bytes": 27
+    }
+  ],
+  "palla_previous_v6_pixel_differences": 0,
+  "limitations": [
+    "single timestamp, no new complete critical/death/magic/campaign regression",
+    "Pegasus dismount original comparison includes existing loading timing differences; same timestamp comparison against prior v6 is exact"
+  ]
+}

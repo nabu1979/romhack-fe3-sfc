@@ -1,0 +1,70 @@
+{
+  "rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "normalization": {
+    "pc": "031b01",
+    "bytes": "a515c90ad00ba517c900d005a92f851560",
+    "input_class": 10,
+    "zero_selector_variant": 47,
+    "nonzero_selector_variant": 10
+  },
+  "dismount": {
+    "pc": "09d9bd",
+    "bytes": "08e220c90ef036c903f00fc904f00bc909f007c90af00328386bdaa20000bfe5ff93c9fff00daf17447fdfe5ff93f008e880ebfaa9058007faa9068002a90b28186b",
+    "portrait_table_pc": "09ffe5",
+    "female_portraits": [
+      140,
+      1,
+      27,
+      28,
+      30,
+      146,
+      42,
+      47,
+      117
+    ],
+    "sister_portraits": [
+      27,
+      28,
+      30
+    ],
+    "result_class": 6
+  },
+  "variants": [
+    {
+      "class_id": 10,
+      "gfx_bus": "c4f7d9",
+      "gfx_decoded_bytes": 16384,
+      "palette_bus": "c2d1f1",
+      "animations": [
+        {
+          "selector_index": 22,
+          "frames": 15,
+          "pointer_bus": "c0e840"
+        },
+        {
+          "selector_index": 23,
+          "frames": 20,
+          "pointer_bus": "c0efcc"
+        }
+      ]
+    },
+    {
+      "class_id": 47,
+      "gfx_bus": "c597e8",
+      "gfx_decoded_bytes": 16384,
+      "palette_bus": "c2d2f1",
+      "animations": [
+        {
+          "selector_index": 82,
+          "frames": 15,
+          "pointer_bus": "c0e840"
+        },
+        {
+          "selector_index": 83,
+          "frames": 20,
+          "pointer_bus": "c0efcc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "sha": "f74a9aa7d7f4d7281a2f80b3c7dac03431a44a023ad6aac3aa423a3fe2d3d67d",
+  "case": "elice-right-staff",
+  "max_rgb_diff": 76,
+  "cgram_changed_indices": [
+    138
+  ],
+  "all_vram_equal": true,
+  "all_oam_equal": true,
+  "scope": "Superseded build; separate evidence. Right heal effect/text and map return visually observed."
+}

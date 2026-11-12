@@ -1,0 +1,95 @@
+{
+  "input_sha256": "26d98cc298c4aea160ece355a5ff2415ccfb056880f86bfe295ce4c1cbe57229",
+  "output_sha256": "6ffdec49703b528fa1d9c7c2caf7ceec55db939620e0142860add5cd9fdc4dbb",
+  "characters": [
+    {
+      "name": "abel",
+      "name_id": 4,
+      "portrait_id": 4,
+      "sample": [
+        20,
+        8
+      ],
+      "portrait_index": 11,
+      "portrait_word": 6568,
+      "colours": {
+        "8": 6568,
+        "9": 3301,
+        "72": 7657,
+        "73": 6600
+      },
+      "palette_index": 86
+    },
+    {
+      "name": "roshea",
+      "name_id": 22,
+      "portrait_id": 22,
+      "sample": [
+        20,
+        8
+      ],
+      "portrait_index": 8,
+      "portrait_word": 25881,
+      "colours": {
+        "8": 25881,
+        "9": 14510,
+        "72": 30013,
+        "73": 26906
+      },
+      "palette_index": 87
+    },
+    {
+      "name": "luke",
+      "name_id": 98,
+      "portrait_id": 118,
+      "sample": [
+        20,
+        8
+      ],
+      "portrait_index": 11,
+      "portrait_word": 2724,
+      "colours": {
+        "8": 2724,
+        "9": 1410,
+        "72": 2821,
+        "73": 2756
+      },
+      "palette_index": 88
+    },
+    {
+      "name": "rody",
+      "name_id": 99,
+      "portrait_id": 119,
+      "sample": [
+        20,
+        8
+      ],
+      "portrait_index": 10,
+      "portrait_word": 3312,
+      "colours": {
+        "8": 3312,
+        "9": 2185,
+        "72": 3346,
+        "73": 3313
+      },
+      "palette_index": 89
+    }
+  ],
+  "status": "STATIC_SOURCE_ONLY_RUNTIME_PENDING",
+  "scope": "Male05 names04/16/62/63 only when source mounted03. Female06 Palla/Est only mounted09, Cecil only mounted03. Paladin/Dragon/unknown source use original assets.",
+  "hair_indices": [
+    8,
+    9,
+    72,
+    73
+  ],
+  "graphics_or_animation_changes": false,
+  "static": {
+    "stored_frames": 25,
+    "nonhair_checks": 44632,
+    "hair_checks": 2864,
+    "nonhair_rgb_differences": 0,
+    "external_palette_objects": "unchanged and omitted from static render",
+    "review": "All visible index8/9 occurrences inspected in 25 frames; no equipment or body occurrence"
+  }
+}

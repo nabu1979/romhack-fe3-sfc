@@ -1,0 +1,23 @@
+{
+  "status": "FAILED_STOPPED",
+  "rom_sha256": "6be501ff400770f7cd55c3e11f97672fba2122bcbf6732667726fde61cd24690",
+  "baseline_sha256": "0e7268e40aeba46a69f2c61a2658269944af7243aecf1be90277d888ef6ef16b",
+  "state_sha256": "1b2b4501c3aca99e0e86999ddbb735ce28398cf29624d82b344b73bb7643eebb",
+  "fixture": "Ogma/name0D class11 right gender0 sword00, inherited Caeda/thief outcome",
+  "frame": 180,
+  "different_pixels": 14078,
+  "bbox": [
+    0,
+    36,
+    511,
+    341
+  ],
+  "observation": "split body/head displaced and fragmented; extraneous sprite artifacts, not hair-only",
+  "matrix_status": "stopped immediately after visually confirming first abnormal case; remaining cases not validated",
+  "probe_added": "OAM readout plus per-videoFrame PPU rangeOver/timeOver flags; core unchanged",
+  "evidence": {
+    "ogma-normal-comparison.png": "5320abe056a6e021ac6a049b9a6c7a7b2ee0b3d77fb310ec60b60f34441a264c",
+    "ogma-right-normal-base-frame180.oam": "470d2c494ce157036fe764cd6cb0edd15e3679110e65659b5994b06a9495bb27",
+    "ogma-right-normal-split-frame180.oam": "48268523cfa3cf2d97adea25164cc2cc53979c73ef9cf7e1c5d4e4180ad5c3a2"
+  }
+}

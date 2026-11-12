@@ -1,0 +1,13 @@
+{
+  "recipe": "07B9=16,07BA=F7; hypothetical nonzero damage, not recalculated combat",
+  "visible_critical_text_frames": [
+    550,
+    570
+  ],
+  "global_difference_limit_frame50_to1000": 60,
+  "comparison_offset": 1,
+  "overflow": {
+    "base": 0,
+    "new": 0
+  }
+}

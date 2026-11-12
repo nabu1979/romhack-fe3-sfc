@@ -1,0 +1,9 @@
+{
+  "commands": 480,
+  "compressed_bytes": 2063,
+  "decoded_bytes": 6656,
+  "same_commands_lengths_and_references": true,
+  "input_sha256": "b9e7fda5ddf7ae30fc2591de5bfb172193d1e92e1cd4b0276ccb38db8a30ce4a",
+  "output_sha256": "6f7922da0b0acde01fb68e8d7081861917443261b37a8e3d3b90fcdc2a6f9c62",
+  "scope": "Hunter clone token payload plus checksum only. All other components unchanged. Runtime timing to be measured."
+}

@@ -1,0 +1,1825 @@
+{
+  "rom_hashes": {
+    "original": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+    "previous": "b9e7fda5ddf7ae30fc2591de5bfb172193d1e92e1cd4b0276ccb38db8a30ce4a",
+    "new": "a635953bf411633eb6ba157d30b878b5e154f1010ae6a11d1bb99aa55fc0bac1"
+  },
+  "scope": "same absolute frame; artificial WRAM renderer fixtures, not natural gameplay",
+  "results": {
+    "catria-09-right": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "catria-09-left": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "catria-06-right": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "catria-06-left": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "catria-06-right-physical-1000": {
+      "snapshots": 100,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 10,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 20,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 30,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 40,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 50,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 60,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 70,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 80,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 90,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 100,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 110,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 120,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 130,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 140,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 150,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 160,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 170,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 190,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 200,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 210,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 220,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 230,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 240,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 250,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 260,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 270,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 280,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 290,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 300,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 310,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 320,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 330,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 340,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 350,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 360,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 370,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 380,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 390,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 400,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 410,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 420,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 430,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 440,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 450,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 460,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 470,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 480,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 490,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 500,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 510,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 520,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 530,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 540,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 550,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 560,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 570,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 580,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 590,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 600,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 610,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 620,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 630,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 640,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 650,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 660,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 670,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 680,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 690,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 700,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 710,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 720,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 730,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 740,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 750,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 760,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 770,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 780,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 790,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 800,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 810,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 820,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 830,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 840,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 850,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 860,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 870,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 880,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 890,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 900,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 910,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 920,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 930,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 940,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 950,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 960,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 970,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 980,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 990,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 1000,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "catria-06-right-thunder-1000": {
+      "snapshots": 100,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 10,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 20,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 30,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 40,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 50,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 60,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 70,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 80,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 90,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 100,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 110,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 120,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 130,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 140,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 150,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 160,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 170,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 190,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 200,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 210,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 220,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 230,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 240,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 250,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 260,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 270,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 280,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 290,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 300,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 310,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 320,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 330,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 340,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 350,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 360,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 370,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 380,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 390,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 400,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 410,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 420,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 430,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 440,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 450,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 460,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 470,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 480,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 490,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 500,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 510,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 520,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 530,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 540,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 550,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 560,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 570,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 580,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 590,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 600,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 610,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 620,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 630,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 640,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 650,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 660,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 670,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 680,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 690,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 700,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 710,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 720,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 730,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 740,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 750,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 760,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 770,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 780,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 790,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 800,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 810,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 820,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 830,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 840,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 850,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 860,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 870,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 880,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 890,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 900,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 910,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 920,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 930,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 940,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 950,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 960,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 970,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 980,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 990,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        },
+        {
+          "frame": 1000,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "regression-palla": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "regression-est": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "regression-ogma": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "regression-navarre": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    },
+    "regression-elice": {
+      "snapshots": 1,
+      "max_rgb_difference": 0,
+      "all_vram_equal": true,
+      "all_cgram_equal": true,
+      "all_oam_equal": true,
+      "nonzero_ppu_flags": {
+        "base": [],
+        "new": []
+      },
+      "rows": [
+        {
+          "frame": 180,
+          "rgb_different_pixels": 0,
+          "bbox": null,
+          "vram_equal": true,
+          "cgram_equal": true,
+          "oam_equal": true
+        }
+      ]
+    }
+  }
+}

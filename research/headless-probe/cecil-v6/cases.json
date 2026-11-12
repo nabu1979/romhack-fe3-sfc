@@ -1,0 +1,110 @@
+{
+  "cecil-right-normal": {
+    "pokes": "0763 61\n075d 06\n078b 01\n075f 00\n",
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "cecil-right-critical": {
+    "pokes": "0763 61\n075d 06\n078b 01\n075f 00\n07b7 06\n",
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "cecil-right-death": {
+    "pokes": "0763 61\n075d 06\n078b 01\n075f 00\n07b9 1c\n07ba f0\n07a2 f0\n07a3 f7\n078f 01\n0790 00\n0798 00\n",
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "cecil-left": {
+    "pokes": "0764 61\n075e 06\n078c 01\n0760 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "left"
+  },
+  "cecil-own-thunder": {
+    "pokes": "0763 61\n075d 06\n078b 01\n075f 09\n",
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "cecil-opponent-thunder": {
+    "pokes": "0763 61\n075d 06\n078b 01\n075f 00\n0760 09\n",
+    "frames": 1000,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-abel": {
+    "pokes": "0763 04\n075d 05\n078b 00\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-roshea": {
+    "pokes": "0763 16\n075d 05\n078b 00\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-luke": {
+    "pokes": "0763 62\n075d 05\n078b 00\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-rody": {
+    "pokes": "0763 63\n075d 05\n078b 00\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-mounted-cecil": {
+    "pokes": "0763 61\n075d 03\n078b 01\n075f 0f\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-catria-06": {
+    "pokes": "0763 1c\n075d 06\n078b 01\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "unchanged-catria-09": {
+    "pokes": "0763 1c\n075d 09\n078b 01\n075f 0f\n",
+    "frames": 180,
+    "base": "fe3-work/private/Fire Emblem - Monshou no Nazo (Japan) (Rev 1).sfc",
+    "side": "right"
+  },
+  "retained-palla": {
+    "pokes": "0763 2f\n075d 06\n078b 01\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/adopted-no-catria-v5.sfc",
+    "side": "right"
+  },
+  "retained-est": {
+    "pokes": "0763 2a\n075d 09\n078b 01\n075f 0f\n",
+    "frames": 180,
+    "base": "fe3-work/private/adopted-no-catria-v5.sfc",
+    "side": "right"
+  },
+  "retained-ogma": {
+    "pokes": "0763 0d\n075d 12\n078b 01\n075f 00\n",
+    "frames": 180,
+    "base": "fe3-work/private/adopted-no-catria-v5.sfc",
+    "side": "right"
+  },
+  "retained-elice": {
+    "pokes": "0763 32\n075d 18\n078b 01\n075f 2d\n",
+    "frames": 180,
+    "base": "fe3-work/private/adopted-no-catria-v5.sfc",
+    "side": "right"
+  },
+  "retained-wolf": {
+    "pokes": "0763 14\n075d 0b\n078b 01\n075f 18\n",
+    "frames": 180,
+    "base": "fe3-work/private/adopted-no-catria-v5.sfc",
+    "side": "right"
+  }
+}

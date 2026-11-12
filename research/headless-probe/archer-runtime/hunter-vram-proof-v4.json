@@ -1,0 +1,8 @@
+{
+  "source_pixels": 32,
+  "vram_diff_bytes": 72,
+  "changed_bits": 96,
+  "expected_graphics_xor_matches_runtime": true,
+  "castor_1000F_nonempty_vram_xor_constant": true,
+  "meaning": "All runtime VRAM differences match only reviewed hair15-to4 source bitplanes, not clothing/leg pixels. Source hair mask proof remains separate."
+}

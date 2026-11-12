@@ -1,0 +1,307 @@
+{
+  "status": "COLOUR_OVERLAY_STATIC_VERIFIED_RUNTIME_NOT_RUN",
+  "base_sha256": "87d6b3a0da2be8efe948d88491cc49b2ec923758943f8a38914d0084286d4463",
+  "sha256": "26d98cc298c4aea160ece355a5ff2415ccfb056880f86bfe295ce4c1cbe57229",
+  "changes": [
+    {
+      "palette_index": 73,
+      "palette_pc": "0x344000",
+      "word_index": 23,
+      "old": "7FFF",
+      "new": "7FFF"
+    },
+    {
+      "palette_index": 73,
+      "palette_pc": "0x344000",
+      "word_index": 24,
+      "old": "373D",
+      "new": "031B"
+    },
+    {
+      "palette_index": 73,
+      "palette_pc": "0x344000",
+      "word_index": 25,
+      "old": "1A35",
+      "new": "0276"
+    },
+    {
+      "palette_index": 73,
+      "palette_pc": "0x344000",
+      "word_index": 87,
+      "old": "6FDF",
+      "new": "7FFF"
+    },
+    {
+      "palette_index": 73,
+      "palette_pc": "0x344000",
+      "word_index": 88,
+      "old": "02FF",
+      "new": "6769"
+    },
+    {
+      "palette_index": 73,
+      "palette_pc": "0x344000",
+      "word_index": 89,
+      "old": "029A",
+      "new": "6A4A"
+    },
+    {
+      "palette_index": 74,
+      "palette_pc": "0x344100",
+      "word_index": 23,
+      "old": "7FFF",
+      "new": "1551"
+    },
+    {
+      "palette_index": 74,
+      "palette_pc": "0x344100",
+      "word_index": 24,
+      "old": "367D",
+      "new": "08CC"
+    },
+    {
+      "palette_index": 74,
+      "palette_pc": "0x344100",
+      "word_index": 25,
+      "old": "1995",
+      "new": "0488"
+    },
+    {
+      "palette_index": 74,
+      "palette_pc": "0x344100",
+      "word_index": 87,
+      "old": "6FBF",
+      "new": "1551"
+    },
+    {
+      "palette_index": 74,
+      "palette_pc": "0x344100",
+      "word_index": 88,
+      "old": "019F",
+      "new": "08CC"
+    },
+    {
+      "palette_index": 74,
+      "palette_pc": "0x344100",
+      "word_index": 89,
+      "old": "015A",
+      "new": "0488"
+    },
+    {
+      "palette_index": 75,
+      "palette_pc": "0x364000",
+      "word_index": 26,
+      "old": "029B",
+      "new": "031B"
+    },
+    {
+      "palette_index": 75,
+      "palette_pc": "0x364000",
+      "word_index": 30,
+      "old": "0216",
+      "new": "0276"
+    },
+    {
+      "palette_index": 75,
+      "palette_pc": "0x364000",
+      "word_index": 90,
+      "old": "26DB",
+      "new": "6769"
+    },
+    {
+      "palette_index": 75,
+      "palette_pc": "0x364000",
+      "word_index": 94,
+      "old": "2ADA",
+      "new": "6A4A"
+    },
+    {
+      "palette_index": 76,
+      "palette_pc": "0x364100",
+      "word_index": 26,
+      "old": "017B",
+      "new": "08CC"
+    },
+    {
+      "palette_index": 76,
+      "palette_pc": "0x364100",
+      "word_index": 30,
+      "old": "0136",
+      "new": "0488"
+    },
+    {
+      "palette_index": 76,
+      "palette_pc": "0x364100",
+      "word_index": 90,
+      "old": "261B",
+      "new": "08CC"
+    },
+    {
+      "palette_index": 76,
+      "palette_pc": "0x364100",
+      "word_index": 94,
+      "old": "2A1A",
+      "new": "0488"
+    },
+    {
+      "palette_index": 68,
+      "palette_pc": "0x300400",
+      "word_index": 1,
+      "old": "3CBB",
+      "new": "6D15"
+    },
+    {
+      "palette_index": 68,
+      "palette_pc": "0x300400",
+      "word_index": 2,
+      "old": "515F",
+      "new": "7D99"
+    },
+    {
+      "palette_index": 68,
+      "palette_pc": "0x300400",
+      "word_index": 3,
+      "old": "59FF",
+      "new": "7E1D"
+    },
+    {
+      "palette_index": 68,
+      "palette_pc": "0x300400",
+      "word_index": 65,
+      "old": "2CB1",
+      "new": "6D15"
+    },
+    {
+      "palette_index": 68,
+      "palette_pc": "0x300400",
+      "word_index": 66,
+      "old": "3D35",
+      "new": "7D99"
+    },
+    {
+      "palette_index": 68,
+      "palette_pc": "0x300400",
+      "word_index": 67,
+      "old": "4DB9",
+      "new": "7E1D"
+    },
+    {
+      "palette_index": 71,
+      "palette_pc": "0x305200",
+      "word_index": 17,
+      "old": "3CBB",
+      "new": "6D15"
+    },
+    {
+      "palette_index": 71,
+      "palette_pc": "0x305200",
+      "word_index": 18,
+      "old": "515F",
+      "new": "7D99"
+    },
+    {
+      "palette_index": 71,
+      "palette_pc": "0x305200",
+      "word_index": 31,
+      "old": "59FF",
+      "new": "7E1D"
+    },
+    {
+      "palette_index": 71,
+      "palette_pc": "0x305200",
+      "word_index": 81,
+      "old": "2CB1",
+      "new": "6D15"
+    },
+    {
+      "palette_index": 71,
+      "palette_pc": "0x305200",
+      "word_index": 82,
+      "old": "3D35",
+      "new": "7D99"
+    },
+    {
+      "palette_index": 71,
+      "palette_pc": "0x305200",
+      "word_index": 95,
+      "old": "4DB9",
+      "new": "7E1D"
+    }
+  ],
+  "changed_bytes": 65,
+  "proofs": {
+    "ogma_mercenary": {
+      "status": "EXPERIMENTAL_STATIC_ONLY",
+      "frames": 18,
+      "nonhair_composited_rgb_checks": 7302,
+      "differences": 0,
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "navarre_mercenary": {
+      "status": "EXPERIMENTAL_STATIC_ONLY",
+      "frames": 18,
+      "nonhair_composited_rgb_checks": 7302,
+      "differences": 0,
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "ogma_hero": {
+      "status": "HERO_EXPERIMENTAL_STATIC_ONLY",
+      "frames": 52,
+      "nonhair_composited_rgb_checks": 33856,
+      "differences": 0,
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "navarre_hero": {
+      "status": "HERO_EXPERIMENTAL_STATIC_ONLY",
+      "frames": 52,
+      "nonhair_composited_rgb_checks": 33856,
+      "differences": 0,
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "est_dismounted": {
+      "frames": 27,
+      "nonhair_opaque_checks": 9180,
+      "nonhair_rgb_differences": 0,
+      "hair_opaque_checks": 1120,
+      "transparent_checks": 9826,
+      "external_palette_objects": 83,
+      "palette_halves_checked": 2
+    }
+  },
+  "est_source": {
+    "class_id": "13",
+    "not_julian_class": "31",
+    "palette_pc": "0x2162f1",
+    "word_indices": [
+      14,
+      78
+    ],
+    "bgr555": "7D99",
+    "shades": [
+      "6D15",
+      "7D99",
+      "7E1D"
+    ],
+    "note": "User-selected ordinary Thief head colour. Source has one hue; dark/light shades derived, not three colours copied from source."
+  },
+  "navarre": {
+    "main": "08CC",
+    "shadow": "0488",
+    "highlight": "1551",
+    "note": "Main matches recorded portrait sample. Shadow/highlight derived, pending visual user review."
+  },
+  "preservation": "All v6 code, routing, graphics, animation, other characters and classes byte-identical. Existing v6 routing limitations remain; this overlay does not resolve dragon hold guards.",
+  "runtime": "Not run for this overlay; do not claim runtime validation."
+}

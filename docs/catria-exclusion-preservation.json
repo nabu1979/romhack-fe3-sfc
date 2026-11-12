@@ -1,0 +1,23 @@
+{
+  "input_sha256": "6f7922da0b0acde01fb68e8d7081861917443261b37a8e3d3b90fcdc2a6f9c62",
+  "output_sha256": "a635953bf411633eb6ba157d30b878b5e154f1010ae6a11d1bb99aa55fc0bac1",
+  "excluded": "Catria name1C class09/06, original palette/gfx/anim",
+  "changed_byte_count": 338,
+  "added_code": [
+    {
+      "pc": "3a0000",
+      "length": 50
+    },
+    {
+      "pc": "3a1000",
+      "length": 144
+    },
+    {
+      "pc": "3a2000",
+      "length": 148
+    }
+  ],
+  "preservation": "All prior asset data and code unchanged; only top hook jumps/checksum/exclusion code changed",
+  "unused_data": "Old Catria palettes remain unreachable for excluded classes to preserve prior builders and component bytes",
+  "runtime": "Catria and other-target dispatch regression required"
+}

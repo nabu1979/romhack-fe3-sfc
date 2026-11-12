@@ -1,0 +1,506 @@
+{
+  "scope": "ranged-v4 VRAM XOR compared against already source-verified Hunter F180 hair-remap XOR",
+  "all_match": true,
+  "rows": [
+    {
+      "frame": 10,
+      "nonempty": false,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 20,
+      "nonempty": false,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 30,
+      "nonempty": false,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 40,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 50,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 60,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 70,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 80,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 90,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 100,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 110,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 120,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 130,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 140,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 150,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 160,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 170,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 180,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 190,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 200,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 210,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 220,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 230,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 240,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 250,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 260,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 270,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 280,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 290,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 300,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 310,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 320,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 330,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 340,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 350,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 360,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 370,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 380,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 390,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 400,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 410,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 420,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 430,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 440,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 450,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 460,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 470,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 480,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 490,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 500,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 510,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 520,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 530,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 540,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 550,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 560,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 570,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 580,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 590,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 600,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 610,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 620,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 630,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 640,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 650,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 660,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 670,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 680,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 690,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 700,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 710,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 720,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 730,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 740,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 750,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 760,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 770,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 780,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 790,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 800,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 810,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 820,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 830,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 840,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 850,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 860,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 870,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 880,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 890,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 900,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 910,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 920,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 930,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 940,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 950,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 960,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 970,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 980,
+      "nonempty": true,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 990,
+      "nonempty": false,
+      "matches_expected_hair_xor_or_empty": true
+    },
+    {
+      "frame": 1000,
+      "nonempty": false,
+      "matches_expected_hair_xor_or_empty": true
+    }
+  ]
+}

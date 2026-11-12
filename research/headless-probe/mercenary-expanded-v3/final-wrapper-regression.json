@@ -1,0 +1,46 @@
+{
+  "expanded_sha256": "9da05841e94c1966ec868df47efb85ab1990b1e6130cf7eec18f14492898f3b6",
+  "final_sha256": "b9e7fda5ddf7ae30fc2591de5bfb172193d1e92e1cd4b0276ccb38db8a30ce4a",
+  "results": [
+    {
+      "fixture": "ogma-11-right-normal",
+      "frame": 180,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "oam": true
+      }
+    },
+    {
+      "fixture": "ogma-12-right-normal",
+      "frame": 180,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "oam": true
+      }
+    },
+    {
+      "fixture": "ogma-12-left-normal",
+      "frame": 180,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "oam": true
+      }
+    },
+    {
+      "fixture": "both-heroes",
+      "frame": 180,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "oam": true
+      }
+    }
+  ]
+}
