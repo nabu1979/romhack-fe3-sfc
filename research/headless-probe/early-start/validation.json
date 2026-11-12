@@ -19,7 +19,7 @@
     "dismount_via_game_menu_verified": true
   },
   "sram_status": "export_import_works_but_test_persona_not_preserved",
-  "catria_est_natural_runtime": "not_run",
+  "catria_est_natural_runtime": "passed_coldboot_select_mounted_menu_dismount_sword_battle",
   "test_roms": {
     "TEST-ONLY-Chapter1-est-guarded-v2.sfc": "cb4593a26f1f083abfe8cbca150d833784b308a7d2bf8c71f9325a77a5e027f1",
     "TEST-ONLY-Chapter1-catria-guarded-v2.sfc": "5ca50310f56f38b4f5b3dbb2f1fae83960aa0af8fd3b66c8a033a5b92af1075c",
@@ -61,6 +61,79 @@
     "test-palla-validation-contact.png": {
       "sha256": "4d311883a61132f4e3a0698aee40929650d57c498a68f14c829a243e65dfe0d5",
       "not_committed": true
+    },
+    "test-catria-map.png": {
+      "sha256": "7f87ae75f4db0b4fce1c0331943a99d917514b664733f08ecf56b5ebeedea1a1",
+      "not_committed": true
+    },
+    "test-catria-select.png": {
+      "sha256": "e60fbeb1b29bc6f65ede17a618ee79b704074f0e8dace9c565c7b49ce28b8e73",
+      "not_committed": true
+    },
+    "test-catria-battle.png": {
+      "sha256": "d09fc570fe489036784725c5e3640278ff5f7354120cb081cdedb3b97991355d",
+      "not_committed": true
+    },
+    "test-catria-dismount-now.png": {
+      "sha256": "c977b84947c8f461b016607a41c893f4e55d52e963ce277002f0df6add0f812f",
+      "not_committed": true
+    },
+    "test-catria-dismounted-battle.png": {
+      "sha256": "5538fdac8c2b602ce45c4526a9ab2035acc3859e975f77c2e26bbc96bb877e39",
+      "not_committed": true
+    },
+    "test-est-map.png": {
+      "sha256": "7f87ae75f4db0b4fce1c0331943a99d917514b664733f08ecf56b5ebeedea1a1",
+      "not_committed": true
+    },
+    "test-est-select.png": {
+      "sha256": "c76bc0e7097ef785336c1b2d5cfc4f855f989f4116cc7d5df35b40dbe1ff0855",
+      "not_committed": true
+    },
+    "test-est-battle.png": {
+      "sha256": "9a0b4828bf45fa6d0603588a7676bb834a8374af6fcfbf9dc98975f509a7ef66",
+      "not_committed": true
+    },
+    "test-est-dismount-now.png": {
+      "sha256": "c977b84947c8f461b016607a41c893f4e55d52e963ce277002f0df6add0f812f",
+      "not_committed": true
+    },
+    "test-est-dismounted-battle.png": {
+      "sha256": "2c5ef09b2169a47f4a9146d3a7516fd99998cbca0d66f75b27af110544409405",
+      "not_committed": true
     }
+  },
+  "natural_catria": {
+    "name": 28,
+    "mounted_class": 9,
+    "dismounted_class": 6,
+    "weapon": 0,
+    "mounted_battle_verified": true,
+    "dismount_via_game_menu_verified": true,
+    "coldboot_empty_sram": true,
+    "wram_pokes": false,
+    "rom_modified_during_validation": false
+  },
+  "natural_est": {
+    "name": 42,
+    "mounted_class": 9,
+    "dismounted_class": 6,
+    "weapon": 0,
+    "mounted_battle_verified": true,
+    "dismount_via_game_menu_verified": true,
+    "coldboot_empty_sram": true,
+    "wram_pokes": false,
+    "rom_modified_during_validation": false
+  },
+  "battle_value_observation": {
+    "mounted_crit_display": {
+      "catria": 41,
+      "est": 21
+    },
+    "cause": "unresolved",
+    "name_dependent_mechanism_verified": false,
+    "actual_rom_code_cause_analysis_performed": false,
+    "rng_or_timing_isolated": false,
+    "interpretation": "Unchanged initial-record fields do not establish identical computed battle stats; displayed difference alone does not establish a name-dependent cause."
   }
 }
