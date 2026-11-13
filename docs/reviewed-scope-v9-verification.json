@@ -1,0 +1,1045 @@
+{
+  "base_sha256": "6ffdec49703b528fa1d9c7c2caf7ceec55db939620e0142860add5cd9fdc4dbb",
+  "sha256": "d4339da124da93fd54e3b834f15abe37c056317b593a2464df59d461253fe0fb",
+  "status": "STATIC_AND_LIMITED_180_FRAME_FIXTURE_CHECKED",
+  "targets": [
+    [
+      18,
+      25,
+      90,
+      null
+    ],
+    [
+      18,
+      26,
+      91,
+      null
+    ],
+    [
+      14,
+      12,
+      92,
+      null
+    ],
+    [
+      6,
+      30,
+      93,
+      10
+    ],
+    [
+      6,
+      47,
+      69,
+      10
+    ],
+    [
+      6,
+      42,
+      71,
+      10
+    ]
+  ],
+  "proofs": {
+    "caesar_hero": {
+      "status": "HERO_EXPERIMENTAL_STATIC_ONLY",
+      "frames": 52,
+      "nonhair_composited_rgb_checks": 33856,
+      "differences": 0,
+      "frame_objs": [
+        {
+          "animation": 32,
+          "frame": 0,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 1,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 2,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 3,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 4,
+          "original_objs": 7,
+          "split_objs": 10
+        },
+        {
+          "animation": 32,
+          "frame": 5,
+          "original_objs": 7,
+          "split_objs": 10
+        },
+        {
+          "animation": 32,
+          "frame": 6,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 7,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 8,
+          "original_objs": 14,
+          "split_objs": 17
+        },
+        {
+          "animation": 32,
+          "frame": 9,
+          "original_objs": 21,
+          "split_objs": 24
+        },
+        {
+          "animation": 32,
+          "frame": 10,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 11,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 12,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 13,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 14,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 15,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 16,
+          "original_objs": 14,
+          "split_objs": 17
+        },
+        {
+          "animation": 32,
+          "frame": 17,
+          "original_objs": 13,
+          "split_objs": 16
+        },
+        {
+          "animation": 32,
+          "frame": 18,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 19,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 20,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 21,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 22,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 23,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 24,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 25,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 26,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 27,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 28,
+          "original_objs": 2,
+          "split_objs": 2
+        },
+        {
+          "animation": 32,
+          "frame": 29,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 30,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 31,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 32,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 33,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 34,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 35,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 36,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 37,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 38,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 39,
+          "original_objs": 21,
+          "split_objs": 24
+        },
+        {
+          "animation": 32,
+          "frame": 40,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 41,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 33,
+          "frame": 0,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 33,
+          "frame": 1,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 33,
+          "frame": 2,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 33,
+          "frame": 3,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 33,
+          "frame": 4,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 33,
+          "frame": 5,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 33,
+          "frame": 6,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 33,
+          "frame": 7,
+          "original_objs": 21,
+          "split_objs": 24
+        },
+        {
+          "animation": 33,
+          "frame": 8,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 33,
+          "frame": 9,
+          "original_objs": 11,
+          "split_objs": 14
+        }
+      ],
+      "effect_tile_clones": {
+        "139": 59,
+        "140": 66,
+        "141": 94,
+        "142": 101,
+        "143": 111,
+        "155": 118,
+        "156": 119,
+        "171": 120,
+        "172": 127,
+        "187": 169,
+        "188": 170
+      },
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "radd_hero": {
+      "status": "HERO_EXPERIMENTAL_STATIC_ONLY",
+      "frames": 52,
+      "nonhair_composited_rgb_checks": 33856,
+      "differences": 0,
+      "frame_objs": [
+        {
+          "animation": 32,
+          "frame": 0,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 1,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 2,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 3,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 4,
+          "original_objs": 7,
+          "split_objs": 10
+        },
+        {
+          "animation": 32,
+          "frame": 5,
+          "original_objs": 7,
+          "split_objs": 10
+        },
+        {
+          "animation": 32,
+          "frame": 6,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 7,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 8,
+          "original_objs": 14,
+          "split_objs": 17
+        },
+        {
+          "animation": 32,
+          "frame": 9,
+          "original_objs": 21,
+          "split_objs": 24
+        },
+        {
+          "animation": 32,
+          "frame": 10,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 11,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 12,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 13,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 14,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 15,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 16,
+          "original_objs": 14,
+          "split_objs": 17
+        },
+        {
+          "animation": 32,
+          "frame": 17,
+          "original_objs": 13,
+          "split_objs": 16
+        },
+        {
+          "animation": 32,
+          "frame": 18,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 19,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 20,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 21,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 22,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 23,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 24,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 25,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 26,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 27,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 28,
+          "original_objs": 2,
+          "split_objs": 2
+        },
+        {
+          "animation": 32,
+          "frame": 29,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 30,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 31,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 32,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 32,
+          "frame": 33,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 34,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 35,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 32,
+          "frame": 36,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 37,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 38,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 32,
+          "frame": 39,
+          "original_objs": 21,
+          "split_objs": 24
+        },
+        {
+          "animation": 32,
+          "frame": 40,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 32,
+          "frame": 41,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 33,
+          "frame": 0,
+          "original_objs": 11,
+          "split_objs": 14
+        },
+        {
+          "animation": 33,
+          "frame": 1,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 33,
+          "frame": 2,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 33,
+          "frame": 3,
+          "original_objs": 9,
+          "split_objs": 12
+        },
+        {
+          "animation": 33,
+          "frame": 4,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 33,
+          "frame": 5,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 33,
+          "frame": 6,
+          "original_objs": 8,
+          "split_objs": 11
+        },
+        {
+          "animation": 33,
+          "frame": 7,
+          "original_objs": 21,
+          "split_objs": 24
+        },
+        {
+          "animation": 33,
+          "frame": 8,
+          "original_objs": 10,
+          "split_objs": 13
+        },
+        {
+          "animation": 33,
+          "frame": 9,
+          "original_objs": 11,
+          "split_objs": 14
+        }
+      ],
+      "effect_tile_clones": {
+        "139": 59,
+        "140": 66,
+        "141": 94,
+        "142": 101,
+        "143": 111,
+        "155": 118,
+        "156": 119,
+        "171": 120,
+        "172": 127,
+        "187": 169,
+        "188": 170
+      },
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "radd_mercenary": {
+      "status": "EXPERIMENTAL_STATIC_ONLY",
+      "frames": 18,
+      "nonhair_composited_rgb_checks": 7302,
+      "differences": 0,
+      "frame_objs": [
+        {
+          "animation": 30,
+          "frame": 0,
+          "original_objs": 5,
+          "split_objs": 8
+        },
+        {
+          "animation": 30,
+          "frame": 1,
+          "original_objs": 5,
+          "split_objs": 8
+        },
+        {
+          "animation": 30,
+          "frame": 2,
+          "original_objs": 5,
+          "split_objs": 8
+        },
+        {
+          "animation": 30,
+          "frame": 3,
+          "original_objs": 5,
+          "split_objs": 8
+        },
+        {
+          "animation": 30,
+          "frame": 4,
+          "original_objs": 7,
+          "split_objs": 10
+        },
+        {
+          "animation": 30,
+          "frame": 5,
+          "original_objs": 9,
+          "split_objs": 9
+        },
+        {
+          "animation": 30,
+          "frame": 6,
+          "original_objs": 11,
+          "split_objs": 11
+        },
+        {
+          "animation": 30,
+          "frame": 7,
+          "original_objs": 12,
+          "split_objs": 12
+        },
+        {
+          "animation": 30,
+          "frame": 8,
+          "original_objs": 8,
+          "split_objs": 8
+        },
+        {
+          "animation": 30,
+          "frame": 9,
+          "original_objs": 8,
+          "split_objs": 8
+        },
+        {
+          "animation": 30,
+          "frame": 10,
+          "original_objs": 14,
+          "split_objs": 14
+        },
+        {
+          "animation": 30,
+          "frame": 11,
+          "original_objs": 7,
+          "split_objs": 7
+        },
+        {
+          "animation": 30,
+          "frame": 12,
+          "original_objs": 9,
+          "split_objs": 9
+        },
+        {
+          "animation": 30,
+          "frame": 13,
+          "original_objs": 9,
+          "split_objs": 9
+        },
+        {
+          "animation": 30,
+          "frame": 14,
+          "original_objs": 7,
+          "split_objs": 7
+        },
+        {
+          "animation": 30,
+          "frame": 15,
+          "original_objs": 5,
+          "split_objs": 5
+        },
+        {
+          "animation": 31,
+          "frame": 0,
+          "original_objs": 5,
+          "split_objs": 8
+        },
+        {
+          "animation": 31,
+          "frame": 1,
+          "original_objs": 8,
+          "split_objs": 8
+        }
+      ],
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "castor_horseman": {
+      "nonhair_checks": 9322,
+      "nonhair_rgb_differences": 0,
+      "hair_indices": [
+        8,
+        9,
+        15,
+        72,
+        73,
+        79
+      ],
+      "graphics_changed": false
+    },
+    "minerva_dismount": {
+      "frames": 27,
+      "nonhair_opaque_checks": 9180,
+      "nonhair_rgb_differences": 0,
+      "hair_opaque_checks": 1120,
+      "transparent_checks": 9826,
+      "external_palette_objects": 83,
+      "palette_halves_checked": 2
+    },
+    "minerva_sample": {
+      "portrait": 30,
+      "xy": [
+        20,
+        8
+      ],
+      "index": 12,
+      "bgr555": "001F",
+      "method": "portrait hue; original shade lightness/saturation, visual approval pending"
+    }
+  },
+  "unchanged": "Mounted dragon, all paladin, all non-target routing delegates to v8. No chapter/unit roster changes.",
+  "limitations": [
+    "physical-only gate for added routing",
+    "visual approval pending; original and split-buffer static checks are not full emulator playthrough"
+  ],
+  "runtime": {
+    "emulator": "existing bsnes fixture harness",
+    "frames": 180,
+    "cases": [
+      {
+        "case": "new-19-12-0",
+        "drawing_class": 18,
+        "expected_change": true,
+        "pixel_differences": 5622,
+        "cgram_differing_bytes": 28
+      },
+      {
+        "case": "new-19-12-1",
+        "drawing_class": 18,
+        "expected_change": true,
+        "pixel_differences": 10100,
+        "cgram_differing_bytes": 28
+      },
+      {
+        "case": "new-1a-12-0",
+        "drawing_class": 18,
+        "expected_change": true,
+        "pixel_differences": 5622,
+        "cgram_differing_bytes": 28
+      },
+      {
+        "case": "new-1a-12-1",
+        "drawing_class": 18,
+        "expected_change": true,
+        "pixel_differences": 10100,
+        "cgram_differing_bytes": 28
+      },
+      {
+        "case": "new-1a-11-0",
+        "drawing_class": 17,
+        "expected_change": true,
+        "pixel_differences": 60,
+        "cgram_differing_bytes": 26
+      },
+      {
+        "case": "new-1a-11-1",
+        "drawing_class": 17,
+        "expected_change": true,
+        "pixel_differences": 2622,
+        "cgram_differing_bytes": 25
+      },
+      {
+        "case": "new-0c-0e-0",
+        "drawing_class": 14,
+        "expected_change": true,
+        "pixel_differences": 78,
+        "cgram_differing_bytes": 6
+      },
+      {
+        "case": "new-0c-0e-1",
+        "drawing_class": 14,
+        "expected_change": true,
+        "pixel_differences": 78,
+        "cgram_differing_bytes": 6
+      },
+      {
+        "case": "new-0c-0b-0",
+        "drawing_class": 11,
+        "expected_change": true,
+        "pixel_differences": 74,
+        "cgram_differing_bytes": 6
+      },
+      {
+        "case": "new-0c-0b-1",
+        "drawing_class": 11,
+        "expected_change": true,
+        "pixel_differences": 74,
+        "cgram_differing_bytes": 6
+      },
+      {
+        "case": "new-1e-06-0",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 8270,
+        "cgram_differing_bytes": 27
+      },
+      {
+        "case": "new-1e-06-1",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 2438,
+        "cgram_differing_bytes": 30
+      },
+      {
+        "case": "new-2f-06-0",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 8272,
+        "cgram_differing_bytes": 27
+      },
+      {
+        "case": "new-2f-06-1",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 2438,
+        "cgram_differing_bytes": 30
+      },
+      {
+        "case": "new-2a-06-0",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 8258,
+        "cgram_differing_bytes": 27
+      },
+      {
+        "case": "new-2a-06-1",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 2438,
+        "cgram_differing_bytes": 30
+      },
+      {
+        "case": "guard-1e-0a-ff",
+        "drawing_class": 47,
+        "expected_change": false,
+        "pixel_differences": 0,
+        "cgram_differing_bytes": 0
+      },
+      {
+        "case": "guard-2f-0a-ff",
+        "drawing_class": 47,
+        "expected_change": false,
+        "pixel_differences": 0,
+        "cgram_differing_bytes": 0
+      },
+      {
+        "case": "guard-1e-06-04",
+        "drawing_class": 6,
+        "expected_change": false,
+        "pixel_differences": 0,
+        "cgram_differing_bytes": 0
+      },
+      {
+        "case": "guard-04-05-04",
+        "drawing_class": 45,
+        "expected_change": false,
+        "pixel_differences": 0,
+        "cgram_differing_bytes": 0
+      },
+      {
+        "case": "guard-04-04-ff",
+        "drawing_class": 4,
+        "expected_change": false,
+        "pixel_differences": 0,
+        "cgram_differing_bytes": 0
+      },
+      {
+        "case": "guard-2f-06-09",
+        "drawing_class": 6,
+        "expected_change": true,
+        "pixel_differences": 8272,
+        "cgram_differing_bytes": 27
+      },
+      {
+        "case": "guard-1c-06-0a",
+        "drawing_class": 6,
+        "expected_change": false,
+        "pixel_differences": 0,
+        "cgram_differing_bytes": 0
+      }
+    ],
+    "interpretation": "All cases reached frame180. Six excluded cases have identical pixels/CGRAM to original. Changed cases include timing/UI differences; raw pixel count is not a hair-only proof. No full action sequence or natural promotion tested."
+  },
+  "tests": "48 tests passed with FE3_ROM set"
+}
