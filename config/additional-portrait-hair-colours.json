@@ -1,0 +1,312 @@
+{
+  "source_rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "method": "Manual spatial hair ROI and palette indices; outlines excluded; components <3 pixels excluded. Hardin only visible brown hair under turban per owner direction. Static preview only; final colour requires review.",
+  "characters": {
+    "130": {
+      "name": "サムトー",
+      "portrait_id": 130,
+      "main": 3343,
+      "shadow": 2252,
+      "highlight": 10707,
+      "pixels": 687,
+      "counts": [
+        {
+          "bgr555": "0D0F",
+          "rgb": [
+            123,
+            65,
+            24
+          ],
+          "pixels": 315
+        },
+        {
+          "bgr555": "08CC",
+          "rgb": [
+            98,
+            49,
+            16
+          ],
+          "pixels": 226
+        },
+        {
+          "bgr555": "0488",
+          "rgb": [
+            65,
+            32,
+            8
+          ],
+          "pixels": 146
+        }
+      ],
+      "mask_sha256": "59b755a2f63861517ed2709735b47b7d67225edf228d1d914e678eaafeb60a3f",
+      "status": "review_required"
+    },
+    "128": {
+      "name": "マリーシア",
+      "portrait_id": 128,
+      "main": 25236,
+      "shadow": 23122,
+      "highlight": 27383,
+      "pixels": 1260,
+      "counts": [
+        {
+          "bgr555": "6294",
+          "rgb": [
+            164,
+            164,
+            197
+          ],
+          "pixels": 612
+        },
+        {
+          "bgr555": "5A52",
+          "rgb": [
+            148,
+            148,
+            180
+          ],
+          "pixels": 310
+        },
+        {
+          "bgr555": "59EF",
+          "rgb": [
+            123,
+            123,
+            180
+          ],
+          "pixels": 197
+        },
+        {
+          "bgr555": "458C",
+          "rgb": [
+            98,
+            98,
+            139
+          ],
+          "pixels": 141
+        }
+      ],
+      "mask_sha256": "3973c59ac0d0b4d7d6b223efc76809311cb5861e1e5f05f1b9ddf78526daf0ce",
+      "status": "review_required"
+    },
+    "124": {
+      "name": "ユミナ",
+      "portrait_id": 124,
+      "main": 3871,
+      "shadow": 1624,
+      "highlight": 11103,
+      "pixels": 817,
+      "counts": [
+        {
+          "bgr555": "0F1F",
+          "rgb": [
+            255,
+            197,
+            24
+          ],
+          "pixels": 439
+        },
+        {
+          "bgr555": "0658",
+          "rgb": [
+            197,
+            148,
+            8
+          ],
+          "pixels": 219
+        },
+        {
+          "bgr555": "0191",
+          "rgb": [
+            139,
+            98,
+            0
+          ],
+          "pixels": 136
+        },
+        {
+          "bgr555": "1551",
+          "rgb": [
+            139,
+            82,
+            41
+          ],
+          "pixels": 23
+        }
+      ],
+      "mask_sha256": "30a99c7bb46667e21012dcac34bb64df88ae07d4daf97eaed166003c2bceb120",
+      "status": "review_required"
+    },
+    "97": {
+      "name": "ニーナ",
+      "portrait_id": 97,
+      "main": 3871,
+      "shadow": 1624,
+      "highlight": 11103,
+      "pixels": 657,
+      "counts": [
+        {
+          "bgr555": "0F1F",
+          "rgb": [
+            255,
+            197,
+            24
+          ],
+          "pixels": 249
+        },
+        {
+          "bgr555": "0658",
+          "rgb": [
+            197,
+            148,
+            8
+          ],
+          "pixels": 234
+        },
+        {
+          "bgr555": "0191",
+          "rgb": [
+            139,
+            98,
+            0
+          ],
+          "pixels": 135
+        },
+        {
+          "bgr555": "0885",
+          "rgb": [
+            41,
+            32,
+            16
+          ],
+          "pixels": 39
+        }
+      ],
+      "mask_sha256": "1a22cda5afdc36eb17835d41453ea19f2fc0fdadb419d60525027819a0f69415",
+      "status": "review_required"
+    },
+    "121": {
+      "name": "ウォレン",
+      "portrait_id": 121,
+      "main": 3871,
+      "shadow": 1624,
+      "highlight": 11103,
+      "pixels": 578,
+      "counts": [
+        {
+          "bgr555": "0F1F",
+          "rgb": [
+            255,
+            197,
+            24
+          ],
+          "pixels": 438
+        },
+        {
+          "bgr555": "0658",
+          "rgb": [
+            197,
+            148,
+            8
+          ],
+          "pixels": 87
+        },
+        {
+          "bgr555": "0191",
+          "rgb": [
+            139,
+            98,
+            0
+          ],
+          "pixels": 53
+        }
+      ],
+      "mask_sha256": "c52fe1a9c97d8b9c594576d9d5f4a53380fda071d768a30dc893042644a53ce1",
+      "status": "review_required"
+    },
+    "141": {
+      "name": "リンダ",
+      "portrait_id": 141,
+      "main": 7539,
+      "shadow": 4330,
+      "highlight": 9654,
+      "pixels": 729,
+      "counts": [
+        {
+          "bgr555": "1D73",
+          "rgb": [
+            156,
+            90,
+            57
+          ],
+          "pixels": 320
+        },
+        {
+          "bgr555": "25B6",
+          "rgb": [
+            180,
+            106,
+            74
+          ],
+          "pixels": 315
+        },
+        {
+          "bgr555": "10EA",
+          "rgb": [
+            82,
+            57,
+            32
+          ],
+          "pixels": 87
+        },
+        {
+          "bgr555": "323A",
+          "rgb": [
+            213,
+            139,
+            98
+          ],
+          "pixels": 7
+        }
+      ],
+      "mask_sha256": "7d538ac3da4d39c9bcce92d66cf7e359175a3eceb90f7b93cb29b06c83339378",
+      "status": "review_required"
+    },
+    "19": {
+      "name": "ハーディン",
+      "portrait_id": 19,
+      "main": 3343,
+      "shadow": 4295,
+      "highlight": 10707,
+      "pixels": 66,
+      "counts": [
+        {
+          "bgr555": "0D0F",
+          "rgb": [
+            123,
+            65,
+            24
+          ],
+          "pixels": 42
+        },
+        {
+          "bgr555": "10C7",
+          "rgb": [
+            57,
+            49,
+            32
+          ],
+          "pixels": 24
+        }
+      ],
+      "mask_sha256": "7a1523ff8fc42dff058375be46872d78e986200faaa3f05f08dcb91c36b70d77",
+      "status": "review_required"
+    }
+  },
+  "adoption": {
+    "date": "2026-11-13",
+    "owner_instruction": "これで実装して",
+    "status": "approved gallery colours; integrated in v11",
+    "original_method_note": "method describes pre-approval measurement; adoption supersedes its pending-review wording"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "base_sha256": "0544aa246bdeb05b4c72b6ed15018bd5fda13580e651c3edd6a9d998f0b65381",
+  "sha256": "631cffc56eadfc292c68bb9e37bf99c221a8141091d4bc6e4808e60a93dc6f24",
+  "changed_bytes": 4669,
+  "targets": [
+    {
+      "name_id": 112,
+      "portrait_id": 130,
+      "class_id": 17,
+      "palette": 94,
+      "origin": null,
+      "source_palette": 73,
+      "main": 3343,
+      "hair_word_indices": [
+        23,
+        24,
+        25,
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "name_id": 112,
+      "portrait_id": 130,
+      "class_id": 18,
+      "palette": 95,
+      "origin": null,
+      "source_palette": 75,
+      "main": 3343,
+      "hair_word_indices": [
+        26,
+        30,
+        90,
+        94
+      ]
+    },
+    {
+      "name_id": 110,
+      "portrait_id": 128,
+      "class_id": 22,
+      "palette": 96,
+      "origin": null,
+      "source_palette": 72,
+      "main": 25236,
+      "hair_word_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "name_id": 110,
+      "portrait_id": 128,
+      "class_id": 24,
+      "palette": 97,
+      "origin": null,
+      "source_palette": 77,
+      "main": 25236,
+      "hair_word_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "name_id": 105,
+      "portrait_id": 124,
+      "class_id": 22,
+      "palette": 98,
+      "origin": null,
+      "source_palette": 72,
+      "main": 3871,
+      "hair_word_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "name_id": 105,
+      "portrait_id": 124,
+      "class_id": 24,
+      "palette": 99,
+      "origin": null,
+      "source_palette": 77,
+      "main": 3871,
+      "hair_word_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "name_id": 134,
+      "portrait_id": 97,
+      "class_id": 24,
+      "palette": 100,
+      "origin": null,
+      "source_palette": 77,
+      "main": 3871,
+      "hair_word_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "name_id": 31,
+      "portrait_id": 141,
+      "class_id": 24,
+      "palette": 101,
+      "origin": null,
+      "source_palette": 77,
+      "main": 7539,
+      "hair_word_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "name_id": 101,
+      "portrait_id": 121,
+      "class_id": 11,
+      "palette": 102,
+      "origin": null,
+      "source_palette": 81,
+      "main": 3871,
+      "hair_word_indices": [
+        4,
+        9,
+        10,
+        68,
+        73,
+        74
+      ]
+    },
+    {
+      "name_id": 101,
+      "portrait_id": 121,
+      "class_id": 14,
+      "palette": 103,
+      "origin": null,
+      "source_palette": 83,
+      "main": 3871,
+      "hair_word_indices": [
+        8,
+        9,
+        15,
+        72,
+        73,
+        79
+      ]
+    },
+    {
+      "name_id": 19,
+      "portrait_id": 19,
+      "class_id": 5,
+      "palette": 104,
+      "origin": 3,
+      "source_palette": 86,
+      "main": 3343,
+      "hair_word_indices": [
+        8,
+        9,
+        72,
+        73
+      ]
+    }
+  ],
+  "old_palettes_and_assets_unchanged": true,
+  "normal_roster_unchanged": true,
+  "limitations": [
+    "physical-only mercenary/hero/hunter gates",
+    "static verification is not full game validation",
+    "Linde portrait141 colours used for common name31 in both parts; mage unchanged"
+  ],
+  "verification": {
+    "unit_tests": 57,
+    "unit_tests_status": "PASS including original/v9/v10 ROM dependent cases",
+    "approved_gallery_target_cells": 12,
+    "approved_gallery_pixel_differences": 0,
+    "source_palette_nonhair_word_differences": 0,
+    "existing_mod_region_300000_3dffff_byte_differences": 0,
+    "chapter_unit_record_byte_differences": 0,
+    "runtime": {
+      "details": "additional-portrait-v11-runtime.json",
+      "conditions": 65,
+      "frames_per_rom_per_condition": 180,
+      "new_targets_visible_and_correct_display_class": 24,
+      "existing_exclusion_fallback_conditions_identical": 41,
+      "comparison_base": "v10",
+      "not_a_full_playthrough": true
+    },
+    "portrait_masks_reproducing_exact_histograms": 7
+  }
+}

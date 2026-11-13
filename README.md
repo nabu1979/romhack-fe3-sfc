@@ -20,7 +20,9 @@ SFC『ファイアーエムブレム 紋章の謎』の原作のゲーム内容�
 - [傭兵の分離調査と制約の履歴](docs/mercenary-hair-separation.md)
 - [採用対象の統合開発ビルド](docs/integrated-development-build.md)
 
-**現在の状態:** 対象者・兵種は[現在の採用対象一覧](docs/target-roster.md)。2026-11-13に本人が顔の髪領域の最多色による比較見本を確定。全17人の色を[確定色v10](docs/confirmed-portrait-v10.md)へ統一し、従来の個別色指定を撤回した。対象判定はv9から変更せず、カチュア、騎乗ドラゴン、騎乗ソシアル、全パラディンは原版固定。髪以外の色・コード・graphics・配置の変更はない。自然進行・全行動の通し検証は未完了であり、魔法等で原版fallbackする既存制約は残る。ROM本体はGitHubへ保存しない。
+**現在の状態:** 対象者・兵種は[現在の採用対象一覧](docs/target-roster.md)。本人承認の顔髪最多色による17名のv10を保持し、[追加7名のv11](docs/additional-portrait-v11.md)を統合した（合計24名）。髪以外のpalette entry、既存graphics/animationと人物配置は維持。追加対象判定とpaletteを実装し、パラディン全除外、カチュア除外、騎乗ドラゴン/ソシアル除外は維持する。自然進行・全行動の通し検証は未完了であり、魔法等で原版fallbackする既存制約は残る。ROM本体はGitHubへ保存しない。
 
 - [v9追加対象・限定検証](docs/reviewed-scope-v9.md)
 - [確定した顔最多色とv10検証](docs/confirmed-portrait-v10.md)
+
+- [追加7名の承認色とv11検証](docs/additional-portrait-v11.md)
