@@ -1,0 +1,451 @@
+{
+  "candidate_sha256": "b2c557dbe060fd333357df905dcbce08eebfbc16ac495a8cb667b3c522c78d6b",
+  "emulator": "bsnes 78474e5d39f58872dc21aca18cf9eb583b147fe7",
+  "map_cases": [
+    {
+      "case": "lr_menu_R_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_A_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_enemy_wrap",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_Start_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_all_enemies_dead",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_up_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_ally_wrap",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_menu_L_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_ally_forward",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_ally_reverse",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_ally_backwrap",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_idle_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_enemy_reverse",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_Y_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_Select_lr",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_enemy_forward",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_all_acted",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "lr_enemy_backwrap",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_ally",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 5,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_enemy",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 3,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_acted",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 5,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_empty",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_base-A",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_base-X",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 5,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_base-Y",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "b_base-no_input",
+      "exit": 0,
+      "equal": {
+        ".vram": true,
+        ".cgram": true,
+        ".ppm": true
+      },
+      "wram_diff_count": 0,
+      "wram_nonstack_diff": [],
+      "pass": true
+    }
+  ],
+  "audio_cases": [
+    {
+      "case": "idle",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "A",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "Y",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "X",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "L",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "Bclose",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    },
+    {
+      "case": "LRB",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": [],
+      "pass": true
+    }
+  ],
+  "enemy_battle_cases": [
+    {
+      "case": "none",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true,
+        ".wram": true
+      },
+      "pass": true
+    },
+    {
+      "case": "held",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true,
+        ".wram": true
+      },
+      "pass": true
+    }
+  ],
+  "unit_tests": {
+    "run": 77,
+    "skipped": 11,
+    "failures": 0,
+    "errors": 0
+  },
+  "scope": "Limited Book 1 Chapter 1 natural states plus explicit WRAM fixtures; not all chapters or hardware.",
+  "player_battle_cases": [
+    {
+      "case": "A",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": []
+    },
+    {
+      "case": "Y",
+      "equal": {
+        ".pcm": true,
+        ".ppm": true,
+        ".vram": true,
+        ".cgram": true
+      },
+      "wram_nonstack_diff": []
+    }
+  ],
+  "player_battle_limit": "1264 frames after weapon menu; A route still in battle at end, Y route returned to map."
+}

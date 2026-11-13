@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-13",
+  "candidate_sha256": "7f2819557a267d139bfda0e5d662122af2f6e5b898c591c54978194565d9bd82",
+  "base_sha256": "2db24a5e08bc935ce930a414971f3f631b2e4b695df97b2095580fffbc61dbf6",
+  "emulator": "bsnes 78474e5d39f58872dc21aca18cf9eb583b147fe7, O0, fast hacks disabled, real IPL",
+  "scenario": "Book 1 chapter 1, second enemy phase, pirate slot40 attacks Draug slot3; natural input only to state",
+  "comparisons": {
+    "normal-base vs normal-new": {
+      "frames": 1200,
+      "ppm": {
+        "equal": true,
+        "bytes_left": 737295,
+        "bytes_right": 737295,
+        "differing_bytes": 0
+      },
+      "vram": {
+        "equal": true,
+        "bytes_left": 65536,
+        "bytes_right": 65536,
+        "differing_bytes": 0
+      },
+      "cgram": {
+        "equal": true,
+        "bytes_left": 512,
+        "bytes_right": 512,
+        "differing_bytes": 0
+      },
+      "wram": {
+        "equal": true,
+        "bytes_left": 131072,
+        "bytes_right": 131072,
+        "differing_bytes": 0,
+        "offsets": []
+      },
+      "pcm": {
+        "equal": true,
+        "bytes_left": 15333072,
+        "bytes_right": 15333072,
+        "differing_bytes": 0
+      }
+    },
+    "held-new vs held-native-off2": {
+      "frames": 1200,
+      "ppm": {
+        "equal": true,
+        "bytes_left": 737295,
+        "bytes_right": 737295,
+        "differing_bytes": 0
+      },
+      "vram": {
+        "equal": true,
+        "bytes_left": 65536,
+        "bytes_right": 65536,
+        "differing_bytes": 0
+      },
+      "cgram": {
+        "equal": true,
+        "bytes_left": 512,
+        "bytes_right": 512,
+        "differing_bytes": 0
+      },
+      "wram": {
+        "equal": false,
+        "bytes_left": 131072,
+        "bytes_right": 131072,
+        "differing_bytes": 23,
+        "offsets": [
+          "0x1fae",
+          "0x14412",
+          "0x14442",
+          "0x14462",
+          "0x14482",
+          "0x144a2",
+          "0x144c2",
+          "0x144e2",
+          "0x14502",
+          "0x14842",
+          "0x14862",
+          "0x14882",
+          "0x148a2",
+          "0x148c2",
+          "0x148e2",
+          "0x14902",
+          "0x14922",
+          "0x14942",
+          "0x14962",
+          "0x14982",
+          "0x149a2",
+          "0x149c2",
+          "0x149e2"
+        ]
+      },
+      "pcm": {
+        "equal": true,
+        "bytes_left": 15333072,
+        "bytes_right": 15333072,
+        "differing_bytes": 0
+      }
+    }
+  },
+  "modes": [
+    {
+      "setting": 0,
+      "held_Y": false,
+      "result_mode": 0,
+      "persisted_option_bits": 0
+    },
+    {
+      "setting": 0,
+      "held_Y": true,
+      "result_mode": 0,
+      "persisted_option_bits": 0
+    },
+    {
+      "setting": 1,
+      "held_Y": false,
+      "result_mode": 1,
+      "persisted_option_bits": 2
+    },
+    {
+      "setting": 1,
+      "held_Y": true,
+      "result_mode": 0,
+      "persisted_option_bits": 2
+    },
+    {
+      "setting": 2,
+      "held_Y": false,
+      "result_mode": 2,
+      "persisted_option_bits": 4
+    },
+    {
+      "setting": 2,
+      "held_Y": true,
+      "result_mode": 0,
+      "persisted_option_bits": 4
+    }
+  ],
+  "boundaries": [
+    {
+      "input": "held60",
+      "frames": 60,
+      "mode": 0
+    },
+    {
+      "input": "none60",
+      "frames": 60,
+      "mode": 2
+    },
+    {
+      "input": "early-release",
+      "frames": 60,
+      "mode": 2
+    },
+    {
+      "input": "late-press",
+      "frames": 60,
+      "mode": 2
+    }
+  ],
+  "limitations": [
+    "No physical hardware or listening assessment",
+    "Not all chapters/weapons/events tested",
+    "The native forced-animation exceptions remain; all exception encounters not runtime-covered",
+    "Next separate enemy encounter after release not exercised organically",
+    "Native OFF reference is a declared option-bit-only WRAM fixture",
+    "Replay wrapper syntax checked; individual matrix commands executed"
+  ]
+}
