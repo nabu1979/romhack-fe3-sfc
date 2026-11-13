@@ -1,0 +1,16 @@
+{
+  "fixture": "First-book chapter1, Caeda EXP 99 and Capricorn injected before battle confirmation (not natural acquisition)",
+  "battle": "Caeda attacks/kills thief; native EXP gain40 and level1->2",
+  "frames_after_fixture": 1926,
+  "base_unit_hex": "01090210112709000805070d08060a0709161400ff000101ff00ff00ff000000",
+  "fixed_unit_hex": "01090210112720000805070d08060a0809161400ff000101ff00ff00ff000000",
+  "base_weapon_level": 7,
+  "fixed_weapon_level": 8,
+  "base_level": 2,
+  "fixed_level": 2,
+  "native_growth_routine_checks": 32,
+  "fixture_offsets_hex": "14455 63\n14c48 79\n14c4c 01\n14405 63\n14428 79\n1442c 01\n",
+  "full_audio_equality_for_capricorn_not_claimed": "extra successful stat growth adds native display/sound duration",
+  "additional_frames_to_map": 500,
+  "final_map_ppm_sha256": "6c6ed3b5f91740aabf5a676c096de1ece24b53fe6395aad7ebbdb9d0334299d2"
+}

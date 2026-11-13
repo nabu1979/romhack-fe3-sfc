@@ -39,3 +39,8 @@ Yの3設定はnative OFFと音声PCMまで一致。AのON2設定は画面/ゲー
 本人指示に基づき、[L/Rによる未行動味方・Start+L/Rによる敵の巡回](docs/lr-unit-cycle.md)、[Bによる読み取り専用の移動範囲確認](docs/b-range-preview.md)、[敵攻撃確定時のY保持による一戦の演出OFF](docs/enemy-y-battle-skip.md)を追加した。既存Y順送りと自軍Y戦闘スキップは維持し、操作は適用状態を限定する。B確認はA/Bで閉じ、移動や行動消費はしない。既存機能と衝突する変更を採用しない方針で検証した。原作強制演出例外は維持する。
 
 統合ビルダーは `tools/add_map_controls.py`。[統合検証と限界](docs/map-controls-integration.md)を参照。自然プレイの全章や実機を検証済みとはしていない。音声を変えた処理高速化の試作は含まない。
+
+
+## 星のカプコーン成長率補正修正
+
+`tools/fix_capricorn_growth.py` で配布済み v11 MapControls/EnemyY 統合版に最小修正を適用できる。所持品IDの上限判定を1byte修正し、既存のカプコーン補正表を有効化する。実ROMをbsnes CPUコアで修正前後各8,352ケース検証。起動から通常戦闘の5,982frameでは音PCM・画面・メモリが修正前後で完全一致。経験値・所持品fixtureを用いたゲーム内レベルアップとマップ復帰も確認。[原因・ビルド手順・検証範囲](docs/capricorn-growth-fix.md)を参照。

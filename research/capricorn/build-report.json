@@ -1,0 +1,11 @@
+{
+  "base_sha256": "b2c557dbe060fd333357df905dcbce08eebfbc16ac495a8cb667b3c522c78d6b",
+  "sha256": "21b6072d464d6d82eff471f04a5ffd22bf5d88777a7b6ba9aa369d8794698bd1",
+  "changed_offsets": [
+    "0x7fdc",
+    "0x7fde",
+    "0x1bd89"
+  ],
+  "fix": "CMP #$0079 -> CMP #$007A at CPU $03:BD88; operand PC 0x1BD89",
+  "checksum": "0xd34"
+}

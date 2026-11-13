@@ -1,0 +1,16 @@
+{
+  "algorithms.cpp": "ef53fce769788cf3b11d8e6b841951a14665d3617c16adc4269b47df339ddfec",
+  "disassembler.cpp": "db11bedff7edc1617c4ff9ce66b1ecb0993f932db64f1a9d2aaa9a0047bc568e",
+  "instruction.cpp": "85347645e455e01c46e91d0156620a04249d89351a970d8c0a6b60f0f17cd112",
+  "instruction.hpp": "abbfa5d9a717fe445ea6bead8bbc8158bbe818ff2f2165a533b485c31d00ff1f",
+  "instructions-modify.cpp": "8847634aa5b8ce85b177bab822d2d686e1b95d5f45c16cc2321d864b4c85e1fc",
+  "instructions-other.cpp": "ec5cdc58cbe241a1a096120610b36f9701cedbc1a2244a97fe6a8ba1662cab16",
+  "instructions-pc.cpp": "aa222d8229d24b4f8ae033b3b23120831c6615c6a700c6f5602383605c3b0796",
+  "instructions-read.cpp": "d55b3a9d986c6740c0954cf18efe35317548560a8f09e9d7f5b2717e25fea6b5",
+  "instructions-write.cpp": "31e897c2ecc09d8c03252c6fb2f5f867a54baa50759c8789266b06832b71cbdc",
+  "memory.cpp": "6b0e91e88d8cecb9f4d0605358e71ec5c224064e95a1f3c67aaad03cb2fc7549",
+  "registers.hpp": "0c85e8b4cdd4bbf0bfb876c85dd11f3b1f0c74159dc607f9c1a8f3c25878ac02",
+  "serialization.cpp": "1894efab8b03260ed19a008dd0129390dd813202c3b92f8458101aa7afef870f",
+  "wdc65816.cpp": "e13db25f1fbc76d459a6f581baed0f1018fd076a62b482dae5f13502b7a238dd",
+  "wdc65816.hpp": "f510783d073bdfd231cf6d7d91da3814a61be0fc30805c2e08238e014d6bfa7f"
+}

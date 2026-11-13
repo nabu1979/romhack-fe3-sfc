@@ -1,0 +1,36 @@
+{
+  "frames": 5982,
+  "scenario": "existing boot-to-caeda-battle.input; no Capricorn equipped",
+  "comparisons": {
+    "ppm": {
+      "equal": true,
+      "bytes": 737295,
+      "sha256": "3cdf15bbaa327d1fe697c05b4fd195d3df1734977679b616224539939d91bed2"
+    },
+    "pcm": {
+      "equal": true,
+      "bytes": 76442832,
+      "sha256": "27c46ba99b745cab71ab2c65de04df862d92ed83139863e28be17ea1afc01b35"
+    },
+    "wram": {
+      "equal": true,
+      "bytes": 131072,
+      "sha256": "08d31218128d7a4144d387be3186051180d6103fde358513ca9a1319ec03bd76"
+    },
+    "vram": {
+      "equal": true,
+      "bytes": 65536,
+      "sha256": "535923c188efe26bd23ce6a467dde52867c0254e6780e4f7765e270963aeee19"
+    },
+    "cgram": {
+      "equal": true,
+      "bytes": 512,
+      "sha256": "a40885011b7565294fbeb9962b59fd753039eeba5d63799cb2e6c47a2b40f35b"
+    },
+    "trace": {
+      "equal": true,
+      "bytes": 131563,
+      "sha256": "9d7135bce0322438eaaf14315e7b787b085710d4ecf1d148ef3d930684a1b15d"
+    }
+  }
+}

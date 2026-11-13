@@ -1,0 +1,32 @@
+{
+  "test": "bsnes WDC65816 actual ROM routine at $03:BD75; synthetic four-slot inventory",
+  "cases_per_rom": 8352,
+  "old_bug_reproduced": true,
+  "fixed_expected_modifiers_pass": true,
+  "non_capricorn_exact_result_cycles_registers_match": 8160,
+  "x_y_status_stack_preserved": true,
+  "writes_outside_stack_direct_page": false,
+  "base_sha256": "b2c557dbe060fd333357df905dcbce08eebfbc16ac495a8cb667b3c522c78d6b",
+  "fixed_sha256": "21b6072d464d6d82eff471f04a5ffd22bf5d88777a7b6ba9aa369d8794698bd1",
+  "capricorn_modifier_order": [
+    "strength",
+    "defense",
+    "skill",
+    "speed",
+    "luck",
+    "resistance",
+    "HP",
+    "weapon_level"
+  ],
+  "capricorn_modifiers": [
+    0,
+    10,
+    -10,
+    -10,
+    0,
+    0,
+    20,
+    30
+  ],
+  "limits": "CPU-routine test, not a full-game level-up, audiovisual, or controller regression."
+}
