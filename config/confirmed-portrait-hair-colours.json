@@ -1,0 +1,892 @@
+{
+  "source_rom_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "method": "Manually traced spatial ROI + visually identified hair palette indices. Black outline excluded. Isolated components <3 pixels omitted conservatively. Equal RGB/BGR555 colours merged before counting. Existing personal colour requests not used. Preview only, no ROM modifications.",
+  "characters": {
+    "13": {
+      "name": "オグマ",
+      "portrait_id": 13,
+      "mask_sha256": "9c5d0b5d18ecc8dc09a31967e4627f7526551d8fe768eb4647cb93a5be9b9c06",
+      "pixels": 576,
+      "counts": [
+        {
+          "bgr555": "0F1F",
+          "rgb": [
+            255,
+            197,
+            24
+          ],
+          "pixels": 191
+        },
+        {
+          "bgr555": "0658",
+          "rgb": [
+            197,
+            148,
+            8
+          ],
+          "pixels": 162
+        },
+        {
+          "bgr555": "1551",
+          "rgb": [
+            139,
+            82,
+            41
+          ],
+          "pixels": 120
+        },
+        {
+          "bgr555": "00EC",
+          "rgb": [
+            98,
+            57,
+            0
+          ],
+          "pixels": 60
+        },
+        {
+          "bgr555": "08C7",
+          "rgb": [
+            57,
+            49,
+            16
+          ],
+          "pixels": 41
+        },
+        {
+          "bgr555": "1D6B",
+          "rgb": [
+            90,
+            90,
+            57
+          ],
+          "pixels": 2
+        }
+      ],
+      "main": 3871,
+      "shadow": 1624,
+      "highlight": 11103,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 29
+    },
+    "18": {
+      "name": "ナバール",
+      "portrait_id": 18,
+      "mask_sha256": "30178b76827a6334f9def26cfb09c27e98bb9cb3f38b85c0bf265f4437d22fa7",
+      "pixels": 693,
+      "counts": [
+        {
+          "bgr555": "08CC",
+          "rgb": [
+            98,
+            49,
+            16
+          ],
+          "pixels": 385
+        },
+        {
+          "bgr555": "0488",
+          "rgb": [
+            65,
+            32,
+            8
+          ],
+          "pixels": 160
+        },
+        {
+          "bgr555": "04AA",
+          "rgb": [
+            82,
+            41,
+            8
+          ],
+          "pixels": 148
+        }
+      ],
+      "main": 2252,
+      "shadow": 1160,
+      "highlight": 9617,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 225
+    },
+    "25": {
+      "name": "シーザ",
+      "portrait_id": 25,
+      "mask_sha256": "ee36b72a9c91c49c791c396cad9e2843cc86d760fe420a2243071ef79178c768",
+      "pixels": 719,
+      "counts": [
+        {
+          "bgr555": "0DF4",
+          "rgb": [
+            164,
+            123,
+            24
+          ],
+          "pixels": 404
+        },
+        {
+          "bgr555": "0191",
+          "rgb": [
+            139,
+            98,
+            0
+          ],
+          "pixels": 132
+        },
+        {
+          "bgr555": "012E",
+          "rgb": [
+            115,
+            74,
+            0
+          ],
+          "pixels": 83
+        },
+        {
+          "bgr555": "00CB",
+          "rgb": [
+            90,
+            49,
+            0
+          ],
+          "pixels": 58
+        },
+        {
+          "bgr555": "0CA6",
+          "rgb": [
+            49,
+            41,
+            24
+          ],
+          "pixels": 28
+        },
+        {
+          "bgr555": "150D",
+          "rgb": [
+            106,
+            65,
+            41
+          ],
+          "pixels": 14
+        }
+      ],
+      "main": 3572,
+      "shadow": 401,
+      "highlight": 10871,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 272
+    },
+    "26": {
+      "name": "ラディ",
+      "portrait_id": 26,
+      "mask_sha256": "6e5918d33c4adae1cf5a09035d923a6be37f6561e6785a1842d183a61a316cc4",
+      "pixels": 786,
+      "counts": [
+        {
+          "bgr555": "0879",
+          "rgb": [
+            205,
+            24,
+            16
+          ],
+          "pixels": 526
+        },
+        {
+          "bgr555": "0033",
+          "rgb": [
+            156,
+            8,
+            0
+          ],
+          "pixels": 118
+        },
+        {
+          "bgr555": "040E",
+          "rgb": [
+            115,
+            0,
+            8
+          ],
+          "pixels": 92
+        },
+        {
+          "bgr555": "0087",
+          "rgb": [
+            57,
+            32,
+            0
+          ],
+          "pixels": 50
+        }
+      ],
+      "main": 2169,
+      "shadow": 51,
+      "highlight": 9562,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 408
+    },
+    "38": {
+      "name": "サムソン",
+      "portrait_id": 38,
+      "mask_sha256": "283dbe30b2278c0231070501fecf3142456e982b6f110ccf99358494e8fae454",
+      "pixels": 567,
+      "counts": [
+        {
+          "bgr555": "6DA6",
+          "rgb": [
+            49,
+            106,
+            222
+          ],
+          "pixels": 302
+        },
+        {
+          "bgr555": "5565",
+          "rgb": [
+            41,
+            90,
+            172
+          ],
+          "pixels": 104
+        },
+        {
+          "bgr555": "4904",
+          "rgb": [
+            32,
+            65,
+            148
+          ],
+          "pixels": 95
+        },
+        {
+          "bgr555": "3CC2",
+          "rgb": [
+            16,
+            49,
+            123
+          ],
+          "pixels": 66
+        }
+      ],
+      "main": 28070,
+      "shadow": 21861,
+      "highlight": 29260,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 198
+    },
+    "47": {
+      "name": "パオラ",
+      "portrait_id": 47,
+      "mask_sha256": "e835eb8b9153ebd45a3741753a96b0558cf0db9faa33fff8c905ea6d7a56a218",
+      "pixels": 854,
+      "counts": [
+        {
+          "bgr555": "0A84",
+          "rgb": [
+            32,
+            164,
+            16
+          ],
+          "pixels": 670
+        },
+        {
+          "bgr555": "0603",
+          "rgb": [
+            24,
+            131,
+            8
+          ],
+          "pixels": 184
+        }
+      ],
+      "main": 2692,
+      "shadow": 1539,
+      "highlight": 9963,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 486
+    },
+    "42": {
+      "name": "エスト",
+      "portrait_id": 42,
+      "mask_sha256": "f7ea58fecad3e1a51f106d3f616ab1184ffd0bfa3d8182ac8b8264ddf6ba304b",
+      "pixels": 713,
+      "counts": [
+        {
+          "bgr555": "4DBA",
+          "rgb": [
+            213,
+            106,
+            156
+          ],
+          "pixels": 417
+        },
+        {
+          "bgr555": "3936",
+          "rgb": [
+            180,
+            74,
+            115
+          ],
+          "pixels": 124
+        },
+        {
+          "bgr555": "2491",
+          "rgb": [
+            139,
+            32,
+            74
+          ],
+          "pixels": 89
+        },
+        {
+          "bgr555": "184C",
+          "rgb": [
+            98,
+            16,
+            49
+          ],
+          "pixels": 80
+        },
+        {
+          "bgr555": "25B6",
+          "rgb": [
+            180,
+            106,
+            74
+          ],
+          "pixels": 2
+        },
+        {
+          "bgr555": "00EC",
+          "rgb": [
+            98,
+            57,
+            0
+          ],
+          "pixels": 1
+        }
+      ],
+      "main": 19898,
+      "shadow": 14646,
+      "highlight": 23131,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 293
+    },
+    "30": {
+      "name": "ミネルバ",
+      "portrait_id": 30,
+      "mask_sha256": "00501a74dc44888bd0fc3448dac6454dd05c14927bec667c05d08140b790491f",
+      "pixels": 848,
+      "counts": [
+        {
+          "bgr555": "001F",
+          "rgb": [
+            255,
+            0,
+            0
+          ],
+          "pixels": 494
+        },
+        {
+          "bgr555": "0879",
+          "rgb": [
+            205,
+            24,
+            16
+          ],
+          "pixels": 186
+        },
+        {
+          "bgr555": "040E",
+          "rgb": [
+            115,
+            0,
+            8
+          ],
+          "pixels": 105
+        },
+        {
+          "bgr555": "0033",
+          "rgb": [
+            156,
+            8,
+            0
+          ],
+          "pixels": 63
+        }
+      ],
+      "main": 31,
+      "shadow": 1038,
+      "highlight": 2169,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "most frequent lighter hair colour",
+      "mode_margin": 308
+    },
+    "50": {
+      "name": "エリス",
+      "portrait_id": 50,
+      "mask_sha256": "0387bdf8d3d44b129321ac761ba58cb41d9ad2a5465b1323830a0f73a76ded90",
+      "pixels": 925,
+      "counts": [
+        {
+          "bgr555": "6DA6",
+          "rgb": [
+            49,
+            106,
+            222
+          ],
+          "pixels": 656
+        },
+        {
+          "bgr555": "5565",
+          "rgb": [
+            41,
+            90,
+            172
+          ],
+          "pixels": 172
+        },
+        {
+          "bgr555": "4904",
+          "rgb": [
+            32,
+            65,
+            148
+          ],
+          "pixels": 91
+        },
+        {
+          "bgr555": "150D",
+          "rgb": [
+            106,
+            65,
+            41
+          ],
+          "pixels": 6
+        }
+      ],
+      "main": 28070,
+      "shadow": 21861,
+      "highlight": 29260,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 484
+    },
+    "12": {
+      "name": "カシム",
+      "portrait_id": 12,
+      "mask_sha256": "b8b738f87a90cced490b72ebdf3b09b6ee03f12d3b162d0d334ae47dc37b45e5",
+      "pixels": 428,
+      "counts": [
+        {
+          "bgr555": "6DA6",
+          "rgb": [
+            49,
+            106,
+            222
+          ],
+          "pixels": 316
+        },
+        {
+          "bgr555": "5565",
+          "rgb": [
+            41,
+            90,
+            172
+          ],
+          "pixels": 112
+        }
+      ],
+      "main": 28070,
+      "shadow": 21861,
+      "highlight": 29260,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 204
+    },
+    "20": {
+      "name": "ウルフ",
+      "portrait_id": 20,
+      "mask_sha256": "4f5f56e4769400aed8d3a739cc349536abbe8c4bfa71b8f455e0a14852e603f8",
+      "pixels": 563,
+      "counts": [
+        {
+          "bgr555": "6519",
+          "rgb": [
+            205,
+            65,
+            205
+          ],
+          "pixels": 268
+        },
+        {
+          "bgr555": "58B6",
+          "rgb": [
+            180,
+            41,
+            180
+          ],
+          "pixels": 199
+        },
+        {
+          "bgr555": "388E",
+          "rgb": [
+            115,
+            32,
+            115
+          ],
+          "pixels": 84
+        },
+        {
+          "bgr555": "150D",
+          "rgb": [
+            106,
+            65,
+            41
+          ],
+          "pixels": 12
+        }
+      ],
+      "main": 25881,
+      "shadow": 22710,
+      "highlight": 27098,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 69
+    },
+    "32": {
+      "name": "ジョルジュ",
+      "portrait_id": 32,
+      "mask_sha256": "b108c6fb20216884f0e6b998a232e671a9e9dfd313753ff526e0be175b07855a",
+      "pixels": 544,
+      "counts": [
+        {
+          "bgr555": "0F1F",
+          "rgb": [
+            255,
+            197,
+            24
+          ],
+          "pixels": 287
+        },
+        {
+          "bgr555": "0A5B",
+          "rgb": [
+            222,
+            148,
+            16
+          ],
+          "pixels": 150
+        },
+        {
+          "bgr555": "00EC",
+          "rgb": [
+            98,
+            57,
+            0
+          ],
+          "pixels": 70
+        },
+        {
+          "bgr555": "08C7",
+          "rgb": [
+            57,
+            49,
+            16
+          ],
+          "pixels": 37
+        }
+      ],
+      "main": 3871,
+      "shadow": 2651,
+      "highlight": 11103,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 137
+    },
+    "4": {
+      "name": "アベル",
+      "portrait_id": 4,
+      "mask_sha256": "60e68e1becc36da975d95cdaf6783753b4ce573918e7e4259f6fa65845911a1a",
+      "pixels": 587,
+      "counts": [
+        {
+          "bgr555": "19A8",
+          "rgb": [
+            65,
+            106,
+            49
+          ],
+          "pixels": 237
+        },
+        {
+          "bgr555": "1967",
+          "rgb": [
+            57,
+            90,
+            49
+          ],
+          "pixels": 137
+        },
+        {
+          "bgr555": "0CC3",
+          "rgb": [
+            24,
+            49,
+            24
+          ],
+          "pixels": 110
+        },
+        {
+          "bgr555": "1505",
+          "rgb": [
+            41,
+            65,
+            41
+          ],
+          "pixels": 91
+        },
+        {
+          "bgr555": "14E8",
+          "rgb": [
+            65,
+            57,
+            41
+          ],
+          "pixels": 12
+        }
+      ],
+      "main": 6568,
+      "shadow": 6503,
+      "highlight": 12878,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 100
+    },
+    "22": {
+      "name": "ロシェ",
+      "portrait_id": 22,
+      "mask_sha256": "0e175c128d553504fabf96bcd96ccb08bf4f0af96555a19729fa03805447b7a9",
+      "pixels": 677,
+      "counts": [
+        {
+          "bgr555": "6519",
+          "rgb": [
+            205,
+            65,
+            205
+          ],
+          "pixels": 414
+        },
+        {
+          "bgr555": "58B5",
+          "rgb": [
+            172,
+            41,
+            180
+          ],
+          "pixels": 158
+        },
+        {
+          "bgr555": "504C",
+          "rgb": [
+            98,
+            16,
+            164
+          ],
+          "pixels": 54
+        },
+        {
+          "bgr555": "2068",
+          "rgb": [
+            65,
+            24,
+            65
+          ],
+          "pixels": 37
+        },
+        {
+          "bgr555": "192E",
+          "rgb": [
+            115,
+            74,
+            49
+          ],
+          "pixels": 9
+        },
+        {
+          "bgr555": "10C7",
+          "rgb": [
+            57,
+            49,
+            32
+          ],
+          "pixels": 5
+        }
+      ],
+      "main": 25881,
+      "shadow": 22709,
+      "highlight": 27098,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 256
+    },
+    "118": {
+      "name": "ルーク",
+      "portrait_id": 118,
+      "mask_sha256": "ed314b1cca056f278933cda6ef715fd4ceccd95f21a6e4b83bfff4788cbe8e78",
+      "pixels": 448,
+      "counts": [
+        {
+          "bgr555": "0AA4",
+          "rgb": [
+            32,
+            172,
+            16
+          ],
+          "pixels": 202
+        },
+        {
+          "bgr555": "0603",
+          "rgb": [
+            24,
+            131,
+            8
+          ],
+          "pixels": 155
+        },
+        {
+          "bgr555": "0181",
+          "rgb": [
+            8,
+            98,
+            0
+          ],
+          "pixels": 91
+        }
+      ],
+      "main": 2724,
+      "shadow": 1539,
+      "highlight": 9995,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 47
+    },
+    "119": {
+      "name": "ロディ",
+      "portrait_id": 119,
+      "mask_sha256": "5ea3a66108c64e4d68e6e6fa5623190a0f3cc7c2bcde2323d6fe032d666b8911",
+      "pixels": 899,
+      "counts": [
+        {
+          "bgr555": "0CF0",
+          "rgb": [
+            131,
+            57,
+            24
+          ],
+          "pixels": 699
+        },
+        {
+          "bgr555": "0CCD",
+          "rgb": [
+            106,
+            49,
+            24
+          ],
+          "pixels": 142
+        },
+        {
+          "bgr555": "08A9",
+          "rgb": [
+            74,
+            41,
+            16
+          ],
+          "pixels": 58
+        }
+      ],
+      "main": 3312,
+      "shadow": 3277,
+      "highlight": 10676,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "main RGB 25% toward white",
+      "mode_margin": 557
+    },
+    "117": {
+      "name": "セシル",
+      "portrait_id": 117,
+      "mask_sha256": "4f718ec1bbf273f2cf9e661f895ecbfb381727647e65c672442400eec49d7790",
+      "pixels": 531,
+      "counts": [
+        {
+          "bgr555": "6518",
+          "rgb": [
+            197,
+            65,
+            205
+          ],
+          "pixels": 240
+        },
+        {
+          "bgr555": "717B",
+          "rgb": [
+            222,
+            90,
+            230
+          ],
+          "pixels": 87
+        },
+        {
+          "bgr555": "58B5",
+          "rgb": [
+            172,
+            41,
+            180
+          ],
+          "pixels": 87
+        },
+        {
+          "bgr555": "4831",
+          "rgb": [
+            139,
+            8,
+            148
+          ],
+          "pixels": 61
+        },
+        {
+          "bgr555": "340C",
+          "rgb": [
+            98,
+            0,
+            106
+          ],
+          "pixels": 37
+        },
+        {
+          "bgr555": "2408",
+          "rgb": [
+            65,
+            0,
+            74
+          ],
+          "pixels": 19
+        }
+      ],
+      "main": 25880,
+      "shadow": 22709,
+      "highlight": 29051,
+      "shadow_method": "most frequent darker hair colour",
+      "highlight_method": "most frequent lighter hair colour",
+      "mode_margin": 153
+    }
+  }
+}

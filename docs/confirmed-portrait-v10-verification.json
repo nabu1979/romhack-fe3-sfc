@@ -1,0 +1,523 @@
+{
+  "base_sha256": "d4339da124da93fd54e3b834f15abe37c056317b593a2464df59d461253fe0fb",
+  "sha256": "0544aa246bdeb05b4c72b6ed15018bd5fda13580e651c3edd6a9d998f0b65381",
+  "changed_bytes": 235,
+  "nonhair_or_code_changed_bytes": 0,
+  "palettes": [
+    {
+      "palette": 66,
+      "portrait": 47,
+      "rendering_class": 9,
+      "main": 2692,
+      "hair_indices": [
+        1,
+        2,
+        3,
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "palette": 68,
+      "portrait": 42,
+      "rendering_class": 9,
+      "main": 19898,
+      "hair_indices": [
+        1,
+        2,
+        3,
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "palette": 69,
+      "portrait": 47,
+      "rendering_class": 6,
+      "main": 2692,
+      "hair_indices": [
+        17,
+        18,
+        31,
+        81,
+        82,
+        95
+      ]
+    },
+    {
+      "palette": 71,
+      "portrait": 42,
+      "rendering_class": 6,
+      "main": 19898,
+      "hair_indices": [
+        17,
+        18,
+        31,
+        81,
+        82,
+        95
+      ]
+    },
+    {
+      "palette": 72,
+      "portrait": 50,
+      "rendering_class": 22,
+      "main": 28070,
+      "hair_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "palette": 73,
+      "portrait": 13,
+      "rendering_class": 17,
+      "main": 3871,
+      "hair_indices": [
+        25,
+        24,
+        23,
+        89,
+        88,
+        87
+      ]
+    },
+    {
+      "palette": 74,
+      "portrait": 18,
+      "rendering_class": 17,
+      "main": 2252,
+      "hair_indices": [
+        25,
+        24,
+        23,
+        89,
+        88,
+        87
+      ]
+    },
+    {
+      "palette": 75,
+      "portrait": 13,
+      "rendering_class": 18,
+      "main": 3871,
+      "hair_indices": [
+        30,
+        26,
+        94,
+        90
+      ]
+    },
+    {
+      "palette": 76,
+      "portrait": 18,
+      "rendering_class": 18,
+      "main": 2252,
+      "hair_indices": [
+        30,
+        26,
+        94,
+        90
+      ]
+    },
+    {
+      "palette": 77,
+      "portrait": 50,
+      "rendering_class": 24,
+      "main": 28070,
+      "hair_indices": [
+        10,
+        74
+      ]
+    },
+    {
+      "palette": 78,
+      "portrait": 25,
+      "rendering_class": 17,
+      "main": 3572,
+      "hair_indices": [
+        25,
+        24,
+        23,
+        89,
+        88,
+        87
+      ]
+    },
+    {
+      "palette": 79,
+      "portrait": 26,
+      "rendering_class": 17,
+      "main": 2169,
+      "hair_indices": [
+        25,
+        24,
+        23,
+        89,
+        88,
+        87
+      ]
+    },
+    {
+      "palette": 80,
+      "portrait": 38,
+      "rendering_class": 18,
+      "main": 28070,
+      "hair_indices": [
+        30,
+        26,
+        94,
+        90
+      ]
+    },
+    {
+      "palette": 81,
+      "portrait": 12,
+      "rendering_class": 11,
+      "main": 28070,
+      "hair_indices": [
+        9,
+        4,
+        10,
+        73,
+        68,
+        74
+      ]
+    },
+    {
+      "palette": 82,
+      "portrait": 32,
+      "rendering_class": 12,
+      "main": 3871,
+      "hair_indices": [
+        9,
+        8,
+        15,
+        73,
+        72,
+        79
+      ]
+    },
+    {
+      "palette": 83,
+      "portrait": 20,
+      "rendering_class": 14,
+      "main": 25881,
+      "hair_indices": [
+        9,
+        8,
+        15,
+        73,
+        72,
+        79
+      ]
+    },
+    {
+      "palette": 84,
+      "portrait": 20,
+      "rendering_class": 11,
+      "main": 25881,
+      "hair_indices": [
+        9,
+        4,
+        10,
+        73,
+        68,
+        74
+      ]
+    },
+    {
+      "palette": 85,
+      "portrait": 117,
+      "rendering_class": 6,
+      "main": 25880,
+      "hair_indices": [
+        17,
+        18,
+        31,
+        81,
+        82,
+        95
+      ]
+    },
+    {
+      "palette": 86,
+      "portrait": 4,
+      "rendering_class": 5,
+      "main": 6568,
+      "hair_indices": [
+        9,
+        8,
+        73,
+        72
+      ]
+    },
+    {
+      "palette": 87,
+      "portrait": 22,
+      "rendering_class": 5,
+      "main": 25881,
+      "hair_indices": [
+        9,
+        8,
+        73,
+        72
+      ]
+    },
+    {
+      "palette": 88,
+      "portrait": 118,
+      "rendering_class": 5,
+      "main": 2724,
+      "hair_indices": [
+        9,
+        8,
+        73,
+        72
+      ]
+    },
+    {
+      "palette": 89,
+      "portrait": 119,
+      "rendering_class": 5,
+      "main": 3312,
+      "hair_indices": [
+        9,
+        8,
+        73,
+        72
+      ]
+    },
+    {
+      "palette": 90,
+      "portrait": 25,
+      "rendering_class": 18,
+      "main": 3572,
+      "hair_indices": [
+        30,
+        26,
+        94,
+        90
+      ]
+    },
+    {
+      "palette": 91,
+      "portrait": 26,
+      "rendering_class": 18,
+      "main": 2169,
+      "hair_indices": [
+        30,
+        26,
+        94,
+        90
+      ]
+    },
+    {
+      "palette": 92,
+      "portrait": 12,
+      "rendering_class": 14,
+      "main": 28070,
+      "hair_indices": [
+        9,
+        8,
+        15,
+        73,
+        72,
+        79
+      ]
+    },
+    {
+      "palette": 93,
+      "portrait": 30,
+      "rendering_class": 6,
+      "main": 31,
+      "hair_indices": [
+        17,
+        18,
+        31,
+        81,
+        82,
+        95
+      ]
+    }
+  ],
+  "approval_source": "Slack 1794536177.224939: とても良くなった。確定でよい",
+  "limitations": [
+    "Approved static gallery colours, not a full playthrough proof.",
+    "Existing physical-only selectors and load timing limitations unchanged."
+  ],
+  "unit_tests": {
+    "passed": 51,
+    "rom_dependent_enabled": true
+  },
+  "approved_gallery": {
+    "target_cells": 29,
+    "pixel_identical_cells": 29
+  },
+  "runtime_cases": [
+    {
+      "case": "new-19-12-0",
+      "drawing_class": 18,
+      "expected_change": true,
+      "pixel_differences": 5622,
+      "cgram_differing_bytes": 28
+    },
+    {
+      "case": "new-19-12-1",
+      "drawing_class": 18,
+      "expected_change": true,
+      "pixel_differences": 10100,
+      "cgram_differing_bytes": 28
+    },
+    {
+      "case": "new-1a-12-0",
+      "drawing_class": 18,
+      "expected_change": true,
+      "pixel_differences": 5622,
+      "cgram_differing_bytes": 27
+    },
+    {
+      "case": "new-1a-12-1",
+      "drawing_class": 18,
+      "expected_change": true,
+      "pixel_differences": 10100,
+      "cgram_differing_bytes": 27
+    },
+    {
+      "case": "new-1a-11-0",
+      "drawing_class": 17,
+      "expected_change": true,
+      "pixel_differences": 60,
+      "cgram_differing_bytes": 25
+    },
+    {
+      "case": "new-1a-11-1",
+      "drawing_class": 17,
+      "expected_change": true,
+      "pixel_differences": 2622,
+      "cgram_differing_bytes": 24
+    },
+    {
+      "case": "new-0c-0e-0",
+      "drawing_class": 14,
+      "expected_change": true,
+      "pixel_differences": 78,
+      "cgram_differing_bytes": 6
+    },
+    {
+      "case": "new-0c-0e-1",
+      "drawing_class": 14,
+      "expected_change": true,
+      "pixel_differences": 78,
+      "cgram_differing_bytes": 6
+    },
+    {
+      "case": "new-0c-0b-0",
+      "drawing_class": 11,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 6
+    },
+    {
+      "case": "new-0c-0b-1",
+      "drawing_class": 11,
+      "expected_change": true,
+      "pixel_differences": 74,
+      "cgram_differing_bytes": 6
+    },
+    {
+      "case": "new-1e-06-0",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 8270,
+      "cgram_differing_bytes": 26
+    },
+    {
+      "case": "new-1e-06-1",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 2438,
+      "cgram_differing_bytes": 30
+    },
+    {
+      "case": "new-2f-06-0",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 8272,
+      "cgram_differing_bytes": 27
+    },
+    {
+      "case": "new-2f-06-1",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 2438,
+      "cgram_differing_bytes": 30
+    },
+    {
+      "case": "new-2a-06-0",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 8258,
+      "cgram_differing_bytes": 27
+    },
+    {
+      "case": "new-2a-06-1",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 2438,
+      "cgram_differing_bytes": 30
+    },
+    {
+      "case": "guard-1e-0a-ff",
+      "drawing_class": 47,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-2f-0a-ff",
+      "drawing_class": 47,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-1e-06-04",
+      "drawing_class": 6,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-04-05-04",
+      "drawing_class": 45,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-04-04-ff",
+      "drawing_class": 4,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    },
+    {
+      "case": "guard-2f-06-09",
+      "drawing_class": 6,
+      "expected_change": true,
+      "pixel_differences": 8272,
+      "cgram_differing_bytes": 27
+    },
+    {
+      "case": "guard-1c-06-0a",
+      "drawing_class": 6,
+      "expected_change": false,
+      "pixel_differences": 0,
+      "cgram_differing_bytes": 0
+    }
+  ],
+  "runtime_method": "bsnes libretro 180-frame prepared fixture, original vs v10; not natural play"
+}
