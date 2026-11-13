@@ -1,0 +1,128 @@
+{
+  "base": "v11",
+  "candidate_sha256": "2db24a5e08bc935ce930a414971f3f631b2e4b695df97b2095580fffbc61dbf6",
+  "frames": 1200,
+  "a": {
+    "0": {
+      "audio": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "wram": true,
+      "wram_diff": [],
+      "saved_animation_bits": 0,
+      "encounter_mode": 0
+    },
+    "1": {
+      "audio": false,
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "wram": true,
+      "wram_diff": [],
+      "saved_animation_bits": 2,
+      "encounter_mode": 1
+    },
+    "2": {
+      "audio": false,
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "wram": true,
+      "wram_diff": [],
+      "saved_animation_bits": 4,
+      "encounter_mode": 2
+    }
+  },
+  "y": {
+    "0": {
+      "audio": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "wram": false,
+      "wram_diff": [
+        "0x1fb4",
+        "0x1fbb",
+        "0x1fc2",
+        "0x1fc3"
+      ],
+      "saved_animation_bits": 0,
+      "encounter_mode": 0
+    },
+    "1": {
+      "audio": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "wram": false,
+      "wram_diff": [
+        "0x1fb4",
+        "0x1fbb",
+        "0x1fc2",
+        "0x1fc3",
+        "0x14412",
+        "0x14462"
+      ],
+      "saved_animation_bits": 2,
+      "encounter_mode": 0
+    },
+    "2": {
+      "audio": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "wram": false,
+      "wram_diff": [
+        "0x1fb4",
+        "0x1fbb",
+        "0x1fc2",
+        "0x1fc3",
+        "0x14412",
+        "0x14462"
+      ],
+      "saved_animation_bits": 4,
+      "encounter_mode": 0
+    }
+  },
+  "post_y_enemy_phase": {
+    "audio": true,
+    "ppm": true,
+    "vram": true,
+    "cgram": true,
+    "wram": true
+  },
+  "dsp": {
+    "1": {
+      "APU": {
+        "writes": 41628,
+        "address_value_sequence_equal": true
+      },
+      "DSP": {
+        "writes": 155676,
+        "address_value_sequence_equal": true
+      },
+      "frames": 1800,
+      "final_wram_equal": true
+    },
+    "2": {
+      "APU": {
+        "writes": 41628,
+        "address_value_sequence_equal": true
+      },
+      "DSP": {
+        "writes": 155639,
+        "address_value_sequence_equal": true
+      },
+      "frames": 1800,
+      "final_wram_equal": true
+    }
+  },
+  "limits": [
+    "PCM not bit identical on ordinary A for ON modes, despite complete APU/DSP write sequence equality.",
+    "No physical console/listening assessment.",
+    "Enemy phase movement continuation verified, no enemy-initiated battle in that sequence.",
+    "Not all weapons, staff, story events, chapters or hardware tested.",
+    "Original forced animation exceptions intentionally preserved."
+  ]
+}
