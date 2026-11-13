@@ -1,0 +1,45 @@
+{
+  "original_sha256": "ccd5d8e3415d08ee949297d78adc05d68ec945c6cc1ff195f1975a47095a3f18",
+  "name": "ラディ",
+  "name_id": "1A",
+  "source_class": "05",
+  "source_palette_pc": "214AF1",
+  "mercenary_colours": {
+    "8": 3295,
+    "9": 3158,
+    "72": 9531,
+    "73": 10578,
+    "7": 7519,
+    "71": 13759
+  },
+  "hero_colours": {
+    "8": 3295,
+    "9": 3158,
+    "72": 9531,
+    "73": 10578
+  },
+  "highlight_note": "Mercenary extra index7/71 uses +4 BGR555 channel steps clamped to31 from each main shade; derived, not present in two-shade source. Main/shadow literal source values.",
+  "status": "COLOUR_DATA_STATIC_CHECKED_NOT_RUNTIME_INTEGRATED",
+  "proofs": {
+    "mercenary": {
+      "status": "EXPERIMENTAL_STATIC_ONLY",
+      "frames": 18,
+      "nonhair_composited_rgb_checks": 7302,
+      "differences": 0,
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    },
+    "hero": {
+      "status": "HERO_EXPERIMENTAL_STATIC_ONLY",
+      "frames": 52,
+      "nonhair_composited_rgb_checks": 33856,
+      "differences": 0,
+      "limitations": [
+        "OBJ count increased; emulator OAM allocation/scanline limits unverified",
+        "Magic gate and pointer hooks not integrated"
+      ]
+    }
+  }
+}
