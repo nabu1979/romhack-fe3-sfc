@@ -1,0 +1,21 @@
+{
+  "experiment": "Diagnostic only: BIT immediate 6->0 in candidate, original option=real, heldY kept. Same executed instructions/cycles/returned mode as candidate option=off+Y. This ROM is not a release candidate and does not implement requested table.",
+  "equal": {
+    "pcm": true,
+    "apu": true,
+    "dsp": true,
+    "ppm": true,
+    "vram": true,
+    "cgram": true
+  },
+  "input_control": {
+    "experiment": "Old hook AND Y mask replaced with zero, original REAL option and physical Y held. Same normal read path as old Y-absent reference.",
+    "equal_to_old_noY": {
+      "pcm": false,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "candidate_pcm_equal": true
+  }
+}

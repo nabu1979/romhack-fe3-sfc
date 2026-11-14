@@ -1,0 +1,558 @@
+{
+  "e0-base vs e0-new": {
+    "ppm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        23002928,
+        23002928
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "ending": {
+      "phase": 1,
+      "mode": 0,
+      "action": 11,
+      "substep": 0,
+      "original_options": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "e0-y vs e0-ref": {
+    "ppm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "diff_count": 2198233,
+      "lengths": [
+        23002896,
+        23002896
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "diff_count": 24,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        62,
+        278,
+        283,
+        294,
+        82962,
+        83010,
+        83042,
+        83074,
+        83106,
+        83138,
+        83170,
+        83202,
+        84034,
+        84066,
+        84098,
+        84130,
+        84162,
+        84194,
+        84226,
+        84258,
+        84290,
+        84322,
+        84354,
+        84386
+      ]
+    },
+    "ending": {
+      "phase": 1,
+      "mode": 1,
+      "action": 1,
+      "substep": 5,
+      "original_options": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "e2-base vs e2-new": {
+    "ppm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        23002896,
+        23002896
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "ending": {
+      "phase": 1,
+      "mode": 1,
+      "action": 1,
+      "substep": 5,
+      "original_options": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "e2-y vs e2-ref": {
+    "ppm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        23002928,
+        23002928
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "diff_count": 53,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        62,
+        278,
+        283,
+        294,
+        8086,
+        8087,
+        8088,
+        8089,
+        8090,
+        8091,
+        8092,
+        8107,
+        8108,
+        8109,
+        8110,
+        8117,
+        8119,
+        8120,
+        8121,
+        8122,
+        8123,
+        8124,
+        8125,
+        8126,
+        8127,
+        8128,
+        8129,
+        8130,
+        8131,
+        8132,
+        8133,
+        8134,
+        82962,
+        83010,
+        83042,
+        83074,
+        83106,
+        83138,
+        83170,
+        83202,
+        84034,
+        84066,
+        84098,
+        84130,
+        84162,
+        84194,
+        84226,
+        84258,
+        84290,
+        84322,
+        84354,
+        84386,
+        84418
+      ]
+    },
+    "ending": {
+      "phase": 1,
+      "mode": 0,
+      "action": 11,
+      "substep": 0,
+      "original_options": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "e4-base vs e4-new": {
+    "ppm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        23000656,
+        23000656
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "ending": {
+      "phase": 1,
+      "mode": 2,
+      "action": 1,
+      "substep": 5,
+      "original_options": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "e4-y vs e4-ref": {
+    "ppm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "diff_count": 0,
+      "lengths": [
+        23002928,
+        23002928
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "diff_count": 53,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        62,
+        278,
+        283,
+        294,
+        8086,
+        8087,
+        8088,
+        8089,
+        8090,
+        8091,
+        8092,
+        8107,
+        8108,
+        8109,
+        8110,
+        8117,
+        8119,
+        8120,
+        8121,
+        8122,
+        8123,
+        8124,
+        8125,
+        8126,
+        8127,
+        8128,
+        8129,
+        8130,
+        8131,
+        8132,
+        8133,
+        8134,
+        82962,
+        83010,
+        83042,
+        83074,
+        83106,
+        83138,
+        83170,
+        83202,
+        84034,
+        84066,
+        84098,
+        84130,
+        84162,
+        84194,
+        84226,
+        84258,
+        84290,
+        84322,
+        84354,
+        84386,
+        84418
+      ]
+    },
+    "ending": {
+      "phase": 1,
+      "mode": 0,
+      "action": 11,
+      "substep": 0,
+      "original_options": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  }
+}

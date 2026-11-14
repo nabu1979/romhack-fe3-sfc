@@ -1,0 +1,9 @@
+{
+  "base_sha256": "21b6072d464d6d82eff471f04a5ffd22bf5d88777a7b6ba9aa369d8794698bd1",
+  "sha256": "ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0",
+  "hook_pc": "0x3f1100",
+  "hook_bytes": 62,
+  "real_bits": 2,
+  "persistent_option_writes": false,
+  "forced_animation_exceptions_preserved": true
+}

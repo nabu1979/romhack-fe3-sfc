@@ -1,0 +1,25 @@
+{
+  "ppm": {
+    "equal": true,
+    "sha256": "5068b82f0903bcd7a898e9b87b733dffc87420da7dcc2147e078d97737c70e3e"
+  },
+  "vram": {
+    "equal": true,
+    "sha256": "72ab6ccb8a8a79d39cc8fe8af42d9b5c6bd4719e9323ef9a82830b6513a87402"
+  },
+  "cgram": {
+    "equal": true,
+    "sha256": "3734ce514e2a3a01cb5ef5847b191ac049f4d1686c213894570df3f7f466de8d"
+  },
+  "wram": {
+    "equal": true,
+    "sha256": "108a11ba369749e95642ec548e168a85ec0a0c8cec38199426b40a0891942a74"
+  },
+  "pcm": {
+    "equal": true,
+    "sha256": "52632fdbb5776fd30dd23a383c58496cdb5e6863b6deccc5173818a681381474"
+  },
+  "next_battle_mode": 0,
+  "prior_battle_mode": 1,
+  "fixture": "Enemy slot33 position only; same enemy phase from previous Y-real battle; Y released for second battle"
+}

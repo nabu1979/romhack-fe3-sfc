@@ -1,0 +1,50 @@
+{
+  "apu": {
+    "equal": true,
+    "writes": [
+      11442,
+      11442
+    ]
+  },
+  "dsp": {
+    "equal": false,
+    "writes": [
+      158435,
+      158435
+    ],
+    "per_register_value_sequence_equal": false,
+    "different_registers": {
+      "0x4c": {
+        "counts": [
+          15960,
+          15960
+        ],
+        "diffs": 16
+      },
+      "0x5c": {
+        "counts": [
+          32039,
+          32039
+        ],
+        "diffs": 97
+      }
+    },
+    "ordered_write_difference_count": 1108,
+    "key_on_off_nonzero": {
+      "0x4c": {
+        "nonzero_values_equal": true,
+        "counts": [
+          338,
+          338
+        ]
+      },
+      "0x5c": {
+        "nonzero_values_equal": true,
+        "counts": [
+          2052,
+          2052
+        ]
+      }
+    }
+  }
+}
