@@ -1,0 +1,103 @@
+{
+  "base_sha256": "ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0",
+  "sha256": "fe62d9e9d547c61b9e283d94cb0750c97904f664d3a8cb863a2b6904b3a8cf31",
+  "opening": {
+    "base_sha256": "ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0",
+    "sha256": "f64e8164b1c12a05a9502925e3a7ae4b9e4081e903b26339afeedf934411dfaf",
+    "hook_pc": "0x18af8",
+    "code_pc": "0x3f1600",
+    "code_bytes": 43,
+    "normal_pixels_per_frame": 2,
+    "held_pixels_per_frame": 8,
+    "remaining_step_clamped": true,
+    "scope": "chapter-opening survey only"
+  },
+  "preparation": {
+    "base_sha256": "f64e8164b1c12a05a9502925e3a7ae4b9e4081e903b26339afeedf934411dfaf",
+    "sha256": "fe62d9e9d547c61b9e283d94cb0750c97904f664d3a8cb863a2b6904b3a8cf31",
+    "cycle_bytes": 338,
+    "dispatch_bytes": 53
+  },
+  "date": "2026-11-14",
+  "tests_passed": 8,
+  "reference_comparisons": {
+    "prep-idle": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-L": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-R": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-B": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-X": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-A": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-up": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "prep-startL": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "pan-neutral": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "pan-held": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    },
+    "pan-mixed": {
+      "ppm": true,
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    }
+  },
+  "scope": "3 opening sequences (350 frames each); 8 preparation fixture sequences (182 frames each), compared to individual feature ROMs. Not full-game regression."
+}

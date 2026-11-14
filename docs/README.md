@@ -14,6 +14,11 @@
 - [マップ操作統合時点の検証](map-controls-integration.md)（Y仕様は当時のOFF固定）
 - [原Rev1識別・解析](rev1-analysis.md)
 
+## 追加実装（未配布）
+- [章開始A保持加速](opening-pan-speed.md)
+- [出撃前L/R敵巡回](preparation-enemy-cycle.md)
+- [統合検証・配布状態](opening-preparation-integration.md)
+
 ## 経緯・旧版（現在の要件ではない）
 過去の仮説、撤回された色指定、試作条件を検証履歴として保存する。新しい確認専用ROMの作成を指示する資料ではない。
 - [整理前の要件全文](requirements-history-20261114.md)、[整理前の対象一覧全文](target-roster-history-20261114.md)

@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-14",
+  "base_sha256": "ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0",
+  "candidate_sha256": "7ce149b280d940fb563911f298ab7988836bffc133a8f5089f33520703659d04",
+  "fixture": "Synthetic preparation map: chapter 1 panorama state with chapter number 2, then native preparation menu/map; unit records and occupancy copied from progressed chapter 1 intro. Not natural chapter 2.",
+  "comparison": {
+    "idle-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "idle-candidate": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "pcm": true
+      }
+    },
+    "L-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "L-candidate": {
+      "cursor": [
+        7,
+        5
+      ],
+      "prep_state": 1
+    },
+    "R-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "R-candidate": {
+      "cursor": [
+        7,
+        1
+      ],
+      "prep_state": 1
+    },
+    "B-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 0
+    },
+    "B-candidate": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 0,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "pcm": true
+      }
+    },
+    "X-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "X-candidate": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "pcm": true
+      }
+    },
+    "A-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "A-candidate": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "pcm": true
+      }
+    },
+    "up-base": {
+      "cursor": [
+        3,
+        2
+      ],
+      "prep_state": 1
+    },
+    "up-candidate": {
+      "cursor": [
+        3,
+        2
+      ],
+      "prep_state": 1,
+      "equal": {
+        "ppm": true,
+        "vram": true,
+        "cgram": true,
+        "pcm": true
+      }
+    },
+    "startL-base": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "startL-candidate": {
+      "cursor": [
+        7,
+        5
+      ],
+      "prep_state": 1
+    }
+  },
+  "followups": {
+    "afterL-B-reenter": {
+      "cursor": [
+        7,
+        5
+      ],
+      "mode": 4,
+      "prep_state": 1,
+      "menu": 0
+    },
+    "afterL-A-close": {
+      "cursor": [
+        7,
+        5
+      ],
+      "mode": 4,
+      "prep_state": 1,
+      "menu": 0
+    },
+    "afterL-X-close": {
+      "cursor": [
+        7,
+        5
+      ],
+      "mode": 4,
+      "prep_state": 1,
+      "menu": 0
+    },
+    "afterL-right": {
+      "cursor": [
+        8,
+        5
+      ],
+      "mode": 4,
+      "prep_state": 1,
+      "menu": 0
+    },
+    "afterL-R": {
+      "cursor": [
+        7,
+        1
+      ],
+      "mode": 4,
+      "prep_state": 1,
+      "menu": 0
+    },
+    "heldL": {
+      "cursor": [
+        6,
+        7
+      ],
+      "mode": 4,
+      "prep_state": 1,
+      "menu": 0
+    }
+  },
+  "edge_cases": {
+    "empty-L": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "empty-R": {
+      "cursor": [
+        3,
+        3
+      ],
+      "prep_state": 1
+    },
+    "forward-wrap": {
+      "cursor": [
+        7,
+        5
+      ],
+      "prep_state": 1
+    },
+    "both": {
+      "cursor": [
+        7,
+        1
+      ],
+      "prep_state": 1
+    }
+  }
+}

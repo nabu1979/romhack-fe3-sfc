@@ -1,0 +1,80 @@
+{
+  "fixture": "Natural Book1 Chapter1 input replay, initial survey at coordinate 0,0, direction0. Resume at frame300 after chapter-selection stage.",
+  "frame_budget": 350,
+  "runs": {
+    "base": {
+      "first_exit_survey_frame": 293,
+      "survey_step_values": [
+        2
+      ],
+      "final_map_state": [
+        5,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "held": {
+      "first_exit_survey_frame": 89,
+      "survey_step_values": [
+        2,
+        8
+      ],
+      "final_map_state": [
+        5,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "audio_first_different_stereo_sample": 155565,
+      "audio_comparison_note": "Different later transition timing is expected; audio engine/frame cadence is not sped up. No claim of PCM equality after survey completion."
+    },
+    "neutral": {
+      "first_exit_survey_frame": 293,
+      "survey_step_values": [
+        2
+      ],
+      "final_map_state": [
+        5,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "mixed": {
+      "first_exit_survey_frame": 98,
+      "survey_step_values": [
+        2,
+        8
+      ],
+      "final_map_state": [
+        5,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "audio_first_different_stereo_sample": 163678,
+      "audio_comparison_note": "Different later transition timing is expected; audio engine/frame cadence is not sped up. No claim of PCM equality after survey completion."
+    }
+  },
+  "neutral_ppm_equal": true,
+  "neutral_wram_equal": true,
+  "neutral_wram_changed_offsets": [],
+  "neutral_vram_equal": true,
+  "neutral_cgram_equal": true,
+  "neutral_pcm_equal": true,
+  "base_sha256": "ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0",
+  "patched_sha256": "f64e8164b1c12a05a9502925e3a7ae4b9e4081e903b26339afeedf934411dfaf"
+}

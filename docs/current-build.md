@@ -36,3 +36,16 @@ python3 -m unittest discover -s tests
 ROM依存テストには指定された基準ROMと環境変数が必要で、未提供時はskipされうる。件数だけで全機能合格と判断せず、skip理由を確認する。[カプコーン](capricorn-growth-fix.md)と[Y切替](y-animation-toggle.md)には各CPU/実ROM試験の必要入力・コア・再現スクリプトを記録している。ROM・state・IPLなどの別途入力が必要な実行を、このコマンドだけで完了したと扱わない。
 
 今回の整理は文書のみ。実装やROMを変更せず、過去の計測結果を再実行結果として扱わない。
+
+## 追加実装の統合ビルド（未配布）
+
+上記 `04-current.sfc` を厳密SHA付きの次段へ適用する。単体2ビルダーを任意順で連結せず、固定した組合せだけを出力する統合ビルダーを使用する。
+
+```sh
+python3 tools/add_opening_and_preparation_controls.py build/04-current.sfc build/05-opening-prep.sfc --report build/05.json
+sha256sum build/05-opening-prep.sfc
+```
+
+出力SHA256: `fe62d9e9d547c61b9e283d94cb0750c97904f664d3a8cb863a2b6904b3a8cf31`。4,194,304 bytes。入力は `ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0` のみ。中間の見回し加速版も既知SHAに一致することを確認してから、出撃前巡回を重ねる。[統合検証](opening-preparation-integration.md)を参照。旧配布版を上書きせず、Driveへの保存は別途管理する。
+
+今回追加の8 testsは `FE3_CURRENT_ROM` に上記入力ROMを指定して実行する。全既存テスト・全章再実行を意味しない。
