@@ -26,7 +26,7 @@ python3 tools/toggle_y_battle_animation.py input.sfc output.sfc --report report.
 
 全65,536 option word × 自軍/敵 × Y有無の262,144経路を小型命令executorで検査。これは実エミュレータ検証とは区別する。連続呼出で状態を残さないこと、誤ったベースROM拒否も検査。
 
-実ゲーム検証は別途集計する。ROM、ステート、画面/音/メモリの生データはGitHubに含めない。
+実ゲーム検証は次節に分けて集計する。ROM、ステート、画面/音/メモリの生データはGitHubに含めない。
 
 ### 実ROM・実CPU検証
 
@@ -40,7 +40,7 @@ python3 tools/toggle_y_battle_animation.py input.sfc output.sfc --report report.
 - 敵: 自然進行の1ターンだけでは戦闘が起きなかったため、敵slot32の座標だけをドーガ隣へ移すfixtureを使用。以後は原作AIが攻撃を決定した。3設定×旧Yなし/新Yなし/新Y保持/対応する原作設定の12条件、各1,800F。Yなしは画面・VRAM・CGRAM・WRAM・PCMすべて一致。Y保持では画面・VRAM・CGRAMが原作相当と一致。元設定は維持。リアル/ノーマル→オフはPCMも一致。敵オフ→リアルの1,800F時点は戦闘中のため、Y解除後さらに1,800Fを進めて敵マップ移動へ復帰を確認した。
 - 連続戦闘: 上記Yでリアルにした戦闘の途中ステートから、別の敵slot33を同じ隣接位置へ置くfixtureを適用。前戦mode1が残った攻撃確定直前からYなし1,200Fを進めると、次戦mode0となりマップ処理へ戻ることを確認。自然な敵配置だけで連続戦闘を作ったという意味ではない。
 
-連続戦闘のY解除後1,200Fは、同一ステートから旧版Yなしで実行した参照と画面/VRAM/CGRAM/WRAM/PCMが完全一致した。敵のオフ→リアルは音声波形が完全同一でなく、APU書込列は一致するがDSP書込列は不一致（詳細は `enemy-audio-writes.json`）。音の聴感や実機での評価は未実施。
+連続戦闘のY解除後1,200Fは、同一ステートから旧版Yなしで実行した参照と画面/VRAM/CGRAM/WRAM/PCMが完全一致した。敵のオフ→リアルは音声波形が完全同一でなく、APU書込列は一致するがDSP書込列は不一致（詳細は `enemy-audio-writes.json`）。この計測時点では聴感・実機評価は未実施だった。その後のユーザーによる音声比較確認と採用判断は末尾を参照。実機評価は未実施。
 
 候補ROM SHA256: `ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0`。
 

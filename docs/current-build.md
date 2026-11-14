@@ -1,0 +1,38 @@
+# 現行版の段階ビルド
+
+対象: v11 / MapControls / YToggle / CapricornFix（2026-11-14）。ROM本体はリポジトリに含まない。以下は**確認済み髪色v11を入力**とする後半4段の再現経路であり、原版ROMから一度で作るコマンドではない。
+
+## 入力と適用順
+
+|段階|ビルダー|出力SHA256|
+|---|---|---|
+|髪色v11（開始点）|[v11構築記録](additional-portrait-v11.md)|`631cffc56eadfc292c68bb9e37bf99c221a8141091d4bc6e4808e60a93dc6f24`|
+|自軍Y旧OFF|`tools/add_y_battle_skip.py`|`2db24a5e08bc935ce930a414971f3f631b2e4b695df97b2095580fffbc61dbf6`|
+|マップ操作・敵Y旧OFF|`tools/add_map_controls.py`|`b2c557dbe060fd333357df905dcbce08eebfbc16ac495a8cb667b3c522c78d6b`|
+|カプコーン修正|`tools/fix_capricorn_growth.py`|`21b6072d464d6d82eff471f04a5ffd22bf5d88777a7b6ba9aa369d8794698bd1`|
+|現行Y切替|`tools/toggle_y_battle_animation.py`|`ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0`|
+
+各段階は直前の入力SHAと、変更対象の命令または必要な空き領域を検査する。順序の入替、別版への適用、二重適用をしない。`add_map_controls.py` 単独では最新配布版にはならない。
+
+リポジトリルートから、手元の正しいv11 ROMを指定する。例の中間ファイルは最新通常版を組み立てるためのローカル成果物であり、確認専用ROMの新規配布ではない。
+
+```sh
+mkdir -p build
+python3 tools/add_y_battle_skip.py /path/to/hair-v11.sfc build/01-player-y.sfc --report build/01.json
+python3 tools/add_map_controls.py build/01-player-y.sfc build/02-map.sfc --report build/02.json
+python3 tools/fix_capricorn_growth.py build/02-map.sfc build/03-capricorn.sfc --report build/03.json
+python3 tools/toggle_y_battle_animation.py build/03-capricorn.sfc build/04-current.sfc --report build/04.json
+sha256sum build/04-current.sfc
+```
+
+出力は4,194,304 bytes、上表末尾SHAで照合する。既にカプコーン修正済みの正しい入力があれば最後の1段だけでよい。原版から髪色v11までの過去の組立経路は[旧統合ビルド](integrated-development-build.md)、[v9](reviewed-scope-v9.md)、[v10](confirmed-portrait-v10.md)、[v11](additional-portrait-v11.md)へ分かれている。未検証の一括再構築手順を提示したことにはしない。
+
+## 検証を再実行する場合
+
+```sh
+python3 -m unittest discover -s tests
+```
+
+ROM依存テストには指定された基準ROMと環境変数が必要で、未提供時はskipされうる。件数だけで全機能合格と判断せず、skip理由を確認する。[カプコーン](capricorn-growth-fix.md)と[Y切替](y-animation-toggle.md)には各CPU/実ROM試験の必要入力・コア・再現スクリプトを記録している。ROM・state・IPLなどの別途入力が必要な実行を、このコマンドだけで完了したと扱わない。
+
+今回の整理は文書のみ。実装やROMを変更せず、過去の計測結果を再実行結果として扱わない。
