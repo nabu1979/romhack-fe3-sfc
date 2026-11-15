@@ -57,5 +57,5 @@ python3 tools/fix_staff_y_animation.py build/05-opening-prep.sfc build/06-staff-
 FE3_PAN_PREP_ROM="$PWD/build/05-opening-prep.sfc" python3 -m unittest discover -s tests -p test_staff_y_animation.py
 ```
 
-出力 SHA256 `b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b`、4,194,304 bytes。入力は前段 `fe62d9e9…` のみ。ライブ/リブローの機能20条件確認と音声比較の残差は[杖Y記録](staff-y-animation.md)に分ける。音声は本人確認中で、更新・保存の許可を音声差の採用承認とは扱わない。チェイニーの変身は別件調査で、本修正の確認対象外。
+出力 SHA256 `b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b`、4,194,304 bytes。入力は前段 `fe62d9e9…` のみ。ライブ/リブローの機能20条件確認と音声比較の残差は[杖Y記録](staff-y-animation.md)に分ける。音声比較送付後、本人から「そのまま進めて大丈夫よ」と続行許可済みで、更新・保存の許可を音声差の採用承認とは扱わない。チェイニーの変身は別件調査で、本修正の確認対象外。
 
