@@ -1,0 +1,42 @@
+{
+  "input_sha256": "d53e2760b7eb053841af3def7b133bdcb87112e35182bc3cb4d5f82783b38874",
+  "output_sha256": "c31566900cb10749561e67bcb8b7a19abf1dedf5550771652878be65a2c627ca",
+  "gate_policy_cases": 720896,
+  "staff_ids_verified": [
+    64,
+    65,
+    67
+  ],
+  "normal_return_verified": true,
+  "next_menu_operation_verified": true,
+  "fixture": "Map Marth retained; recipient battle display class/name overridden after setup; not organic campaign validation",
+  "invalid_earlier_fixture": "Map Marth replaced; both versions reached missing-record message; excluded from normal-return evidence",
+  "physical_1000f_pcm_equal": [
+    "right Navarre mercenary",
+    "left Navarre hero"
+  ],
+  "staff_off_300f_pcm_equal": true,
+  "non_target_marth_200f_pcm_equal": true,
+  "normal_fixture_audio": {
+    "nonzero_apu_writes": 57397,
+    "content_order_count_equal": true,
+    "timing_shift_frames": [
+      0,
+      1
+    ],
+    "all_voice_keyon_counts_equal": true,
+    "sample_envelope_equal": true,
+    "pcm_equal": false
+  },
+  "right_recipient": "selector-only artificial swapped-buffer test; natural staff scene not verified",
+  "unverified": [
+    "Physic42",
+    "all characters and staves",
+    "all animation settings",
+    "enemy staff",
+    "hardware",
+    "full campaign"
+  ],
+  "drive_readback_bytes": 4194304,
+  "drive_readback_byte_equal": true
+}

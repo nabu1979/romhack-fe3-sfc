@@ -7,6 +7,7 @@
 - [段階ビルド手順](current-build.md)
 
 ## 現行版を構成する実装・検証
+- [杖対象の個別髪色・検証と限界](staff-recipient-hair.md)
 - 髪色: [既存17名のv10](confirmed-portrait-v10.md)、[追加7名のv11](additional-portrait-v11.md)
 - [Y一戦限定切替（攻撃）](y-animation-toggle.md)
 - [杖Y切替修正・音声の未解明点](staff-y-animation.md)

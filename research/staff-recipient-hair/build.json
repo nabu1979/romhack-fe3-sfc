@@ -1,0 +1,205 @@
+{
+  "input_sha256": "d53e2760b7eb053841af3def7b133bdcb87112e35182bc3cb4d5f82783b38874",
+  "output_sha256": "c31566900cb10749561e67bcb8b7a19abf1dedf5550771652878be65a2c627ca",
+  "changed_bytes": 2043,
+  "gate_sites": [
+    {
+      "pc": "0x30404e",
+      "kind": "palette",
+      "fallback": "0x3040b1"
+    },
+    {
+      "pc": "0x30429e",
+      "kind": "gfx",
+      "fallback": "0x3042dc"
+    },
+    {
+      "pc": "0x304488",
+      "kind": "anim",
+      "fallback": "0x3044e7"
+    },
+    {
+      "pc": "0x33000c",
+      "kind": "palette",
+      "fallback": "0x33007f"
+    },
+    {
+      "pc": "0x3310ae",
+      "kind": "gfx",
+      "fallback": "0x3310ec"
+    },
+    {
+      "pc": "0x332098",
+      "kind": "anim",
+      "fallback": "0x3320f7"
+    },
+    {
+      "pc": "0x35000c",
+      "kind": "palette",
+      "fallback": "0x35006f"
+    },
+    {
+      "pc": "0x35109e",
+      "kind": "gfx",
+      "fallback": "0x3510dc"
+    },
+    {
+      "pc": "0x352088",
+      "kind": "anim",
+      "fallback": "0x3520e7"
+    },
+    {
+      "pc": "0x3b000c",
+      "kind": "palette",
+      "fallback": "0x3b004c"
+    },
+    {
+      "pc": "0x3b107e",
+      "kind": "gfx",
+      "fallback": "0x3b10bc"
+    },
+    {
+      "pc": "0x3b2068",
+      "kind": "anim",
+      "fallback": "0x3b20c7"
+    },
+    {
+      "pc": "0x3d001a",
+      "kind": "palette",
+      "fallback": "0x3d0274"
+    },
+    {
+      "pc": "0x3d0067",
+      "kind": "palette",
+      "fallback": "0x3d0274"
+    },
+    {
+      "pc": "0x3d00b4",
+      "kind": "palette",
+      "fallback": "0x3d0274"
+    },
+    {
+      "pc": "0x3d0138",
+      "kind": "palette",
+      "fallback": "0x3d0274"
+    },
+    {
+      "pc": "0x3d01bc",
+      "kind": "palette",
+      "fallback": "0x3d0274"
+    },
+    {
+      "pc": "0x3d0240",
+      "kind": "palette",
+      "fallback": "0x3d0274"
+    },
+    {
+      "pc": "0x3d105a",
+      "kind": "gfx",
+      "fallback": "0x3d1202"
+    },
+    {
+      "pc": "0x3d10d3",
+      "kind": "gfx",
+      "fallback": "0x3d1202"
+    },
+    {
+      "pc": "0x3d1139",
+      "kind": "gfx",
+      "fallback": "0x3d1202"
+    },
+    {
+      "pc": "0x3d11b2",
+      "kind": "gfx",
+      "fallback": "0x3d1202"
+    },
+    {
+      "pc": "0x3d2047",
+      "kind": "anim",
+      "fallback": "0x3d221a"
+    },
+    {
+      "pc": "0x3d20b3",
+      "kind": "anim",
+      "fallback": "0x3d221a"
+    },
+    {
+      "pc": "0x3d2116",
+      "kind": "anim",
+      "fallback": "0x3d221a"
+    },
+    {
+      "pc": "0x3d2182",
+      "kind": "anim",
+      "fallback": "0x3d221a"
+    },
+    {
+      "pc": "0x3e001a",
+      "kind": "palette",
+      "fallback": "0x3e0227"
+    },
+    {
+      "pc": "0x3e0067",
+      "kind": "palette",
+      "fallback": "0x3e0227"
+    },
+    {
+      "pc": "0x3e017a",
+      "kind": "palette",
+      "fallback": "0x3e0227"
+    },
+    {
+      "pc": "0x3e104f",
+      "kind": "gfx",
+      "fallback": "0x3e1269"
+    },
+    {
+      "pc": "0x3e10a7",
+      "kind": "gfx",
+      "fallback": "0x3e1269"
+    },
+    {
+      "pc": "0x3e10ff",
+      "kind": "gfx",
+      "fallback": "0x3e1269"
+    },
+    {
+      "pc": "0x3e115a",
+      "kind": "gfx",
+      "fallback": "0x3e1269"
+    },
+    {
+      "pc": "0x3e11b2",
+      "kind": "gfx",
+      "fallback": "0x3e1269"
+    },
+    {
+      "pc": "0x3e120a",
+      "kind": "gfx",
+      "fallback": "0x3e1269"
+    },
+    {
+      "pc": "0x3e203c",
+      "kind": "anim",
+      "fallback": "0x3e21c2"
+    },
+    {
+      "pc": "0x3e2087",
+      "kind": "anim",
+      "fallback": "0x3e21c2"
+    },
+    {
+      "pc": "0x3e20df",
+      "kind": "anim",
+      "fallback": "0x3e21c2"
+    },
+    {
+      "pc": "0x3e212a",
+      "kind": "anim",
+      "fallback": "0x3e21c2"
+    }
+  ],
+  "helpers_pc": "0x3f3000",
+  "status": "representative runtime tests completed; see docs/staff-recipient-hair.md",
+  "audio_and_effect_routines_modified": false
+}
