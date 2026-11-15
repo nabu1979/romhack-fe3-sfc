@@ -1,0 +1,125 @@
+{
+  "candidate_sha256": "b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b",
+  "base_sha256": "fe62d9e9d547c61b9e283d94cb0750c97904f664d3a8cb863a2b6904b3a8cf31",
+  "frames": 1202,
+  "comparisons": {
+    "heal-2-base-y vs heal-0-new-y": {
+      "apu": {
+        "equal": true,
+        "base_bytes": 496212,
+        "candidate_bytes": 496212,
+        "base_sha256": "1b590c45df67b7ea5b03d9c165e29448938c8846d1ebebf95f6531ccf781c011",
+        "candidate_sha256": "1b590c45df67b7ea5b03d9c165e29448938c8846d1ebebf95f6531ccf781c011",
+        "base_count": 82702,
+        "candidate_count": 82702
+      },
+      "dsp": {
+        "equal": true,
+        "base_bytes": 608352,
+        "candidate_bytes": 608352,
+        "base_sha256": "afcb062f55be95b9b0af80bab8d9ad9a271982ae3566a14b788a105e2e355768",
+        "candidate_sha256": "afcb062f55be95b9b0af80bab8d9ad9a271982ae3566a14b788a105e2e355768",
+        "base_count": 101392,
+        "candidate_count": 101392,
+        "register_value_sequence_differences": []
+      },
+      "pcm": {
+        "equal": true,
+        "base_bytes": 3839296,
+        "candidate_bytes": 3839296,
+        "base_sha256": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6",
+        "candidate_sha256": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6"
+      }
+    },
+    "heal-0-base-a vs heal-2-new-y": {
+      "apu": {
+        "equal": true,
+        "base_bytes": 245400,
+        "candidate_bytes": 245400,
+        "base_sha256": "58dc59c93038834c7c4a7c26b1cb4fa817a3278aea7c0bb0f3f7c6648711748d",
+        "candidate_sha256": "58dc59c93038834c7c4a7c26b1cb4fa817a3278aea7c0bb0f3f7c6648711748d",
+        "base_count": 40900,
+        "candidate_count": 40900
+      },
+      "dsp": {
+        "equal": true,
+        "base_bytes": 609390,
+        "candidate_bytes": 609390,
+        "base_sha256": "a26684682ba0349024daf40b5d87b3f019ad76fee6af93bcb655a88aa59d7bb1",
+        "candidate_sha256": "a26684682ba0349024daf40b5d87b3f019ad76fee6af93bcb655a88aa59d7bb1",
+        "base_count": 101565,
+        "candidate_count": 101565,
+        "register_value_sequence_differences": []
+      },
+      "pcm": {
+        "equal": false,
+        "base_bytes": 3839372,
+        "candidate_bytes": 3839372,
+        "base_sha256": "c5e44167aec2d7a906d4d6a62a825adb2296b4b2a4913ae5e2478681fcbe1a04",
+        "candidate_sha256": "075c5845ea861ce31c3ca079868da551c98e29f36bf4ea93b63bca3fe2f21c84"
+      }
+    },
+    "heal-0-base-a vs heal-0-new-a": {
+      "apu": {
+        "equal": true,
+        "base_bytes": 245400,
+        "candidate_bytes": 245400,
+        "base_sha256": "58dc59c93038834c7c4a7c26b1cb4fa817a3278aea7c0bb0f3f7c6648711748d",
+        "candidate_sha256": "58dc59c93038834c7c4a7c26b1cb4fa817a3278aea7c0bb0f3f7c6648711748d",
+        "base_count": 40900,
+        "candidate_count": 40900
+      },
+      "dsp": {
+        "equal": false,
+        "base_bytes": 609390,
+        "candidate_bytes": 609390,
+        "base_sha256": "a26684682ba0349024daf40b5d87b3f019ad76fee6af93bcb655a88aa59d7bb1",
+        "candidate_sha256": "70a211a8c7d508525d92230fa93284603cda3c6d64e27e347d29b281ee653ae6",
+        "base_count": 101565,
+        "candidate_count": 101565,
+        "register_value_sequence_differences": []
+      },
+      "pcm": {
+        "equal": false,
+        "base_bytes": 3839372,
+        "candidate_bytes": 3839372,
+        "base_sha256": "c5e44167aec2d7a906d4d6a62a825adb2296b4b2a4913ae5e2478681fcbe1a04",
+        "candidate_sha256": "fbe6a966d8b2c8b497510fbbfaa36a75e3905d06626470ddb7d13d493478ffb5"
+      }
+    },
+    "heal-2-base-a vs heal-2-new-a": {
+      "apu": {
+        "equal": true,
+        "base_bytes": 496212,
+        "candidate_bytes": 496212,
+        "base_sha256": "1b590c45df67b7ea5b03d9c165e29448938c8846d1ebebf95f6531ccf781c011",
+        "candidate_sha256": "1b590c45df67b7ea5b03d9c165e29448938c8846d1ebebf95f6531ccf781c011",
+        "base_count": 82702,
+        "candidate_count": 82702
+      },
+      "dsp": {
+        "equal": true,
+        "base_bytes": 608352,
+        "candidate_bytes": 608352,
+        "base_sha256": "afcb062f55be95b9b0af80bab8d9ad9a271982ae3566a14b788a105e2e355768",
+        "candidate_sha256": "afcb062f55be95b9b0af80bab8d9ad9a271982ae3566a14b788a105e2e355768",
+        "base_count": 101392,
+        "candidate_count": 101392,
+        "register_value_sequence_differences": []
+      },
+      "pcm": {
+        "equal": false,
+        "base_bytes": 3839296,
+        "candidate_bytes": 3839296,
+        "base_sha256": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6",
+        "candidate_sha256": "ffc7cd26bae893d9ea318c385c58f232cde6a9fa3357d4ce4d19e58883ea74a9"
+      }
+    }
+  },
+  "wav_format": {
+    "rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "evidence": "Audio::_frequency=48000.0, output resampler frequency; no harness/core override"
+  }
+}

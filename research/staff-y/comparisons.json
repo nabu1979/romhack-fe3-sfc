@@ -1,0 +1,646 @@
+{
+  "heal-0-A-unmodified": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 1,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x1fb1"
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 657897,
+      "lengths": [
+        3839372,
+        3839372
+      ]
+    }
+  },
+  "heal-0-Y-vs-native-corresponding-mode": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 22,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x14412",
+        "0x14442",
+        "0x14462",
+        "0x14482",
+        "0x144a2",
+        "0x144c2",
+        "0x144e2",
+        "0x14502",
+        "0x14842",
+        "0x14862",
+        "0x14882",
+        "0x148a2",
+        "0x148c2",
+        "0x148e2",
+        "0x14902",
+        "0x14922",
+        "0x14942",
+        "0x14962",
+        "0x14982",
+        "0x149a2",
+        "0x149c2",
+        "0x149e2"
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        3839296,
+        3839296
+      ]
+    }
+  },
+  "heal-2-A-unmodified": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 174167,
+      "lengths": [
+        3839296,
+        3839296
+      ]
+    }
+  },
+  "heal-2-Y-vs-native-corresponding-mode": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 24,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x1006",
+        "0x1fb1",
+        "0x14412",
+        "0x14442",
+        "0x14462",
+        "0x14482",
+        "0x144a2",
+        "0x144c2",
+        "0x144e2",
+        "0x14502",
+        "0x14842",
+        "0x14862",
+        "0x14882",
+        "0x148a2",
+        "0x148c2",
+        "0x148e2",
+        "0x14902",
+        "0x14922",
+        "0x14942",
+        "0x14962",
+        "0x14982",
+        "0x149a2",
+        "0x149c2",
+        "0x149e2"
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 628943,
+      "lengths": [
+        3839372,
+        3839372
+      ]
+    }
+  },
+  "heal-4-A-unmodified": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 174167,
+      "lengths": [
+        3839296,
+        3839296
+      ]
+    }
+  },
+  "heal-4-Y-vs-native-corresponding-mode": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 24,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x1006",
+        "0x1fb1",
+        "0x14412",
+        "0x14442",
+        "0x14462",
+        "0x14482",
+        "0x144a2",
+        "0x144c2",
+        "0x144e2",
+        "0x14502",
+        "0x14842",
+        "0x14862",
+        "0x14882",
+        "0x148a2",
+        "0x148c2",
+        "0x148e2",
+        "0x14902",
+        "0x14922",
+        "0x14942",
+        "0x14962",
+        "0x14982",
+        "0x149a2",
+        "0x149c2",
+        "0x149e2"
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 628943,
+      "lengths": [
+        3839372,
+        3839372
+      ]
+    }
+  },
+  "physic-0-A-unmodified": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 4,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x1fb1",
+        "0x1fb3",
+        "0x1fb4",
+        "0x1fb5"
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 876705,
+      "lengths": [
+        3840132,
+        3840132
+      ]
+    }
+  },
+  "physic-0-Y-vs-native-corresponding-mode": {
+    "ppm": {
+      "equal": false,
+      "different_bytes": 1560,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 61,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x15",
+        "0x50",
+        "0x65",
+        "0x137",
+        "0x210",
+        "0x211",
+        "0x214",
+        "0x215",
+        "0x218",
+        "0x219",
+        "0x21c",
+        "0x21d",
+        "0x46b",
+        "0x46c",
+        "0x74e",
+        "0x751",
+        "0x1fc0",
+        "0x1fc1",
+        "0x1fc2",
+        "0x1fc3",
+        "0x1fc4",
+        "0x1fc5",
+        "0x1fc6",
+        "0x1fc7",
+        "0x1fc8",
+        "0x1fc9",
+        "0x1fca",
+        "0x1fcb",
+        "0x1fcd",
+        "0x1fce",
+        "0x1fcf",
+        "0x1fd0",
+        "0x1fe3",
+        "0x1fe4",
+        "0x1fe6",
+        "0x1fe7",
+        "0x1fe8",
+        "0x1fe9",
+        "0x1fea",
+        "0x14412",
+        "0x14442",
+        "0x14462",
+        "0x14482",
+        "0x144a2",
+        "0x144c2",
+        "0x144e2",
+        "0x14502",
+        "0x14842",
+        "0x14862",
+        "0x14882",
+        "0x148a2",
+        "0x148c2",
+        "0x148e2",
+        "0x14902",
+        "0x14922",
+        "0x14942",
+        "0x14962",
+        "0x14982",
+        "0x149a2",
+        "0x149c2",
+        "0x149e2"
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 3281323,
+      "lengths": [
+        3841344,
+        3841344
+      ]
+    }
+  },
+  "physic-2-A-unmodified": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "pcm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        3841344,
+        3841344
+      ]
+    }
+  },
+  "physic-2-Y-vs-native-corresponding-mode": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": false,
+      "different_bytes": 28,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": [
+        "0x136",
+        "0x751",
+        "0x8ad",
+        "0x1006",
+        "0x1fb1",
+        "0x1fb3",
+        "0x14412",
+        "0x14442",
+        "0x14462",
+        "0x14482",
+        "0x144a2",
+        "0x144c2",
+        "0x144e2",
+        "0x14502",
+        "0x14842",
+        "0x14862",
+        "0x14882",
+        "0x148a2",
+        "0x148c2",
+        "0x148e2",
+        "0x14902",
+        "0x14922",
+        "0x14942",
+        "0x14962",
+        "0x14982",
+        "0x149a2",
+        "0x149c2",
+        "0x149e2"
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "different_bytes": 3607247,
+      "lengths": [
+        3841488,
+        3840132
+      ]
+    }
+  },
+  "attack-off-Y-unmodified": {
+    "ppm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        512,
+        512
+      ]
+    },
+    "wram": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        131072,
+        131072
+      ],
+      "offsets": []
+    },
+    "pcm": {
+      "equal": true,
+      "different_bytes": 0,
+      "lengths": [
+        2240944,
+        2240944
+      ]
+    }
+  }
+}

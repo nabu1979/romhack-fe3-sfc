@@ -1,0 +1,36 @@
+{
+  "base_sha256": "fe62d9e9d547c61b9e283d94cb0750c97904f664d3a8cb863a2b6904b3a8cf31",
+  "sha256": "b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b",
+  "regions": [
+    {
+      "pc": "0x3f2480",
+      "bytes": 49
+    },
+    {
+      "pc": "0x1a613",
+      "bytes": 6
+    },
+    {
+      "pc": "0x3f2440",
+      "bytes": 45
+    },
+    {
+      "pc": "0x1c1ce",
+      "bytes": 4
+    },
+    {
+      "pc": "0x3f2400",
+      "bytes": 14
+    },
+    {
+      "pc": "0x1a3b5",
+      "bytes": 7
+    },
+    {
+      "pc": "0x1a542",
+      "bytes": 7
+    }
+  ],
+  "status": "targeted staff fixtures validated; audio waveform not identical",
+  "persistent_option_writes": false
+}

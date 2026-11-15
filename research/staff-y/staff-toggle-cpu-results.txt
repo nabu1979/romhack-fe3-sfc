@@ -1,0 +1,1 @@
+262144 cases passed: return value, X/Y/SP/carry, no writes

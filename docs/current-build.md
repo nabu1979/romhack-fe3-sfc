@@ -1,6 +1,6 @@
 # 現行版の段階ビルド
 
-対象: v11 / MapControls / YToggle / CapricornFix（2026-11-14）。ROM本体はリポジトリに含まない。以下は**確認済み髪色v11を入力**とする後半4段の再現経路であり、原版ROMから一度で作るコマンドではない。
+対象: v11 / MapControls / YToggle / CapricornFix / PanSpeed / PrepLR / StaffYFix（2026-11-15）。ROM本体はリポジトリに含まない。以下は**確認済み髪色v11を入力**とする後半6段の再現経路であり、原版ROMから一度で作るコマンドではない。
 
 ## 入力と適用順
 
@@ -37,7 +37,7 @@ ROM依存テストには指定された基準ROMと環境変数が必要で、�
 
 今回の整理は文書のみ。実装やROMを変更せず、過去の計測結果を再実行結果として扱わない。
 
-## 追加実装の統合ビルド（未配布）
+## 見回し・出撃前操作の統合ビルド（保存済み）
 
 上記 `04-current.sfc` を厳密SHA付きの次段へ適用する。単体2ビルダーを任意順で連結せず、固定した組合せだけを出力する統合ビルダーを使用する。
 
@@ -49,3 +49,13 @@ sha256sum build/05-opening-prep.sfc
 出力SHA256: `fe62d9e9d547c61b9e283d94cb0750c97904f664d3a8cb863a2b6904b3a8cf31`。4,194,304 bytes。入力は `ef7c7a3ed0a55050e6fea1d4d3fcf66292e95ed0ee3e5bc69bc040bf7b168be0` のみ。中間の見回し加速版も既知SHAに一致することを確認してから、出撃前巡回を重ねる。[統合検証](opening-preparation-integration.md)を参照。旧配布版を上書きせず、Driveへの保存は別途管理する。
 
 今回追加の8 testsは `FE3_CURRENT_ROM` に上記入力ROMを指定して実行する。全既存テスト・全章再実行を意味しない。
+
+## 杖Y修正（2026-11-15）
+
+```sh
+python3 tools/fix_staff_y_animation.py build/05-opening-prep.sfc build/06-staff-y.sfc --report build/06.json
+FE3_PAN_PREP_ROM="$PWD/build/05-opening-prep.sfc" python3 -m unittest discover -s tests -p test_staff_y_animation.py
+```
+
+出力 SHA256 `b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b`、4,194,304 bytes。入力は前段 `fe62d9e9…` のみ。ライブ/リブローの機能20条件確認と音声比較の残差は[杖Y記録](staff-y-animation.md)に分ける。音声は本人確認中で、更新・保存の許可を音声差の採用承認とは扱わない。チェイニーの変身は別件調査で、本修正の確認対象外。
+

@@ -8,13 +8,14 @@
 
 ## 現行版を構成する実装・検証
 - 髪色: [既存17名のv10](confirmed-portrait-v10.md)、[追加7名のv11](additional-portrait-v11.md)
-- [Y一戦限定切替（現行）](y-animation-toggle.md)
+- [Y一戦限定切替（攻撃）](y-animation-toggle.md)
+- [杖Y切替修正・音声の未解明点](staff-y-animation.md)
 - [L/R巡回](lr-unit-cycle.md)、[B移動範囲確認](b-range-preview.md)
 - [星のカプコーン修正](capricorn-growth-fix.md)
 - [マップ操作統合時点の検証](map-controls-integration.md)（Y仕様は当時のOFF固定）
 - [原Rev1識別・解析](rev1-analysis.md)
 
-## 追加実装（未配布）
+## 見回し・出撃前操作（保存済み）
 - [章開始A保持加速](opening-pan-speed.md)
 - [出撃前L/R敵巡回](preparation-enemy-cycle.md)
 - [統合検証・配布状態](opening-preparation-integration.md)
@@ -29,3 +30,4 @@
 - [自軍Y旧OFF版](y-battle-skip.md)、[敵Y旧OFF版](enemy-y-battle-skip.md)
 
 その他の解析・JSON・再現コードは元の位置を保持する。今回の整理は文書のみで、ROM・実装コード・確定palette・試験結果を変更していない。
+

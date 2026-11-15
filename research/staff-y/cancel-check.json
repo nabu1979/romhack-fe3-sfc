@@ -1,0 +1,8 @@
+{
+  "sequence": "Physic free target: left to invalid square, Y, B, reopen staff menu",
+  "marker": 0,
+  "hp": 5,
+  "uses": 10,
+  "action": 12,
+  "stage": 1
+}

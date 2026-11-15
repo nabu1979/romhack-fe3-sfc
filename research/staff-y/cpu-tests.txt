@@ -1,0 +1,4 @@
+Existing option hook: 262144 cases passed (actual bsnes WDC65816).
+New menu reset hooks: 524288 cases passed (sound stub).
+New free-cursor input hook: 1048576 cases passed.
+See CPU probe sources for exact machine state and assertions.

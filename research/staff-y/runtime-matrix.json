@@ -1,0 +1,412 @@
+{
+  "heal-0-base-a": {
+    "mode_values": [
+      0
+    ],
+    "end": {
+      "mode": 0,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "b42b3420a00a77bff3bd594b98c5edb58a3a91f64e802fe55f8154888f548c27",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "c5e44167aec2d7a906d4d6a62a825adb2296b4b2a4913ae5e2478681fcbe1a04"
+    }
+  },
+  "heal-0-base-y": {
+    "mode_values": [
+      128
+    ],
+    "end": {
+      "mode": 128,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "804f1c36a315bf6dc34b334d2992fd7f246dfe08e898aabd9fd13f83dab3f74c",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "60327302f55870f68a184274b3d733e991946a28b0be95b2b28f88c790201971"
+    }
+  },
+  "heal-0-new-a": {
+    "mode_values": [
+      0
+    ],
+    "end": {
+      "mode": 0,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "f8ec0351038b0cb81020886dd6676781ded75047c534f38ea5c9794d65b7e703",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "fbe6a966d8b2c8b497510fbbfaa36a75e3905d06626470ddb7d13d493478ffb5"
+    }
+  },
+  "heal-0-new-y": {
+    "mode_values": [
+      2,
+      128
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "24617bee4c18698bc9539916bf8081a2356b47989371888ae3cd173d9c4f8e0a",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6"
+    }
+  },
+  "heal-2-base-a": {
+    "mode_values": [
+      0,
+      2
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "c4f13b87152f5b8cbc4f839532cd72f276c212691cdc3bb5f2daff3f33cdd280",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6"
+    }
+  },
+  "heal-2-base-y": {
+    "mode_values": [
+      2,
+      128
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "c4f13b87152f5b8cbc4f839532cd72f276c212691cdc3bb5f2daff3f33cdd280",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6"
+    }
+  },
+  "heal-2-new-a": {
+    "mode_values": [
+      0,
+      2
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "c4f13b87152f5b8cbc4f839532cd72f276c212691cdc3bb5f2daff3f33cdd280",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "ffc7cd26bae893d9ea318c385c58f232cde6a9fa3357d4ce4d19e58883ea74a9"
+    }
+  },
+  "heal-2-new-y": {
+    "mode_values": [
+      128
+    ],
+    "end": {
+      "mode": 128,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "bd42150410bd059aa927cf052b561da0f1212a5c8b469bf770b5890bfa7ea5e0",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "075c5845ea861ce31c3ca079868da551c98e29f36bf4ea93b63bca3fe2f21c84"
+    }
+  },
+  "heal-4-base-a": {
+    "mode_values": [
+      0,
+      2
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 4
+    },
+    "sha256": {
+      "wram": "22ed662c35fffcc4f94365dd5719efba2286d6506369492c54a05ac9e85aea01",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6"
+    }
+  },
+  "heal-4-base-y": {
+    "mode_values": [
+      2,
+      128
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 4
+    },
+    "sha256": {
+      "wram": "22ed662c35fffcc4f94365dd5719efba2286d6506369492c54a05ac9e85aea01",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "5ba30502632197d73a530690d11006147890dbcd8e89fb9e23c4e054ddc988f6"
+    }
+  },
+  "heal-4-new-a": {
+    "mode_values": [
+      0,
+      2
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 4
+    },
+    "sha256": {
+      "wram": "22ed662c35fffcc4f94365dd5719efba2286d6506369492c54a05ac9e85aea01",
+      "vram": "81160038cdaab079dda4a03b6d8baf3492a59933673ed3e1ff0caab6c3297fec",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "3d57d2129025b2f75e7c671057717ed15682d07862f7c010285cc7465930d94f",
+      "pcm": "ffc7cd26bae893d9ea318c385c58f232cde6a9fa3357d4ce4d19e58883ea74a9"
+    }
+  },
+  "heal-4-new-y": {
+    "mode_values": [
+      128
+    ],
+    "end": {
+      "mode": 128,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 4
+    },
+    "sha256": {
+      "wram": "6703159bd01b16c97b87c378ca989c85e538d9f25cf803251a768cac7dbfa284",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "075c5845ea861ce31c3ca079868da551c98e29f36bf4ea93b63bca3fe2f21c84"
+    }
+  },
+  "physic-0-base-a": {
+    "mode_values": [
+      0
+    ],
+    "end": {
+      "mode": 0,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "661a08cadcddd94e1e46e9a9efa7290d3547261c2ebf75bdbfb834c5b62be45f",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "9847c37eb4c609efe5ea7860b710344a71b0c8f27cd6cb59e78c82a1e716fe7b"
+    }
+  },
+  "physic-0-base-y": {
+    "mode_values": [
+      0
+    ],
+    "end": {
+      "mode": 0,
+      "hp": 5,
+      "uses": 10,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "1139231954f7f23ba473d8e04db07f3fd172d07d52c7c766b50275dab2a706d4",
+      "vram": "976cbcc94751a419de60eca6954b4d8153aa4214ffceb93b624e96bae0840ebf",
+      "cgram": "77976f0624be9feb68568db24baf26c87a2c00014e2b16c7975adbb9c94a5270",
+      "ppm": "103b426fcbb95aa100b5b969cde5cf11756a569538e1dc6acd65dce8cbec49f6",
+      "pcm": "7848e847e21f1f1e7de156bcca3e00332c374c108dbdea7edd4bb5038f5e4389"
+    }
+  },
+  "physic-0-new-a": {
+    "mode_values": [
+      0
+    ],
+    "end": {
+      "mode": 0,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "4417ec9cdb3dc346f0100106a792e932af0f94396f6d416b2951ece80907a065",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "667612112dc4779a108aeb0eea960078e22a1fbc8f26df21eaffab4e350f22f9"
+    }
+  },
+  "physic-0-new-y": {
+    "mode_values": [
+      2,
+      128
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 0
+    },
+    "sha256": {
+      "wram": "9e880781f7a79f590f6c458a8dd37143f86f0a3b8058dae56f130f12fddd8f65",
+      "vram": "a1addd56f3485e964be8a8ec1bb2fe68f7aebef6f2f7f88dc95ae165e057ea7f",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "40443e570b211c5d7b8c6a1ba2e525d523f07fd74e3cef0f7ae005e7caa7eb84",
+      "pcm": "cc328c58a061e800737e24d5252dafc7263621654b083b2fe2f7674fc8684425"
+    }
+  },
+  "physic-2-base-a": {
+    "mode_values": [
+      0,
+      2
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "b9cb9354e4b03723dc0405be580944c24c080136fec80ccf49bb42e5c38b70dd",
+      "vram": "a1addd56f3485e964be8a8ec1bb2fe68f7aebef6f2f7f88dc95ae165e057ea7f",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "a00644af031b60bae6e6086395e65499e85f8aa156a72bec5323198852b84d14",
+      "pcm": "109a2d45b0959ad136c6db0d4b1fb5a4d02d8c4b92d5d13160356b08fc5b78c6"
+    }
+  },
+  "physic-2-base-y": {
+    "mode_values": [
+      0
+    ],
+    "end": {
+      "mode": 0,
+      "hp": 5,
+      "uses": 10,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "570badc9b2c9118bba23bf840d00930ba48f0f7bbd56398b84a08936efc805c3",
+      "vram": "976cbcc94751a419de60eca6954b4d8153aa4214ffceb93b624e96bae0840ebf",
+      "cgram": "77976f0624be9feb68568db24baf26c87a2c00014e2b16c7975adbb9c94a5270",
+      "ppm": "103b426fcbb95aa100b5b969cde5cf11756a569538e1dc6acd65dce8cbec49f6",
+      "pcm": "7848e847e21f1f1e7de156bcca3e00332c374c108dbdea7edd4bb5038f5e4389"
+    }
+  },
+  "physic-2-new-a": {
+    "mode_values": [
+      0,
+      2
+    ],
+    "end": {
+      "mode": 2,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "b9cb9354e4b03723dc0405be580944c24c080136fec80ccf49bb42e5c38b70dd",
+      "vram": "a1addd56f3485e964be8a8ec1bb2fe68f7aebef6f2f7f88dc95ae165e057ea7f",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "a00644af031b60bae6e6086395e65499e85f8aa156a72bec5323198852b84d14",
+      "pcm": "109a2d45b0959ad136c6db0d4b1fb5a4d02d8c4b92d5d13160356b08fc5b78c6"
+    }
+  },
+  "physic-2-new-y": {
+    "mode_values": [
+      128
+    ],
+    "end": {
+      "mode": 128,
+      "hp": 18,
+      "uses": 9,
+      "phase": 0,
+      "substate": 1,
+      "options": 2
+    },
+    "sha256": {
+      "wram": "2a5587f8856cdbe34eca4b56972929dc6c886e7d6533fe87b99a3a8ba7fad3b0",
+      "vram": "615d4884f14bb85e510b60b5df164e5183e74e00eaeefcf3e02ff950dbc47d5d",
+      "cgram": "0d348f59ea2b2e16941caadc605c25842333b3ae30e961e8f42406eec832b485",
+      "ppm": "623db84bcedac841b6b7987013a5dc28885585912a08d4a64196221eba964193",
+      "pcm": "b7b7f471826519a1b6b287171f887e3afadc68b5b84228e1f84b159798199807"
+    }
+  }
+}
