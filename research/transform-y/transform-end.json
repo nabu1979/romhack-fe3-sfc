@@ -1,0 +1,44 @@
+{
+  "0-a": {
+    "source_slot": 1,
+    "transformed_class": 0,
+    "name_id": 40,
+    "option_bits": 0,
+    "duration": 3
+  },
+  "0-y": {
+    "source_slot": 1,
+    "transformed_class": 0,
+    "name_id": 40,
+    "option_bits": 0,
+    "duration": 3
+  },
+  "2-a": {
+    "source_slot": 1,
+    "transformed_class": 0,
+    "name_id": 40,
+    "option_bits": 2,
+    "duration": 3
+  },
+  "2-y": {
+    "source_slot": 1,
+    "transformed_class": 0,
+    "name_id": 40,
+    "option_bits": 2,
+    "duration": 3
+  },
+  "4-a": {
+    "source_slot": 1,
+    "transformed_class": 0,
+    "name_id": 40,
+    "option_bits": 4,
+    "duration": 3
+  },
+  "4-y": {
+    "source_slot": 1,
+    "transformed_class": 0,
+    "name_id": 40,
+    "option_bits": 4,
+    "duration": 3
+  }
+}

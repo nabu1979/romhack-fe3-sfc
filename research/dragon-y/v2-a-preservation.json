@@ -1,0 +1,23 @@
+{
+  "0": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "2": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "4": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  }
+}

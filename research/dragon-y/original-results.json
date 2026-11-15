@@ -1,0 +1,70 @@
+{
+  "base-stone-0-a": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 17,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      0
+    ]
+  },
+  "base-stone-0-y": {
+    "class": 15,
+    "item": 79,
+    "uses": 10,
+    "hasmoved": 16,
+    "phase": 26,
+    "substate": 1,
+    "mode_values": [
+      0
+    ]
+  },
+  "base-stone-2-a": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 19,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      0,
+      2
+    ]
+  },
+  "base-stone-2-y": {
+    "class": 15,
+    "item": 79,
+    "uses": 10,
+    "hasmoved": 18,
+    "phase": 26,
+    "substate": 1,
+    "mode_values": [
+      0
+    ]
+  },
+  "base-stone-4-a": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 21,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      0,
+      2
+    ]
+  },
+  "base-stone-4-y": {
+    "class": 15,
+    "item": 79,
+    "uses": 10,
+    "hasmoved": 20,
+    "phase": 26,
+    "substate": 1,
+    "mode_values": [
+      0
+    ]
+  }
+}

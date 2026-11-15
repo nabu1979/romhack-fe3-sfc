@@ -1,0 +1,1 @@
+131072 cases passed: return/X/Y/SP/carry/M/N/Z, B accumulator preserved, no writes

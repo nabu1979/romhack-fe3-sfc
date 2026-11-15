@@ -1,0 +1,554 @@
+{
+  "xane-0-a": {
+    "reference": "private/xane/isolated/0-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame400.vram": true,
+      "-frame600.wram": true,
+      "-frame500.vram": true,
+      "-frame300.wram": true,
+      "-frame700.wram": true,
+      "-frame200.cgram": true,
+      "-frame400.wram": true,
+      "-frame500.cgram": true,
+      "-frame400.cgram": true,
+      "-frame700.ppm": true,
+      "-frame600.ppm": true,
+      "-frame600.cgram": true,
+      "-frame300.ppm": true,
+      "-frame700.cgram": true,
+      "-frame200.ppm": true,
+      "-frame500.wram": true,
+      "-frame100.wram": true,
+      "-frame200.vram": true,
+      "-frame300.vram": true,
+      "-frame100.cgram": true,
+      "-frame700.vram": true,
+      "-frame100.vram": true,
+      "-frame100.ppm": true,
+      "-frame400.ppm": true,
+      "-frame300.cgram": true,
+      "-frame600.vram": true,
+      "-frame200.wram": true,
+      "-frame500.ppm": true
+    },
+    "final_class": 0,
+    "saved_option_bits": 0
+  },
+  "dragon-0-a": {
+    "reference": "private/dragon-dance/v2-stone-0-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame800.ppm": true,
+      "-frame200.ppm": true,
+      "-frame600.cgram": true,
+      "-frame200.vram": true,
+      "-frame400.wram": true,
+      "-frame600.ppm": true,
+      "-frame600.vram": true,
+      "-frame600.wram": true,
+      "-frame200.cgram": true,
+      "-frame400.vram": true,
+      "-frame200.wram": true,
+      "-frame800.wram": true,
+      "-frame800.cgram": true,
+      "-frame400.ppm": true,
+      "-frame800.vram": true,
+      "-frame400.cgram": true
+    },
+    "final_class": 16,
+    "saved_option_bits": 0
+  },
+  "xane-0-y": {
+    "reference": "private/xane/isolated/0-y",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame600.cgram": true,
+      "-frame500.wram": true,
+      "-frame200.wram": true,
+      "-frame100.cgram": true,
+      "-frame300.ppm": true,
+      "-frame700.vram": true,
+      "-frame200.cgram": true,
+      "-frame400.vram": true,
+      "-frame700.wram": true,
+      "-frame200.vram": true,
+      "-frame600.ppm": true,
+      "-frame100.wram": true,
+      "-frame100.ppm": true,
+      "-frame400.wram": true,
+      "-frame500.vram": true,
+      "-frame100.vram": true,
+      "-frame400.ppm": true,
+      "-frame500.cgram": true,
+      "-frame600.wram": true,
+      "-frame400.cgram": true,
+      "-frame700.ppm": true,
+      "-frame700.cgram": true,
+      "-frame300.vram": true,
+      "-frame300.wram": true,
+      "-frame300.cgram": true,
+      "-frame600.vram": true,
+      "-frame200.ppm": true,
+      "-frame500.ppm": true
+    },
+    "final_class": 0,
+    "saved_option_bits": 0
+  },
+  "dragon-0-y": {
+    "reference": "private/dragon-dance/v2-stone-0-y",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame200.vram": true,
+      "-frame400.vram": true,
+      "-frame800.vram": true,
+      "-frame600.wram": true,
+      "-frame600.ppm": true,
+      "-frame200.wram": true,
+      "-frame800.wram": true,
+      "-frame400.ppm": true,
+      "-frame800.cgram": true,
+      "-frame400.cgram": true,
+      "-frame200.ppm": true,
+      "-frame600.cgram": true,
+      "-frame200.cgram": true,
+      "-frame400.wram": true,
+      "-frame800.ppm": true,
+      "-frame600.vram": true
+    },
+    "final_class": 16,
+    "saved_option_bits": 0
+  },
+  "dance-0-a": {
+    "reference": "private/dance/isolated/0-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 21,
+    "saved_option_bits": 0
+  },
+  "xane-2-a": {
+    "reference": "private/xane/isolated/2-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame200.ppm": true,
+      "-frame400.ppm": true,
+      "-frame700.vram": true,
+      "-frame100.vram": true,
+      "-frame500.ppm": true,
+      "-frame500.vram": true,
+      "-frame200.wram": true,
+      "-frame200.vram": true,
+      "-frame600.wram": true,
+      "-frame300.ppm": true,
+      "-frame100.cgram": true,
+      "-frame600.vram": true,
+      "-frame300.wram": true,
+      "-frame700.ppm": true,
+      "-frame300.cgram": true,
+      "-frame100.wram": true,
+      "-frame700.cgram": true,
+      "-frame300.vram": true,
+      "-frame700.wram": true,
+      "-frame500.cgram": true,
+      "-frame400.vram": true,
+      "-frame100.ppm": true,
+      "-frame200.cgram": true,
+      "-frame400.cgram": true,
+      "-frame600.cgram": true,
+      "-frame400.wram": true,
+      "-frame600.ppm": true,
+      "-frame500.wram": true
+    },
+    "final_class": 0,
+    "saved_option_bits": 2
+  },
+  "dragon-2-a": {
+    "reference": "private/dragon-dance/v2-stone-2-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame400.wram": true,
+      "-frame600.cgram": true,
+      "-frame400.vram": true,
+      "-frame800.vram": true,
+      "-frame200.ppm": true,
+      "-frame400.ppm": true,
+      "-frame800.wram": true,
+      "-frame600.wram": true,
+      "-frame600.vram": true,
+      "-frame400.cgram": true,
+      "-frame200.vram": true,
+      "-frame200.wram": true,
+      "-frame600.ppm": true,
+      "-frame200.cgram": true,
+      "-frame800.cgram": true,
+      "-frame800.ppm": true
+    },
+    "final_class": 16,
+    "saved_option_bits": 2
+  },
+  "xane-2-y": {
+    "reference": "private/xane/isolated/2-y",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame300.vram": true,
+      "-frame600.vram": true,
+      "-frame100.vram": true,
+      "-frame700.vram": true,
+      "-frame200.cgram": true,
+      "-frame700.wram": true,
+      "-frame400.vram": true,
+      "-frame100.cgram": true,
+      "-frame200.wram": true,
+      "-frame500.ppm": true,
+      "-frame200.ppm": true,
+      "-frame300.ppm": true,
+      "-frame100.ppm": true,
+      "-frame500.vram": true,
+      "-frame700.ppm": true,
+      "-frame300.cgram": true,
+      "-frame400.cgram": true,
+      "-frame400.ppm": true,
+      "-frame600.wram": true,
+      "-frame600.ppm": true,
+      "-frame400.wram": true,
+      "-frame700.cgram": true,
+      "-frame500.wram": true,
+      "-frame600.cgram": true,
+      "-frame100.wram": true,
+      "-frame200.vram": true,
+      "-frame500.cgram": true,
+      "-frame300.wram": true
+    },
+    "final_class": 0,
+    "saved_option_bits": 2
+  },
+  "dragon-2-y": {
+    "reference": "private/dragon-dance/v2-stone-2-y",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame600.cgram": true,
+      "-frame800.wram": true,
+      "-frame400.vram": true,
+      "-frame400.cgram": true,
+      "-frame600.ppm": true,
+      "-frame400.wram": true,
+      "-frame200.cgram": true,
+      "-frame200.wram": true,
+      "-frame400.ppm": true,
+      "-frame200.vram": true,
+      "-frame600.wram": true,
+      "-frame800.cgram": true,
+      "-frame800.vram": true,
+      "-frame200.ppm": true,
+      "-frame600.vram": true,
+      "-frame800.ppm": true
+    },
+    "final_class": 16,
+    "saved_option_bits": 2
+  },
+  "dance-2-a": {
+    "reference": "private/dance/isolated/2-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 21,
+    "saved_option_bits": 2
+  },
+  "xane-4-a": {
+    "reference": "private/xane/isolated/4-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame300.vram": true,
+      "-frame400.ppm": true,
+      "-frame600.vram": true,
+      "-frame100.ppm": true,
+      "-frame700.vram": true,
+      "-frame700.ppm": true,
+      "-frame600.wram": true,
+      "-frame500.cgram": true,
+      "-frame100.wram": true,
+      "-frame500.vram": true,
+      "-frame700.cgram": true,
+      "-frame300.wram": true,
+      "-frame400.wram": true,
+      "-frame200.ppm": true,
+      "-frame300.cgram": true,
+      "-frame200.vram": true,
+      "-frame200.cgram": true,
+      "-frame100.vram": true,
+      "-frame400.cgram": true,
+      "-frame500.ppm": true,
+      "-frame600.ppm": true,
+      "-frame100.cgram": true,
+      "-frame600.cgram": true,
+      "-frame700.wram": true,
+      "-frame300.ppm": true,
+      "-frame200.wram": true,
+      "-frame500.wram": true,
+      "-frame400.vram": true
+    },
+    "final_class": 0,
+    "saved_option_bits": 4
+  },
+  "dragon-4-a": {
+    "reference": "private/dragon-dance/v2-stone-4-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame200.ppm": true,
+      "-frame800.vram": true,
+      "-frame200.cgram": true,
+      "-frame400.vram": true,
+      "-frame600.cgram": true,
+      "-frame600.vram": true,
+      "-frame400.ppm": true,
+      "-frame800.cgram": true,
+      "-frame400.wram": true,
+      "-frame200.wram": true,
+      "-frame800.wram": true,
+      "-frame800.ppm": true,
+      "-frame600.ppm": true,
+      "-frame200.vram": true,
+      "-frame400.cgram": true,
+      "-frame600.wram": true
+    },
+    "final_class": 16,
+    "saved_option_bits": 4
+  },
+  "xane-4-y": {
+    "reference": "private/xane/isolated/4-y",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame700.vram": true,
+      "-frame200.ppm": true,
+      "-frame600.cgram": true,
+      "-frame100.cgram": true,
+      "-frame400.ppm": true,
+      "-frame600.vram": true,
+      "-frame100.ppm": true,
+      "-frame300.wram": true,
+      "-frame700.wram": true,
+      "-frame100.vram": true,
+      "-frame500.wram": true,
+      "-frame100.wram": true,
+      "-frame500.ppm": true,
+      "-frame300.vram": true,
+      "-frame700.ppm": true,
+      "-frame200.vram": true,
+      "-frame500.vram": true,
+      "-frame300.ppm": true,
+      "-frame600.ppm": true,
+      "-frame700.cgram": true,
+      "-frame400.wram": true,
+      "-frame500.cgram": true,
+      "-frame200.wram": true,
+      "-frame400.vram": true,
+      "-frame400.cgram": true,
+      "-frame300.cgram": true,
+      "-frame600.wram": true,
+      "-frame200.cgram": true
+    },
+    "final_class": 0,
+    "saved_option_bits": 4
+  },
+  "dragon-4-y": {
+    "reference": "private/dragon-dance/v2-stone-4-y",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "snapshots_equal": {
+      "-frame800.vram": true,
+      "-frame400.ppm": true,
+      "-frame600.vram": true,
+      "-frame200.vram": true,
+      "-frame600.cgram": true,
+      "-frame600.ppm": true,
+      "-frame200.ppm": true,
+      "-frame200.cgram": true,
+      "-frame200.wram": true,
+      "-frame400.cgram": true,
+      "-frame800.wram": true,
+      "-frame800.ppm": true,
+      "-frame800.cgram": true,
+      "-frame600.wram": true,
+      "-frame400.vram": true,
+      "-frame400.wram": true
+    },
+    "final_class": 16,
+    "saved_option_bits": 4
+  },
+  "dance-4-a": {
+    "reference": "private/dance/isolated/4-a",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 21,
+    "saved_option_bits": 4
+  },
+  "regression-stone-cancel": {
+    "reference": "private/dragon-dance/v2reg-stone-cancel-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  },
+  "regression-normal-item-a": {
+    "reference": "private/dragon-dance/v2reg-normal-item-a-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  },
+  "regression-normal-item-y": {
+    "reference": "private/dragon-dance/v2reg-normal-item-y-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  },
+  "regression-normal-item-x": {
+    "reference": "private/dragon-dance/v2reg-normal-item-x-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  },
+  "regression-stone-x": {
+    "reference": "private/dragon-dance/v2reg-stone-x-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  },
+  "regression-stone-yb": {
+    "reference": "private/dragon-dance/v2reg-stone-yb-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  },
+  "regression-stone-yx": {
+    "reference": "private/dragon-dance/v2reg-stone-yx-new",
+    "final_equal": {
+      "wram": true,
+      "vram": true,
+      "cgram": true,
+      "ppm": true,
+      "pcm": true
+    },
+    "final_class": 15,
+    "saved_option_bits": 4
+  }
+}

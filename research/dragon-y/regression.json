@@ -1,0 +1,23 @@
+{
+  "stone-cancel": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "normal-item-a": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "normal-item-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  }
+}

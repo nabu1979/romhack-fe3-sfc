@@ -1,0 +1,71 @@
+{
+  "new-stone-0-a": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 17,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      0
+    ]
+  },
+  "new-stone-0-y": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 17,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      2,
+      128
+    ]
+  },
+  "new-stone-2-a": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 19,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      0,
+      2
+    ]
+  },
+  "new-stone-2-y": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 19,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      128
+    ]
+  },
+  "new-stone-4-a": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 21,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      0,
+      2
+    ]
+  },
+  "new-stone-4-y": {
+    "class": 16,
+    "item": 79,
+    "uses": 9,
+    "hasmoved": 21,
+    "phase": 26,
+    "substate": 0,
+    "mode_values": [
+      128
+    ]
+  }
+}

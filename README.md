@@ -2,16 +2,22 @@
 
 SFC『ファイアーエムブレム 紋章の謎』日本語Rev1を対象に、原作を尊重しながら、承認済みの**髪色変更・操作追加・不具合修正**を行うプロジェクト。現在は髪色だけの試作ではない。
 
-## 現在の保存版（2026-11-15、杖Y修正・音声比較後の続行許可済み）
+## 現在の保存版（2026-11-15）
 
-**v11 / MapControls / YToggle / CapricornFix / PanSpeed / PrepLR / StaffYFix**
+**v11 / MapControls / YToggle / CapricornFix / PanSpeed / PrepLR / StaffYFix / TransformDragonY**
 
-- ファイル名: `FE3-HairColours-v11-MapControls-YToggle-CapricornFix-PanSpeed-PrepLR-StaffYFix-20261115.sfc`
-- サイズ: 4,194,304 bytes
+チェイニーの変身と竜石のY決定を追加。踊りは本人指示で変更しない。
+
+- [Drive保存ROM](https://drive.google.com/file/d/1Zr2NC5glqeNLGqiEcG15RY6HJTnZY1v8/view)。新名保存後、再取得して全byte一致を確認。
+- 統合ROM SHA256: `d53e2760b7eb053841af3def7b133bdcb87112e35182bc3cb4d5f82783b38874`、4,194,304 bytes。
+- [統合検証・音の比較基準](research/action-y-integration-v2/README.md)。31条件を確認。基準は杖修正版b757で、原作全体との音の完全一致を意味しない。
+- ROM本体はGoogle Driveで管理し、GitHubには保存しない。旧保存版を上書きしない。
+
+### 直前の杖保存版
+
 - SHA256: `b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b`
-- [Drive保存ROM](https://drive.google.com/file/d/1Xyn3VHHp674RiTiPiFscFpq14DoTP20a/view)。杖Y修正の更新・保存は許可済みだが、今回の音声差の採用承認とは区別する。
-- [杖Y修正の検証・未解明点](docs/staff-y-animation.md)。ライブ/リブローの20条件を確認。音の全条件同一性・聴感不変は未確認。
-- ROM本体はGoogle Driveで管理し、GitHubには保存しない。旧配布版を上書きしない。
+- [Drive杖保存ROM](https://drive.google.com/file/d/1Xyn3VHHp674RiTiPiFscFpq14DoTP20a/view)。これはTransformDragonYを含まない旧版。
+- [杖Y修正と制約](docs/staff-y-animation.md)。ライブ/リブロー20条件。今回の統合はこの段階を基準にする。
 
 ## 見回し・出撃前操作（2026-11-14保存済み）
 
@@ -27,6 +33,8 @@ SFC『ファイアーエムブレム 紋章の謎』日本語Rev1を対象に、
 |戦闘の髪色|採用24名の人物×兵種・騎乗元条件に限定。顔の髪領域の最多色を主色にし、髪以外の見た目を維持|[対象一覧](docs/target-roster.md)、[v10](docs/confirmed-portrait-v10.md)、[v11](docs/additional-portrait-v11.md)|
 |自軍Y決定|攻撃対象の最終決定でYを使うと、その戦闘だけ元設定のオフ→リアル、リアル/ノーマル→オフ。Aは元設定どおり|[Y切替](docs/y-animation-toggle.md)|
 |杖Y決定|ライブ/リブロー等の対象決定で同じ一回限定切替。全体杖等の対象選択なし経路は未確認|[杖Y修正](docs/staff-y-animation.md)|
+|チェイニー変身Y|対象決定Yでオフ→リアル、リアル/ノーマル→オフ。Aは設定維持|[変身](docs/transform-y-animation.md)|
+|竜石Y|竜石選択でY決定し一回限定切替。A/X/B・通常道具の既存操作を維持。火竜石fixtureで検証|[竜石](research/dragon-y/README.md)|
 |敵フェーズY保持|敵攻撃の演出決定時にYが押されていれば、同じ一戦限定切替。次戦に持ち越さず、保存設定も変えない|[Y切替](docs/y-animation-toggle.md)|
 |L/R巡回|自由マップで未行動の味方へ順送り/逆送り。Start+L/Rは敵へ。原作のY順送りを維持|[L/R](docs/lr-unit-cycle.md)|
 |B移動範囲確認|自由マップのユニット上で範囲を表示し、A/Bで閉じる。移動確定・行動消費なし。空地や既存キャンセル操作と区別|[B確認](docs/b-range-preview.md)|
@@ -46,7 +54,7 @@ SFC『ファイアーエムブレム 紋章の謎』日本語Rev1を対象に、
 
 [現行要件](docs/requirements.md) / [髪色の採用対象](docs/target-roster.md) / [資料索引・履歴](docs/README.md)
 
-ビルダーは入力SHAやhookを固定した**段階適用**であり、どのROMにも直接適用できる汎用パッチではない。最新段階は、髪色v11 → 自軍Y旧OFF → マップ操作/敵Y旧OFF → カプコーン修正 → Y切替 → 見回し/出撃前操作 → 杖Y修正。Y切替が旧OFF固定仕様を置き換える。[再現手順](docs/current-build.md)を参照。
+ビルダーは入力SHAやhookを固定した**段階適用**であり、どのROMにも直接適用できる汎用パッチではない。最新段階は、髪色v11 → 自軍Y旧OFF → マップ操作/敵Y旧OFF → カプコーン修正 → Y切替 → 見回し/出撃前操作 → 杖Y修正 → チェイニー/竜石Y統合。Y切替が旧OFF固定仕様を置き換える。[再現手順](docs/current-build.md)を参照。
 
 `tools/` はビルダー・解析ツール、`config/` は承認色とmask等、`tests/` は自動試験、`research/` は検証記録・再現用コード。過去の試作や未採用案は履歴として保持する。古い文書の「現在」「候補」はその文書作成時点を表し、現在の仕様は本READMEと現行要件を入口に確認する。
 

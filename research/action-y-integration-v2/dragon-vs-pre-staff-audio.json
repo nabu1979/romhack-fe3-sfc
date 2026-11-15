@@ -1,0 +1,68 @@
+{
+  "0-a": {
+    "expected_mode": 0,
+    "equal": {
+      "pcm": true,
+      "apu": true,
+      "dsp": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    }
+  },
+  "0-y": {
+    "expected_mode": 2,
+    "equal": {
+      "pcm": true,
+      "apu": true,
+      "dsp": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    }
+  },
+  "2-a": {
+    "expected_mode": 2,
+    "equal": {
+      "pcm": false,
+      "apu": true,
+      "dsp": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    }
+  },
+  "2-y": {
+    "expected_mode": 0,
+    "equal": {
+      "pcm": true,
+      "apu": true,
+      "dsp": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    }
+  },
+  "4-a": {
+    "expected_mode": 4,
+    "equal": {
+      "pcm": false,
+      "apu": true,
+      "dsp": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    }
+  },
+  "4-y": {
+    "expected_mode": 0,
+    "equal": {
+      "pcm": true,
+      "apu": true,
+      "dsp": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    }
+  }
+}

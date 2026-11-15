@@ -59,3 +59,11 @@ FE3_PAN_PREP_ROM="$PWD/build/05-opening-prep.sfc" python3 -m unittest discover -
 
 出力 SHA256 `b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b`、4,194,304 bytes。入力は前段 `fe62d9e9…` のみ。ライブ/リブローの機能20条件確認と音声比較の残差は[杖Y記録](staff-y-animation.md)に分ける。音声比較送付後、本人から「そのまま進めて大丈夫よ」と続行許可済みで、更新・保存の許可を音声差の採用承認とは扱わない。チェイニーの変身は別件調査で、本修正の確認対象外。
 
+
+## チェイニー・竜石Y統合
+
+```sh
+python3 research/action-y-integration-v2/build.py build/06-staff-y.sfc build/07-transform-dragon-y.sfc build/07.json
+```
+
+正確なb757入力のみ。出力SHA256 `d53e2760b7eb053841af3def7b133bdcb87112e35182bc3cb4d5f82783b38874`。2つの単独ビルダーを共通基準に適用して非重複差分を合成しchecksumを更新する。踊りは変更しない。[31条件の統合検証と限界](../research/action-y-integration-v2/README.md)。

@@ -1,0 +1,13 @@
+{
+  "frames": 502,
+  "repeat_pcm_exact_base": true,
+  "repeat_pcm_exact_candidate": true,
+  "apu_sequence_equal": true,
+  "dsp_sequence_equal": true,
+  "interleaved_sample_count": 802440,
+  "first_different_interleaved_sample": 179154,
+  "different_samples": 158654,
+  "max_abs_difference": 3462,
+  "rms_difference": 107.68694574429442,
+  "cause": "Not isolated. Identical command ordering/values do not prove identical event timing."
+}

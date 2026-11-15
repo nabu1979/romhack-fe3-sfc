@@ -1,0 +1,9 @@
+{
+  "decision": "xane + dragonstone v2 per latest user direction; dance unchanged",
+  "base_sha256": "b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b",
+  "candidate_sha256": "d53e2760b7eb053841af3def7b133bdcb87112e35182bc3cb4d5f82783b38874",
+  "drive_saved_and_full_readback_verified": true,
+  "dance_unchanged": true,
+  "runtime_evidence": "../action-y-integration-v2/results.json",
+  "drive_url": "https://drive.google.com/file/d/1Zr2NC5glqeNLGqiEcG15RY6HJTnZY1v8/view"
+}

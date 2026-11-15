@@ -1,0 +1,12 @@
+{
+  "base_sha256": "b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b",
+  "sha256": "2c4eb5183348d805b221c6d5bc6364e6041343d75394db8e7786baae9b118f55",
+  "hook_pc": "0x1967e",
+  "hook_bytes": 4,
+  "code_pc": "0x3f24c0",
+  "code_bytes": 33,
+  "common_read_unchanged": true,
+  "dance_handler_unchanged": true,
+  "invalid_source_rejected": true,
+  "changed_bytes": 41
+}

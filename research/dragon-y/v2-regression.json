@@ -1,0 +1,51 @@
+{
+  "stone-x": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "normal-item-x": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "stone-yb": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "stone-yx": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "stone-cancel": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "normal-item-a": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "normal-item-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  }
+}

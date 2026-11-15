@@ -1,0 +1,56 @@
+{
+  "0-a": {
+    "reference": "0-a",
+    "equal": {
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    }
+  },
+  "0-y": {
+    "reference": "2-a",
+    "equal": {
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    }
+  },
+  "2-a": {
+    "reference": "2-a",
+    "equal": {
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": false
+    }
+  },
+  "2-y": {
+    "reference": "0-a",
+    "equal": {
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    }
+  },
+  "4-a": {
+    "reference": "4-a",
+    "equal": {
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": false
+    }
+  },
+  "4-y": {
+    "reference": "0-a",
+    "equal": {
+      "ppm": true,
+      "vram": true,
+      "cgram": true,
+      "pcm": true
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "0-a": {
+    "reference": "0-a",
+    "equal": {
+      "pcm": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "class": 0,
+    "duration": 3,
+    "option_bits": 0
+  },
+  "0-y": {
+    "reference": "2-a",
+    "equal": {
+      "pcm": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "class": 0,
+    "duration": 3,
+    "option_bits": 0
+  },
+  "2-a": {
+    "reference": "2-a",
+    "equal": {
+      "pcm": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "class": 0,
+    "duration": 3,
+    "option_bits": 2
+  },
+  "2-y": {
+    "reference": "0-a",
+    "equal": {
+      "pcm": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "class": 0,
+    "duration": 3,
+    "option_bits": 2
+  },
+  "4-a": {
+    "reference": "4-a",
+    "equal": {
+      "pcm": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "class": 0,
+    "duration": 3,
+    "option_bits": 4
+  },
+  "4-y": {
+    "reference": "0-a",
+    "equal": {
+      "pcm": true,
+      "ppm": true,
+      "vram": true,
+      "cgram": true
+    },
+    "class": 0,
+    "duration": 3,
+    "option_bits": 4
+  }
+}

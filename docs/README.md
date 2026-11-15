@@ -31,3 +31,8 @@
 
 その他の解析・JSON・再現コードは元の位置を保持する。今回の整理は文書のみで、ROM・実装コード・確定palette・試験結果を変更していない。
 
+
+## チェイニー・竜石Y追加
+- [チェイニー](transform-y-animation.md)
+- [竜石v2](../research/dragon-y/README.md)
+- [統合検証](../research/action-y-integration-v2/README.md)

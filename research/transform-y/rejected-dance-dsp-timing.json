@@ -1,0 +1,23 @@
+{
+  "sequence_values_equal": true,
+  "event_count": 42483,
+  "smp_tick_delta_histogram": {
+    "0": 6040,
+    "-14": 4722,
+    "2": 31721
+  },
+  "first_different_event": {
+    "index": 6040,
+    "base": [
+      "5c",
+      "00",
+      "2777888"
+    ],
+    "candidate": [
+      "5c",
+      "00",
+      "2777874"
+    ]
+  },
+  "measurement": "Monotonic counter incremented by clocks in SMP::step/stepIdle; same initial serialized state. Does not change emulated execution."
+}

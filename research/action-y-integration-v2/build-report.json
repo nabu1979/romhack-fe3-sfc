@@ -1,0 +1,10 @@
+{
+  "base_sha256": "b757db616c70e137dc97a6343b1439c0515e362d7927aeed97eca1f59a66312b",
+  "sha256": "d53e2760b7eb053841af3def7b133bdcb87112e35182bc3cb4d5f82783b38874",
+  "bytes_changed_per_patch": {
+    "fix_transform_y_animation": 37,
+    "fix_dragonstone_y_animation_v2": 73
+  },
+  "latest_main_read": "f88cfabe173b2a4a2c8bf6b3f484b9c15e08b49f",
+  "public_or_drive_saved": false
+}

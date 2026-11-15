@@ -1,0 +1,266 @@
+{
+  "audio-base-stone-0-a vs new-stone-0-a": {
+    "apu": {
+      "equal": true,
+      "sizes": [
+        21360,
+        21360
+      ]
+    },
+    "dsp": {
+      "equal": true,
+      "sizes": [
+        470484,
+        470484
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "sizes": [
+        2881008,
+        2881008
+      ]
+    },
+    "ppm": {
+      "equal": true,
+      "sizes": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "sizes": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "sizes": [
+        512,
+        512
+      ]
+    }
+  },
+  "audio-base-stone-2-a vs new-stone-2-a": {
+    "apu": {
+      "equal": true,
+      "sizes": [
+        274224,
+        274224
+      ]
+    },
+    "dsp": {
+      "equal": true,
+      "sizes": [
+        460632,
+        460632
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "sizes": [
+        2881008,
+        2881008
+      ]
+    },
+    "ppm": {
+      "equal": true,
+      "sizes": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "sizes": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "sizes": [
+        512,
+        512
+      ]
+    }
+  },
+  "audio-base-stone-4-a vs new-stone-4-a": {
+    "apu": {
+      "equal": true,
+      "sizes": [
+        274224,
+        274224
+      ]
+    },
+    "dsp": {
+      "equal": true,
+      "sizes": [
+        460632,
+        460632
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "sizes": [
+        2881008,
+        2881008
+      ]
+    },
+    "ppm": {
+      "equal": true,
+      "sizes": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "sizes": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "sizes": [
+        512,
+        512
+      ]
+    }
+  },
+  "audio-base-stone-0-a vs new-stone-2-y": {
+    "apu": {
+      "equal": true,
+      "sizes": [
+        21360,
+        21360
+      ]
+    },
+    "dsp": {
+      "equal": true,
+      "sizes": [
+        470484,
+        470484
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "sizes": [
+        2881008,
+        2881008
+      ]
+    },
+    "ppm": {
+      "equal": true,
+      "sizes": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "sizes": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "sizes": [
+        512,
+        512
+      ]
+    }
+  },
+  "audio-base-stone-0-a vs new-stone-4-y": {
+    "apu": {
+      "equal": true,
+      "sizes": [
+        21360,
+        21360
+      ]
+    },
+    "dsp": {
+      "equal": true,
+      "sizes": [
+        470484,
+        470484
+      ]
+    },
+    "pcm": {
+      "equal": true,
+      "sizes": [
+        2881008,
+        2881008
+      ]
+    },
+    "ppm": {
+      "equal": true,
+      "sizes": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "sizes": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "sizes": [
+        512,
+        512
+      ]
+    }
+  },
+  "audio-base-stone-2-a vs new-stone-0-y": {
+    "apu": {
+      "equal": true,
+      "sizes": [
+        274224,
+        274224
+      ]
+    },
+    "dsp": {
+      "equal": true,
+      "sizes": [
+        460632,
+        460632
+      ]
+    },
+    "pcm": {
+      "equal": false,
+      "sizes": [
+        2881008,
+        2881008
+      ]
+    },
+    "ppm": {
+      "equal": true,
+      "sizes": [
+        737295,
+        737295
+      ]
+    },
+    "vram": {
+      "equal": true,
+      "sizes": [
+        65536,
+        65536
+      ]
+    },
+    "cgram": {
+      "equal": true,
+      "sizes": [
+        512,
+        512
+      ]
+    }
+  }
+}

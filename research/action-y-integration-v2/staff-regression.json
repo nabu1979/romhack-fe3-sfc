@@ -1,0 +1,65 @@
+{
+  "heal-0-a": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "heal-0-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "heal-2-a": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "heal-2-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "physic-0-a": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "physic-0-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "physic-2-a": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "physic-2-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  },
+  "attack-y": {
+    "wram": true,
+    "vram": true,
+    "cgram": true,
+    "ppm": true,
+    "pcm": true
+  }
+}
